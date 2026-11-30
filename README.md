@@ -1,7 +1,8 @@
 # eiken-tablet-check
 
-英単語ゲームアプリ「英検ボキャビル」（仮称）の資料置き場です。中身は、タブレットで PWA が動くかを確かめる検証ページ、設計書、語彙データの3つです。
+英単語ゲームアプリ「英検ボキャビル」（仮称）の資料置き場です。中身は、タブレットで PWA が動くかを確かめる検証ページ、設計書、語彙データ、アプリの試作（MVP）です。
 
+- アプリの試作：https://guguroo.github.io/eiken-tablet-check/app/
 - 検証ページ：https://guguroo.github.io/eiken-tablet-check/
 - 引き継ぎメモ：[docs/handoff.md](docs/handoff.md)
 
@@ -10,6 +11,7 @@
 | パス | 中身 |
 | --- | --- |
 | `index.html` `check.js` `sw.js` `manifest.webmanifest` `icon-*.png` `test.mp3` | 検証ページ（GitHub Pages でリポジトリのルートから配信） |
+| [app/](app/README.md) | アプリの試作（MVP）。5モード、ライトナー方式、初回診断、端末内保存、バックアップ |
 | [docs/handoff.md](docs/handoff.md) | 決まったこと・次にやること・未決事項 |
 | [docs/design.md](docs/design.md) | 設計書（学習設計、ゲームモード、アルゴリズム、画面、技術構成、ロードマップ） |
 | [docs/tablet-check.md](docs/tablet-check.md) | 検証ページの置き方・手順・判定基準 |

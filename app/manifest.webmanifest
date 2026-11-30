@@ -1,0 +1,14 @@
+{
+  "name": "ことだまアイランド（試作）",
+  "short_name": "ことだま",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#e0f7fa",
+  "theme_color": "#00897b",
+  "lang": "ja",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
