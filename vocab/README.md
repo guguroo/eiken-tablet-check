@@ -10,6 +10,7 @@
 | tools/build_candidates.py | candidates.csv と words.csv（中身なし）を作り直すスクリプト（Python と wordfreq が必要） |
 | tools/cefrj_levels.csv | 例文の語の難しさを判定するための、見出し語ごとの CEFR-J の級 |
 | tools/kanji_grade1-3.txt | 小学1〜3年の配当漢字 440 字（ルビ要否の判定用） |
+| tools/special_readings.txt, tools/fix_ruby.mjs | 小1〜3の漢字でも読みがとくべつな語の一覧と、それにまとめてルビを付けるスクリプト |
 
 ## 使い方
 
@@ -32,7 +33,7 @@ node tools/check_words.mjs words.csv --json words.json    # レビュー済み�
 
 | 項目 | 書き方 |
 | --- | --- |
-| ルビ | `{漢字|かんじ}`。小4以上の漢字には必須（チェックでエラー）。小3までの漢字は付けなくてよい |
+| ルビ | `{漢字|かんじ}`。小4以上の漢字には必須（チェックでエラー）。小3までの漢字でも、読みがとくべつな語（今日、上手、一人、部屋、父さんなど。tools/special_readings.txt）は必須で、`node tools/fix_ruby.mjs words.csv` でまとめて付けられる |
 | 複数の値 | `;` で区切る（themes、collocations、confusables） |
 | themes | school, home, nature, food, town, travel, health, work, society, science, free, people, general |
 | abstractness | 1＝物の名前など具体的、2＝中間、3＝抽象的（3は ja_concept が必須） |

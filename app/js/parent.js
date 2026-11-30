@@ -83,7 +83,7 @@ async function records(body) {
   const weekWords = S.words.filter((w) => week.includes(srs.prog(w.id).metAt));
   body.insertAdjacentHTML('beforeend', `
     <h3>ステージ別の語数（出題対象 ${S.words.length} 語）</h3>
-    <table class="tbl"><tr>${c.map((_, i) => `<th>${i}<br><small>${srs.STAGE_NAME[i]}</small></th>`).join('')}</tr><tr>${c.map((n) => `<td>${n}</td>`).join('')}</tr></table>
+    <table class="tbl"><tr>${c.map((_, i) => `<th>${i}<br><small>${ruby(srs.STAGE_NAME[i])}</small></th>`).join('')}</tr><tr>${c.map((n) => `<td>${n}</td>`).join('')}</tr></table>
     <p class="small">初回診断：${S.meta.diagnosticDone ? `3級帯の正答率 ${Math.round(S.meta.g3Accuracy * 100)}%（${S.meta.diagnosticAt}）→ 新出語の比率 3級帯:準2級帯 = ${S.meta.bandRatio.join(':')}` : 'まだ'}。
       「すらすら正解」の基準：${(srs.fastMs() / 1000).toFixed(1)} 秒</p>
     <h3>日ごとの記録</h3>

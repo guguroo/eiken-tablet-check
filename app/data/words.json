@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:23:20.089Z",
+ "generatedAt": "2026-11-30T15:27:38.485Z",
  "count": 500,
  "words": [
   {
@@ -52,7 +52,7 @@
    "examples": [
     {
      "en": "It will probably rain tomorrow.",
-     "ja": "明日はたぶん雨だ。"
+     "ja": "{明日|あした}はたぶん雨だ。"
     },
     {
      "en": "Aya is probably at home now.",
@@ -186,7 +186,7 @@
     },
     {
      "en": "Today is a perfect day for a picnic.",
-     "ja": "今日はピクニックにぴったりの日だ。"
+     "ja": "{今日|きょう}はピクニックにぴったりの日だ。"
     }
    ],
    "collocations": [
@@ -534,11 +534,11 @@
    "examples": [
     {
      "en": "I want to improve my English.",
-     "ja": "{英語|えいご}をもっと上手にしたい。"
+     "ja": "{英語|えいご}をもっと{上手|じょうず}にしたい。"
     },
     {
      "en": "My piano playing improved a lot.",
-     "ja": "わたしのピアノはとても上手になった。"
+     "ja": "わたしのピアノはとても{上手|じょうず}になった。"
     }
    ],
    "collocations": [
@@ -634,7 +634,7 @@
    "examples": [
     {
      "en": "Dad is preparing dinner in the kitchen.",
-     "ja": "お父さんが台所で夕ごはんの用意をしている。"
+     "ja": "お{父|とう}さんが台所で夕ごはんの用意をしている。"
     },
     {
      "en": "Let's prepare for the test.",
@@ -892,7 +892,7 @@
     },
     {
      "en": "Ken is making progress in swimming.",
-     "ja": "ケンは水泳がどんどん上手になっている。"
+     "ja": "ケンは水泳がどんどん{上手|じょうず}になっている。"
     }
    ],
    "collocations": [
@@ -921,11 +921,11 @@
    "examples": [
     {
      "en": "I am proud of my sister.",
-     "ja": "わたしのお姉さんはじまんのお姉さんだ。"
+     "ja": "わたしのお{姉|ねえ}さんはじまんのお{姉|ねえ}さんだ。"
     },
     {
      "en": "Dad was very proud of me.",
-     "ja": "お父さんは、わたしのことをとてもほこらしく思った。"
+     "ja": "お{父|とう}さんは、わたしのことをとてもほこらしく思った。"
     }
    ],
    "collocations": [
@@ -987,7 +987,7 @@
     },
     {
      "en": "Everyone is unique.",
-     "ja": "一人一人が、ほかにいないとくべつな人だ。"
+     "ja": "{一人一人|ひとりひとり}が、ほかにいないとくべつな人だ。"
     }
    ],
    "collocations": [],
@@ -1169,7 +1169,7 @@
     },
     {
      "en": "My family can afford a trip this summer.",
-     "ja": "今年の夏は、家族で旅行に行くよゆうがある。"
+     "ja": "{今年|ことし}の夏は、家族で旅行に行くよゆうがある。"
     }
    ],
    "collocations": [
@@ -1232,7 +1232,7 @@
     },
     {
      "en": "Your box will be delivered tomorrow.",
-     "ja": "きみの荷物は明日とどくよ。"
+     "ja": "きみの荷物は{明日|あした}とどくよ。"
     }
    ],
    "collocations": [
@@ -1361,7 +1361,7 @@
     },
     {
      "en": "My room is in a bad state.",
-     "ja": "わたしの部屋はひどいありさまだ。"
+     "ja": "わたしの{部屋|へや}はひどいありさまだ。"
     }
    ],
    "collocations": [
@@ -1635,7 +1635,7 @@
    "examples": [
     {
      "en": "I am old enough to go alone.",
-     "ja": "一人で行ける年だよ。"
+     "ja": "{一人|ひとり}で行ける年だよ。"
     },
     {
      "en": "Are you warm enough?",
@@ -2066,8 +2066,8 @@
     "general"
    ],
    "abstractness": 2,
-   "jaMeaning": "たった一つの、一人用の",
-   "jaConcept": "一つだけ、一人だけ",
+   "jaMeaning": "たった一つの、{一人|ひとり}用の",
+   "jaConcept": "一つだけ、{一人|ひとり}だけ",
    "examples": [
     {
      "en": "I didn't make a single mistake.",
@@ -2075,7 +2075,7 @@
     },
     {
      "en": "I want a single bed.",
-     "ja": "一人用のベッドがほしい。"
+     "ja": "{一人|ひとり}用のベッドがほしい。"
     }
    ],
    "collocations": [
@@ -2636,11 +2636,11 @@
    "examples": [
     {
      "en": "I would rather stay home today.",
-     "ja": "今日はむしろ家にいたい。"
+     "ja": "{今日|きょう}はむしろ家にいたい。"
     },
     {
      "en": "It is rather cold this morning.",
-     "ja": "今朝はかなり寒い。"
+     "ja": "{今朝|けさ}はかなり寒い。"
     }
    ],
    "collocations": [
@@ -2943,7 +2943,7 @@
    "examples": [
     {
      "en": "The sky is clear today.",
-     "ja": "今日は空がすみきっている。"
+     "ja": "{今日|きょう}は空がすみきっている。"
     },
     {
      "en": "Your answer is very clear.",
@@ -3284,7 +3284,7 @@
     },
     {
      "en": "Our team includes two girls.",
-     "ja": "わたしたちのチームには女の子が二人いる。"
+     "ja": "わたしたちのチームには女の子が{二人|ふたり}いる。"
     }
    ],
    "collocations": [],
@@ -3342,7 +3342,7 @@
     },
     {
      "en": "It is especially hot today.",
-     "ja": "今日はとくに暑い。"
+     "ja": "{今日|きょう}はとくに暑い。"
     }
    ],
    "collocations": [],
@@ -3521,8 +3521,8 @@
     "people"
    ],
    "abstractness": 2,
-   "jaMeaning": "二人、カップル、二つ三つ",
-   "jaConcept": "二人のこと。a couple of ~で「二つか三つの」",
+   "jaMeaning": "{二人|ふたり}、カップル、二つ三つ",
+   "jaConcept": "{二人|ふたり}のこと。a couple of ~で「二つか三つの」",
    "examples": [
     {
      "en": "A couple of birds are in the tree.",
@@ -4026,7 +4026,7 @@
     },
     {
      "en": "Dad paid the bill at the restaurant.",
-     "ja": "お父さんがレストランでお{会計|かいけい}をした。"
+     "ja": "お{父|とう}さんがレストランでお{会計|かいけい}をした。"
     }
    ],
    "collocations": [
@@ -4334,7 +4334,7 @@
     },
     {
      "en": "I have a lot of stuff to do today.",
-     "ja": "今日はやることがたくさんある。"
+     "ja": "{今日|きょう}はやることがたくさんある。"
     }
    ],
    "collocations": [],
@@ -5121,7 +5121,7 @@
    "examples": [
     {
      "en": "You seem happy today.",
-     "ja": "今日はうれしそうだね。"
+     "ja": "{今日|きょう}はうれしそうだね。"
     },
     {
      "en": "The test seems easy.",
@@ -5704,7 +5704,7 @@
     },
     {
      "en": "They have been married for ten years.",
-     "ja": "その二人は{結婚|けっこん}して10年になる。"
+     "ja": "その{二人|ふたり}は{結婚|けっこん}して10年になる。"
     }
    ],
    "collocations": [
@@ -6130,7 +6130,7 @@
     },
     {
      "en": "Mom allowed me to play outside.",
-     "ja": "お母さんが外で遊んでいいと言ってくれた。"
+     "ja": "お{母|かあ}さんが外で遊んでいいと言ってくれた。"
     }
    ],
    "collocations": [
@@ -6159,7 +6159,7 @@
    "examples": [
     {
      "en": "I expect a lot of snow tomorrow.",
-     "ja": "明日は雪がたくさんふると思う。"
+     "ja": "{明日|あした}は雪がたくさんふると思う。"
     },
     {
      "en": "We didn't expect to win.",
@@ -6185,7 +6185,7 @@
     "general"
    ],
    "abstractness": 2,
-   "jaMeaning": "二{倍|ばい}の、二人用の",
+   "jaMeaning": "二{倍|ばい}の、{二人|ふたり}用の",
    "jaConcept": "二つ分の",
    "examples": [
     {
@@ -6194,7 +6194,7 @@
     },
     {
      "en": "This is a double room.",
-     "ja": "ここは二人用の部屋だ。"
+     "ja": "ここは{二人|ふたり}用の{部屋|へや}だ。"
     }
    ],
    "collocations": [
@@ -6284,7 +6284,7 @@
    "examples": [
     {
      "en": "Dad paid by credit card.",
-     "ja": "お父さんはクレジットカードではらった。"
+     "ja": "お{父|とう}さんはクレジットカードではらった。"
     },
     {
      "en": "Aya got credit for the idea.",
@@ -6652,7 +6652,7 @@
     },
     {
      "en": "Today is a significant day for me.",
-     "ja": "今日はわたしにとって大切な日だ。"
+     "ja": "{今日|きょう}はわたしにとって大切な日だ。"
     }
    ],
    "collocations": [],
@@ -7217,7 +7217,7 @@
     },
     {
      "en": "This room gets direct sunlight.",
-     "ja": "この部屋は日がよく当たる。"
+     "ja": "この{部屋|へや}は日がよく当たる。"
     }
    ],
    "collocations": [
@@ -8216,7 +8216,7 @@
     },
     {
      "en": "Dad manages a small shop.",
-     "ja": "お父さんは小さな店をきりもりしている。"
+     "ja": "お{父|とう}さんは小さな店をきりもりしている。"
     }
    ],
    "collocations": [
@@ -8460,7 +8460,7 @@
     },
     {
      "en": "Will you be able to come tomorrow?",
-     "ja": "明日は来られる？"
+     "ja": "{明日|あした}は来られる？"
     }
    ],
    "collocations": [
@@ -9039,7 +9039,7 @@
     },
     {
      "en": "The amount of homework was small today.",
-     "ja": "今日は{宿題|しゅくだい}が少なかった。"
+     "ja": "{今日|きょう}は{宿題|しゅくだい}が少なかった。"
     }
    ],
    "collocations": [
@@ -9573,7 +9573,7 @@
    "examples": [
     {
      "en": "There is a risk of rain today.",
-     "ja": "今日は雨になるかもしれない。"
+     "ja": "{今日|きょう}は雨になるかもしれない。"
     },
     {
      "en": "Don't take risks on the ice.",
@@ -9991,8 +9991,8 @@
     "people"
    ],
    "abstractness": 3,
-   "jaMeaning": "{個人|こじん}の、一人一人の",
-   "jaConcept": "一人ずつの",
+   "jaMeaning": "{個人|こじん}の、{一人一人|ひとりひとり}の",
+   "jaConcept": "{一人|ひとり}ずつの",
    "examples": [
     {
      "en": "Each student has an individual desk.",
@@ -10000,7 +10000,7 @@
     },
     {
      "en": "Teachers give individual help.",
-     "ja": "先生は一人一人を手つだってくれる。"
+     "ja": "先生は{一人一人|ひとりひとり}を手つだってくれる。"
     }
    ],
    "collocations": [],
@@ -10234,7 +10234,7 @@
    "examples": [
     {
      "en": "The shop's income went up this year.",
-     "ja": "その店のもうけは今年ふえた。"
+     "ja": "その店のもうけは{今年|ことし}ふえた。"
     },
     {
      "en": "Farmers' income depends on the weather.",
@@ -10354,7 +10354,7 @@
     },
     {
      "en": "It was particularly cold this morning.",
-     "ja": "今朝はとくに寒かった。"
+     "ja": "{今朝|けさ}はとくに寒かった。"
     }
    ],
    "collocations": [],
@@ -10441,7 +10441,7 @@
    "examples": [
     {
      "en": "Dad bought travel insurance.",
-     "ja": "お父さんは旅行の{保険|ほけん}に入った。"
+     "ja": "お{父|とう}さんは旅行の{保険|ほけん}に入った。"
     },
     {
      "en": "Health insurance helps when you are sick.",
@@ -10683,7 +10683,7 @@
    "examples": [
     {
      "en": "My sister is independent now. She lives alone.",
-     "ja": "姉は今ひとりだちして、一人でくらしている。"
+     "ja": "姉は今ひとりだちして、{一人|ひとり}でくらしている。"
     },
     {
      "en": "The cat is very independent.",
@@ -10859,7 +10859,7 @@
    ],
    "abstractness": 3,
    "jaMeaning": "{結婚|けっこん}",
-   "jaConcept": "二人がふうふになること",
+   "jaConcept": "{二人|ふたり}がふうふになること",
    "examples": [
     {
      "en": "My grandparents had a long happy marriage.",
@@ -10867,7 +10867,7 @@
     },
     {
      "en": "Their marriage was in June.",
-     "ja": "二人の{結婚式|けっこんしき}は6月だった。"
+     "ja": "{二人|ふたり}の{結婚式|けっこんしき}は6月だった。"
     }
    ],
    "collocations": [],
@@ -11945,7 +11945,7 @@
     },
     {
      "en": "The room was totally dark.",
-     "ja": "部屋はまっくらだった。"
+     "ja": "{部屋|へや}はまっくらだった。"
     }
    ],
    "collocations": [],
@@ -12152,7 +12152,7 @@
    "examples": [
     {
      "en": "There was a rise in temperature today.",
-     "ja": "今日は気温が上がった。"
+     "ja": "{今日|きょう}は気温が上がった。"
     },
     {
      "en": "The rise of the sun is beautiful.",
@@ -12547,7 +12547,7 @@
    "examples": [
     {
      "en": "This game requires two players.",
-     "ja": "このゲームは二人でやる。"
+     "ja": "このゲームは{二人|ふたり}でやる。"
     },
     {
      "en": "Plants require water and light.",
@@ -13300,7 +13300,7 @@
    "examples": [
     {
      "en": "My room is on the upper floor.",
-     "ja": "わたしの部屋は上の{階|かい}にある。"
+     "ja": "わたしの{部屋|へや}は上の{階|かい}にある。"
     },
     {
      "en": "Upper grade students help the young ones.",
@@ -13536,7 +13536,7 @@
    "examples": [
     {
      "en": "Mom limits my game time.",
-     "ja": "お母さんはゲームの時間を決めている。"
+     "ja": "お{母|かあ}さんはゲームの時間を決めている。"
     },
     {
      "en": "Let's limit our snacks to one a day.",
@@ -14164,15 +14164,15 @@
    ],
    "abstractness": 3,
    "jaMeaning": "{予約|よやく}する",
-   "jaConcept": "前もって{席|せき}や部屋をとっておくこと",
+   "jaConcept": "前もって{席|せき}や{部屋|へや}をとっておくこと",
    "examples": [
     {
      "en": "Dad reserved a table at the restaurant.",
-     "ja": "お父さんはレストランの{席|せき}を{予約|よやく}した。"
+     "ja": "お{父|とう}さんはレストランの{席|せき}を{予約|よやく}した。"
     },
     {
      "en": "We reserved a room at the hotel.",
-     "ja": "ホテルの部屋を{予約|よやく}した。"
+     "ja": "ホテルの{部屋|へや}を{予約|よやく}した。"
     }
    ],
    "collocations": [],
@@ -14440,7 +14440,7 @@
     },
     {
      "en": "We are supposed to clean the room.",
-     "ja": "わたしたちは部屋をそうじすることになっている。"
+     "ja": "わたしたちは{部屋|へや}をそうじすることになっている。"
     }
    ],
    "collocations": [

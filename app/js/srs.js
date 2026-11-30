@@ -6,7 +6,7 @@ import * as audio from './audio.js';
 // ステージごとの「正解後の次回まで」（日）。ステージ5は 14→30→60 日で維持
 const INTERVAL = [0, 1, 2, 4, 7, 14];
 const MAINT = [14, 30, 60];
-export const STAGE_NAME = ['まだ会っていない', '音と絵がつながる', '意味がわかる', '英語をえらべる', '文の中で使える', 'しっかり覚えた'];
+export const STAGE_NAME = ['まだ会っていない', '音と絵がつながる', '意味がわかる', '{英語|えいご}をえらべる', '文の中で使える', 'しっかり{覚|おぼ}えた'];
 
 export const state = {
   words: [],          // 語彙 JSON の語（出題対象）

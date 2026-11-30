@@ -160,7 +160,7 @@ export async function imi(stage, w, battle, reverse = false) {
   const prompt = reverse
     ? `<div class="prompt ja-prompt">${ruby(w.jaMeaning)}</div>`
     : `<div class="prompt">${esc(w.headword)} ${speakBtn(w.id, w.headword)}</div>`;
-  const q = frame(stage, reverse ? 'この いみの 英語は どれ？' : 'この ことばの いみは どれ？',
+  const q = frame(stage, reverse ? 'この いみの <ruby>英語<rt>えいご</rt></ruby>は どれ？' : 'この ことばの いみは どれ？',
     `<div class="battle"><div class="foe">${K.monster(hp)}<div class="hp"><i style="width:${hp * 100}%"></i></div></div>${prompt}</div>`);
   wireSpeak(q);
   if (!reverse) audio.play(w.id, w.headword);

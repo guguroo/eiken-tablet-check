@@ -87,6 +87,9 @@ function parseCSV(text) {
 
 const levels = new Map(parseCSV(readFileSync(join(HERE, 'cefrj_levels.csv'), 'utf8')).map((r) => [r.headword, LEVEL_NUM[r.level]]));
 const easyKanji = new Set([...readFileSync(join(HERE, 'kanji_grade1-3.txt'), 'utf8').trim()]);
+// 小1〜3の漢字でも読みがとくべつな語（今日、上手、父さんなど）
+export const specialReadings = readFileSync(join(HERE, 'special_readings.txt'), 'utf8').split(/\r?\n/)
+  .filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const [word, ruby, except] = l.split('\t'); return { word, ruby, except }; });
 const words = parseCSV(readFileSync(csvPath, 'utf8'));
 
 // ---------- 道具 ----------
@@ -141,6 +144,13 @@ function checkJapanese(w, field) {
   const outside = s.replace(/\{([^|{}]+)\|([^{}]+)\}/g, '');
   const hard = [...new Set([...outside].filter((c) => /[一-鿿]/.test(c) && !easyKanji.has(c)))];
   if (hard.length) report('error', w, field, `小4以上の漢字にルビがない：${hard.join('')}`);
+  const special = [];
+  let rest = outside;
+  for (const sp of specialReadings) {
+    const re = new RegExp(sp.word + (sp.except ? `(?![${sp.except}])` : ''), 'g');
+    if (re.test(rest)) { special.push(sp.word); rest = rest.replace(re, ''); }
+  }
+  if (special.length) report('error', w, field, `読みがとくべつな語にルビがない：${special.join(' ')}（node tools/fix_ruby.mjs で付けられる）`);
 }
 
 // ---------- チェック ----------
