@@ -186,8 +186,20 @@ async function runAdventure(island, extraOnly) {
       <button class="btn primary cont">つづける</button><button class="btn quit">ホームへ もどる</button></div></div>`);
     document.body.appendChild(ov);
     ov.querySelector('.cont').addEventListener('click', () => { ov.remove(); resolve(); });
-    ov.querySelector('.quit').addEventListener('click', () => { ov.remove(); quit = true; resolve(); });
+    ov.querySelector('.quit').addEventListener('click', () => { ov.remove(); quit = true; resolve(); finish(); });
   });
+  // 終わり（最後まで解いたときも、とちゅうでホームへ戻ったときも、ここを1回だけ通る）
+  let finished = false;
+  const finish = async () => {
+    if (finished) return;
+    finished = true;
+    inRound = false;
+    pauseHandler = null;
+    audio.stop();
+    await srs.saveSession({ ...sum, extraOnly, partial: quit });
+    await srs.tuneFastMs();
+    if (quit) showHome(); else showResult(sum, met, evolved);
+  };
   let pausing = null;
   pauseHandler = () => { if (!pausing) pausing = pause().then(() => { pausing = null; }); };
   app.querySelector('.pause').addEventListener('click', pauseHandler);
@@ -212,6 +224,7 @@ async function runAdventure(island, extraOnly) {
     else if (mode === 'anaume') r = await M.anaume(stage, w);
     else r = await M.kikitori(stage, w);
     if (pausing) await pausing;
+    if (quit) return;   // 答えている途中でホームへ戻った（この問題は記録しない）
     const rec = await srs.record(w, mode, r);
     answered++;
     sum.questions++;
@@ -232,11 +245,7 @@ async function runAdventure(island, extraOnly) {
       await roundBreak(stage, Math.floor(answered / 10));
     }
   }
-  inRound = false;
-  pauseHandler = null;
-  await srs.saveSession({ ...sum, extraOnly: extraOnly || quit ? true : false });
-  await srs.tuneFastMs();
-  showResult(sum, met, evolved, quit);
+  await finish();
 }
 
 async function roundBreak(stage, n) {
@@ -246,12 +255,12 @@ async function roundBreak(stage, n) {
   await new Promise((res) => stage.querySelector('.go').addEventListener('click', res, { once: true }));
 }
 
-function showResult(sum, met, evolved, quit) {
+function showResult(sum, met, evolved) {
   const rate = sum.questions ? Math.round((sum.correct / sum.questions) * 100) : 0;
   app.innerHTML = `<div class="screen result">
-    <h1>${quit ? 'きょうは ここまで' : 'きょうの ぼうけん クリア！'}</h1>
+    <h1>${sum.extraOnly ? 'おかわり クリア！' : 'きょうの ぼうけん クリア！'}</h1>
     <div class="res-row"><div class="res-box"><b>${sum.questions}</b>問</div><div class="res-box"><b>${rate}</b>% せいかい</div>
-      ${quit ? '' : '<div class="res-box stamp">⭐ スタンプ ゲット</div>'}</div>
+      ${sum.extraOnly ? '' : '<div class="res-box stamp">⭐ スタンプ ゲット</div>'}</div>
     ${met.length ? `<h2>なかまに なった ことだま</h2><div class="cards">${met.map((w) => card(w, 1)).join('')}</div>` : ''}
     ${evolved.length ? `<h2>しんかした ことだま</h2><div class="cards">${evolved.map((e) => card(e.w, e.stage)).join('')}</div>` : ''}
     <div class="res-btns"><button class="btn primary home-btn">おしまい</button></div></div>`;

@@ -231,7 +231,8 @@ export async function saveSession(summary) {
   s.correct += summary.correct;
   s.newWords += summary.newWords;
   s.ms += summary.ms;
-  if (summary.extraOnly) s.extra += 1; else s.done = true;
+  // とちゅうでやめた回は、その日の分を終えたことにも、おかわりにも数えない
+  if (!summary.partial) { if (summary.extraOnly) s.extra += 1; else s.done = true; }
   await db.put('sessions', s);
   return s;
 }
