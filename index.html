@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2e7d32">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>タブレット動作チェック</title>
+<style>
+  :root { --ok:#2e7d32; --ng:#c62828; --wait:#757575; --line:#ddd; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; font-size: 18px; line-height: 1.5; color: #222; background: #fafafa; }
+  header { background: #2e7d32; color: #fff; padding: 12px 20px; }
+  header h1 { margin: 0; font-size: 22px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 80px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 14px 0; }
+  h2 { font-size: 19px; margin: 4px 0 10px; }
+  ol { margin: 0; padding-left: 1.4em; }
+  table { width: 100%; border-collapse: collapse; }
+  td { border-top: 1px solid var(--line); padding: 8px 6px; vertical-align: top; }
+  td.name { width: 34%; font-weight: 600; }
+  td.st { width: 12%; font-weight: 700; white-space: nowrap; }
+  .ok { color: var(--ok); } .ng { color: var(--ng); } .wait { color: var(--wait); }
+  .detail { font-size: 15px; color: #555; word-break: break-all; }
+  button { font-size: 18px; min-height: 56px; padding: 8px 18px; margin: 6px 8px 6px 0; border-radius: 10px; border: 1px solid #999; background: #f1f1f1; }
+  button.primary { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+  .ask button { min-height: 48px; font-size: 16px; }
+  textarea { width: 100%; height: 260px; font-family: monospace; font-size: 13px; }
+  #net { font-weight: 700; }
+</style>
+</head>
+<body>
+<header><h1>タブレット動作チェック（英単語ゲーム用）</h1></header>
+<main>
+  <section>
+    <h2>手順</h2>
+    <ol>
+      <li>Wi-Fi をつないだ状態でこのページを開く（今の通信状態：<span id="net">-</span>）</li>
+      <li>ページを1回再読み込みする（「Service Worker の制御」が OK になる）</li>
+      <li>下の「音声」の4つのボタンを順に押し、聞こえたかどうかを答える</li>
+      <li>「記録を消さないよう頼む」を押す</li>
+      <li>機内モードにしてブラウザーを閉じ、もう一度ブラウザーでこのページを開く（表示されれば「オフライン起動」が OK になる）</li>
+      <li>タブレットを再起動してからもう一度開き、「起動回数」が増えているか見る</li>
+      <li>機内モードを解除し、「レポートをコピー」を押して内容を送る</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>自動チェック</h2>
+    <table id="auto"></table>
+  </section>
+
+  <section>
+    <h2>音声（押してから、聞こえたか答えてください）</h2>
+    <div>
+      <button id="btnA" class="primary">A. 音声ファイルを再生</button>
+      <button id="btnB" class="primary">B. Web Audio で再生</button>
+      <button id="btnC" class="primary">C. 保存した音声を再生</button>
+      <button id="btnD" class="primary">D. 英語を読み上げ</button>
+    </div>
+    <table id="audio"></table>
+  </section>
+
+  <section>
+    <h2>保存とインストール</h2>
+    <div>
+      <button id="btnPersist">記録を消さないよう頼む</button>
+      <button id="btnInstall" disabled>アプリとしてインストール</button>
+    </div>
+    <table id="store"></table>
+  </section>
+
+  <section>
+    <h2>レポート</h2>
+    <button id="btnReport" class="primary">レポートをコピー</button>
+    <button id="btnReset">記録を消してやり直す</button>
+    <textarea id="report" readonly></textarea>
+  </section>
+</main>
+<script src="check.js"></script>
+</body>
+</html>
