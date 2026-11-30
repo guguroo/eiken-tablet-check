@@ -42,7 +42,7 @@ const NAMES = new Set(['ken', 'yuki', 'aya', 'taro', 'hana', 'mika', 'sota', 'ri
 const SENSITIVE = ['kill', 'die', 'dead', 'death', 'blood', 'gun', 'bomb', 'war', 'alcohol', 'beer', 'wine', 'cigarette', 'drug', 'sex', 'murder', 'suicide'];
 const IRREGULAR = {
   am: 'be', is: 'be', are: 'be', was: 'be', were: 'be', been: 'be', being: 'be', has: 'have', had: 'have', does: 'do', did: 'do', done: 'do',
-  went: 'go', gone: 'go', came: 'come', ate: 'eat', eaten: 'eat', saw: 'see', seen: 'see', took: 'take', taken: 'take', made: 'make',
+  became: 'become', went: 'go', gone: 'go', came: 'come', ate: 'eat', eaten: 'eat', saw: 'see', seen: 'see', took: 'take', taken: 'take', made: 'make',
   got: 'get', gotten: 'get', gave: 'give', given: 'give', found: 'find', thought: 'think', told: 'tell', said: 'say', knew: 'know', known: 'know',
   ran: 'run', sat: 'sit', stood: 'stand', wrote: 'write', written: 'write', read: 'read', bought: 'buy', brought: 'bring', caught: 'catch',
   taught: 'teach', felt: 'feel', kept: 'keep', left: 'leave', lost: 'lose', met: 'meet', paid: 'pay', sold: 'sell', sent: 'send', slept: 'sleep',
@@ -206,7 +206,7 @@ for (const w of words) {
     });
     if (hard.length) report('warn', w, f, `見出し語より難しい語・未登録の語：${hard.join(' ')}`);
     const low = s.toLowerCase();
-    const sens = SENSITIVE.filter((x) => new RegExp(`\\b${x}`).test(low));
+    const sens = SENSITIVE.filter((x) => new RegExp(`\\b${x}(s|d|ed|ing)?\\b`).test(low));
     if (sens.length) report('warn', w, f, `子ども向けに確認したい語：${sens.join(' ')}`);
   }
 

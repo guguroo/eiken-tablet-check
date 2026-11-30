@@ -1,501 +1,501 @@
 id,kind,headword,pos,band,cefr_j,freq_score,freq_source,themes,abstractness,ja_meaning,ja_concept,example1_en,example1_ja,example2_en,example2_ja,collocations,family_id,confusables,image_key,reviewed,notes
-w_understand,word,understand,verb,g3,A2,0.674,wordfreq,school,2,わかる、{理解|りかい}する,言っていることや意味が、頭の中でわかること,I don't understand this question.,この{質問|しつもん}がわかりません。,Do you understand my English?,わたしの{英語|えいご}、わかる？,understand English;understand each other,f_understand,w_explain,,false,Claude下書き
-w_probably,word,probably,adverb,g3,A2,0.674,wordfreq,general,2,たぶん、おそらく,きっとそうだろう、と思う気持ち,It will probably rain tomorrow.,明日はたぶん雨だ。,She is probably at home now.,{彼女|かのじょ}は今たぶん家にいる。,,f_probable,w_perhaps,,false,Claude下書き
-w_experience,word,experience,noun,g3,A2,0.654,wordfreq,free,3,{経験|けいけん},自分でじっさいにやってみたり、見たりしたこと,Camping was a great experience.,キャンプはすばらしい{経験|けいけん}だった。,I have no experience of cooking.,{料理|りょうり}をした{経験|けいけん}がない。,a good experience;have experience,f_experience,,,false,Claude下書き
-w_chance,word,chance,noun,g3,A2,0.652,wordfreq,general,2,{機会|きかい}、チャンス,何かをするのに、ちょうどよいとき,This is a good chance to speak English.,これは{英語|えいご}を話すいいチャンスだ。,I had a chance to meet a famous player.,有名な{選手|せんしゅ}に会うチャンスがあった。,have a chance to ~;by chance,f_chance,w_choice,,false,Claude下書き
-w_similar,word,similar,adjective,g3,A2,0.642,wordfreq,general,2,にている,まったく同じではないが、近いようす,My bag is similar to yours.,わたしのかばんは、きみのとにている。,These two words look similar.,この二つの{単語|たんご}は、見た目がにている。,be similar to ~,f_similar,w_common,,false,Claude下書き
-w_perfect,word,perfect,adjective,g3,A2,0.64,wordfreq,general,2,かんぺきな、ぴったりの,まちがいや足りないところが、一つもないようす,Your answer is perfect!,きみの答えはかんぺきだ！,Today is a perfect day for a picnic.,今日はピクニックにぴったりの日だ。,a perfect day,f_perfect,,,false,Claude下書き
-w_natural,word,natural,adjective,g3,A2,0.622,wordfreq,nature,2,{自然|しぜん}の、ふつうの,人が作ったものではなく、はじめからあるようす,It is natural to be tired after running.,走った後につかれるのは、ふつうのことだ。,We walked in a natural forest.,{自然|しぜん}の森を歩いた。,natural food,f_nature,w_normal,,false,Claude下書き
-w_popular,word,popular,adjective,g3,A2,0.614,wordfreq,free,1,人気がある,,This game is popular with children.,このゲームは子どもたちに人気がある。,Soccer is very popular in Japan.,日本ではサッカーがとても人気だ。,be popular with ~,f_popular,w_public,,false,Claude下書き
-w_safe,word,safe,adjective,g3,A2,0.614,wordfreq,town,1,安全な、あぶなくない,,It is safe to swim here.,ここは泳いでも安全だ。,Please keep your money in a safe place.,お金は安全な場所にしまってね。,a safe place;stay safe,f_safe,,,false,Claude下書き
-w_earth,word,earth,noun,g3,A2,0.612,wordfreq,nature;science,1,地球,,The earth goes around the sun.,地球は太陽のまわりを回っている。,We must keep the earth clean.,地球をきれいにしておかなければならない。,on the earth,f_earth,,,false,Claude下書き
-w_recently,word,recently,adverb,g3,A2,0.604,wordfreq,general,2,{最近|さいきん},少し前から今までのあいだ,I started piano lessons recently.,{最近|さいきん}ピアノを習い始めた。,Have you seen Ken recently?,{最近|さいきん}ケンに会った？,,f_recent,,,false,Claude下書き
-w_population,word,population,noun,g3,A2,0.602,wordfreq,society;town,3,人口,ある場所に住んでいる人の数,The population of this town is small.,この町の人口は少ない。,Tokyo has a large population.,東京は人口が多い。,a large population,f_population,,,false,Claude下書き
-w_nature,word,nature,noun,g3,A2,0.596,wordfreq,nature,2,{自然|しぜん},山や海、動物や草木など、人が作ったものではないもの,I love walking in nature.,{自然|しぜん}の中を歩くのが{大好|だいす}きだ。,We can learn a lot from nature.,{自然|しぜん}から多くのことを学べる。,in nature,f_nature,,,false,Claude下書き
-w_explain,word,explain,verb,g3,A2,0.578,wordfreq,school,2,{説明|せつめい}する,人にわかるように、くわしく話すこと,Can you explain this game to me?,このゲームのやり方を{説明|せつめい}してくれる？,My teacher explained the word again.,先生がその{単語|たんご}をもう一度{説明|せつめい}してくれた。,explain A to B,f_explain,w_understand,,false,Claude下書き
-w_avoid,word,avoid,verb,g3,A2,0.574,wordfreq,health,2,さける、よける,いやなことやあぶないものに、近づかないようにすること,Cats avoid water.,ネコは水をさける。,I avoid sweet food before dinner.,夕食の前は、あまいものをさけている。,avoid ~ing,f_avoid,w_prevent,,false,Claude下書き
-w_receive,word,receive,verb,g3,A2,0.57,wordfreq,home,1,受け取る,,I received a letter from my grandmother.,おばあちゃんから手紙を受け取った。,Did you receive my email?,わたしのメール、受け取った？,receive a letter,f_receive,w_accept,,false,Claude下書き
-w_improve,word,improve,verb,g3,A2,0.558,wordfreq,school,2,よくする、{上達|じょうたつ}する,前よりもよくなること、よくすること,I want to improve my English.,{英語|えいご}をもっと上手にしたい。,Her piano playing improved a lot.,{彼女|かのじょ}のピアノはとても上手になった。,improve one's English,f_improve,w_increase,,false,Claude下書き
-w_prevent,word,prevent,verb,g3,A2,0.558,wordfreq,health,3,ふせぐ,悪いことがおこらないように、前もって止めること,Washing your hands prevents colds.,手をあらうと、かぜをふせげる。,The rain prevented us from playing outside.,雨のせいで、外で遊べなかった。,prevent A from ~ing,f_prevent,w_avoid,,false,Claude下書き
-w_decide,word,decide,verb,g3,A2,0.556,wordfreq,people,2,決める,いくつかの中から、どれにするかを決めること,I decided to join the swimming club.,水泳クラブに入ることに決めた。,We can't decide where to go.,どこに行くか決められない。,decide to ~;decide on ~,f_decide,w_choice,,false,Claude下書き
-w_prepare,word,prepare,verb,g3,A2,0.51,wordfreq,home,1,{準備|じゅんび}する、用意する,,Mom is preparing dinner in the kitchen.,お母さんが台所で夕食の用意をしている。,Let's prepare for the test.,テストの{準備|じゅんび}をしよう。,prepare for ~;prepare dinner,f_prepare,w_provide,,false,Claude下書き
-w_decision,word,decision,noun,pre2,B1,0.618,wordfreq,people,3,決定、決めること,どうするかを決めること、決めたこと,It was a hard decision.,それはむずかしい決定だった。,You need to make a decision now.,今すぐ決めないといけないよ。,make a decision,f_decide,,,false,Claude下書き
-w_safety,word,safety,noun,pre2,B1,0.594,wordfreq,health,2,安全,あぶなくないこと,Hold my hand for safety.,安全のために、手をつなごう。,Safety is the most important thing.,安全がいちばん大切だ。,for safety,f_safe,,,false,Claude下書き
-w_protect,word,protect,verb,pre2,B1,0.584,wordfreq,nature,2,守る,あぶないことから、大切なものを守ること,We should protect animals in the forest.,森の動物を守るべきだ。,Wear a hat to protect your head from the sun.,日ざしから頭を守るために、ぼうしをかぶろう。,protect A from B,f_protect,w_prevent,,false,Claude下書き
-w_damage,word,damage,noun,pre2,B1,0.58,wordfreq,nature,2,{被害|ひがい}、きず,こわれたり、きずついたりすること,The storm did a lot of damage to the town.,あらしで町に大きな{被害|ひがい}が出た。,There was no damage to the car.,車にきずはなかった。,do damage to ~,f_damage,,,false,Claude下書き
-w_responsible,word,responsible,adjective,pre2,B1,0.576,wordfreq,people,3,{責任|せきにん}がある,自分のやることを、さいごまでやるべきこと,I am responsible for feeding the fish.,魚にえさをやるのは、わたしの係だ。,Who is responsible for cleaning the classroom?,教室のそうじは、だれの係？,be responsible for ~,f_responsible,,,false,Claude下書き
-w_distance,word,distance,noun,pre2,B1,0.57,wordfreq,travel,2,{距離|きょり},二つの場所のあいだの長さ,The distance from my house to school is short.,家から学校までの{距離|きょり}は短い。,I saw a big ship in the distance.,遠くに大きな船が見えた。,in the distance,f_distance,,,false,Claude下書き
-w_waste,word,waste,noun,pre2,B1,0.562,wordfreq,nature,2,むだ、ごみ,使わずにすてるもの、むだにすること,Playing games all day is a waste of time.,一日中ゲームをするのは時間のむだだ。,Put kitchen waste in this box.,台所のごみはこの箱に入れてね。,a waste of time;food waste,f_waste,,,false,Claude下書き
-w_progress,word,progress,noun,pre2,B1,0.556,wordfreq,school,3,進歩、{上達|じょうたつ},前よりよくなって、先にすすむこと,You made great progress in English!,{英語|えいご}がとても{上達|じょうたつ}したね！,My swimming is making good progress.,わたしの水泳はどんどん進歩している。,make progress,f_progress,w_process,,false,Claude下書き
-w_proud,word,proud,adjective,pre2,B1,0.556,wordfreq,people,2,ほこりに思う、じまんの,自分や家族のしたことを、すばらしいと思う気持ち,I am proud of my sister.,姉はわたしのじまんだ。,Dad was very proud of me.,お父さんはわたしをとてもほこりに思った。,be proud of ~,f_proud,,,false,Claude下書き
-w_balance,word,balance,noun,pre2,B1,0.552,wordfreq,health,2,バランス、つり合い,どちらにもかたよらず、ちょうどよいようす,I lost my balance and fell.,バランスをくずして、ころんだ。,Eat meat and vegetables in good balance.,肉と{野菜|やさい}をバランスよく食べよう。,lose one's balance,f_balance,,,false,Claude下書き
-w_unique,word,unique,adjective,pre2,B1,0.55,wordfreq,general,2,ほかにない、めずらしい,ほかにはない、それだけのとくべつなようす,This shell has a unique color.,この貝がらは、めずらしい色をしている。,Everyone is unique.,一人一人が、ほかにないとくべつな人だ。,,f_unique,,,false,Claude下書き
-w_reduce,word,reduce,verb,pre2,B1,0.546,wordfreq,nature,2,{減|へ}らす,数や{量|りょう}を少なくすること,Let's reduce the paper we use.,使う紙を{減|へ}らそう。,Riding a bike can reduce air pollution.,自転車に乗ると、空気のよごれを{減|へ}らせる。,reduce waste,f_reduce,w_increase,,false,Claude下書き
-w_honest,word,honest,adjective,pre2,B1,0.546,wordfreq,people,2,正直な,うそをつかず、本当のことを言うようす,Please be honest with me.,わたしには正直に話して。,He is an honest boy.,{彼|かれ}は正直な男の子だ。,be honest with ~,f_honest,,,false,Claude下書き
-w_suddenly,word,suddenly,adverb,pre2,B1,0.538,wordfreq,general,1,急に、とつぜん,,"Suddenly, it started to rain.",急に雨がふり出した。,The dog suddenly ran away.,犬が急ににげ出した。,,f_sudden,,,false,Claude下書き
-w_recommend,word,recommend,verb,pre2,B1,0.522,wordfreq,free,2,すすめる,いいと思うものを、人に教えてあげること,Can you recommend a good book?,いい本をすすめてくれる？,I recommend this restaurant.,このレストランをおすすめします。,,f_recommend,,,false,Claude下書き
-w_affect,word,affect,verb,pre2,B1,0.518,wordfreq,nature,3,{影響|えいきょう}する,あることが、ほかのものをかえてしまうこと,Bad weather affects the trains.,悪い天気は電車に{影響|えいきょう}する。,The cold weather affected the vegetables.,寒さが{野菜|やさい}に{影響|えいきょう}した。,,f_affect,w_effect,,false,Claude下書き
-w_afford,word,afford,verb,pre2,B1,0.514,wordfreq,town,3,（お金や時間の）よゆうがある,お金や時間が足りていて、何かができること,I can't afford a new bike.,新しい自転車を買うお金がない。,My family can afford a trip this summer.,今年の夏、家族で旅行に行くよゆうがある。,can afford to ~,f_afford,,,false,Claude下書き
-w_attend,word,attend,verb,pre2,B1,0.51,wordfreq,school,2,{出席|しゅっせき}する、{参加|さんか}する,会や学校などに行って、{加|くわ}わること,I attended my cousin's wedding.,いとこの{結婚式|けっこんしき}に{出席|しゅっせき}した。,All students must attend the meeting.,{生徒|せいと}は全員、その会に{出席|しゅっせき}しなければならない。,attend school;attend a meeting,f_attend,,,false,Claude下書き
-w_deliver,word,deliver,verb,pre2,B1,0.51,wordfreq,town,1,{配達|はいたつ}する、とどける,,The man delivers pizza by bike.,その男の人は自転車でピザを{配達|はいたつ}する。,Your box will be delivered tomorrow.,あなたの荷物は明日とどきます。,deliver a letter,f_deliver,w_receive,,false,Claude下書き
-w_rescue,word,rescue,verb,pre2,B1,0.496,wordfreq,town,1,{救助|きゅうじょ}する、助け出す,,The police rescued a little dog.,{警察|けいさつ}が子犬を助け出した。,They rescued the children from the river.,その子どもたちを川から助け出した。,,f_rescue,w_protect,,false,Claude下書き
-w_even,word,even,adverb,g3,A2,0.798,wordfreq,general,,,,,,,,,,,,false,
-w_part,word,part,noun,g3,A2,0.756,wordfreq,general,,,,,,,,,,,,false,
-w_state,word,state,noun,g3,A2,0.756,wordfreq,general,,,,,,,,,,,,false,
-w_next,word,next,adverb,g3,A2,0.74,wordfreq,general,,,,,,,,,,,,false,
-w_ever,word,ever,adverb,g3,A2,0.732,wordfreq,general,,,,,,,,,,,,false,
-w_company,word,company,noun,g3,A2,0.72,wordfreq,general,,,,,,,,,,,,false,
-w_thought,word,thought,noun,g3,A2,0.718,wordfreq,general,,,,,,,,,,,,false,
-w_however,word,however,adverb,g3,A2,0.716,wordfreq,general,,,,,,,,,,,,false,
-w_government,word,government,noun,g3,A2,0.714,wordfreq,people;town,,,,,,,,,,,,false,
-w_public,word,public,noun,g3,A2,0.714,wordfreq,society,,,,,,,,,,,,false,
-w_system,word,system,noun,g3,A2,0.712,wordfreq,general,,,,,,,,,,,,false,
-w_enough,word,enough,adverb,g3,A2,0.708,wordfreq,general,,,,,,,,,,,,false,
-w_support,word,support,noun,g3,A2,0.706,wordfreq,general,,,,,,,,,,,,false,
-w_power,word,power,noun,g3,A2,0.704,wordfreq,general,,,,,,,,,,,,false,
-w_national,word,national,adjective,g3,A2,0.702,wordfreq,general,,,,,,,,,,,,false,
-w_far,word,far,adverb,g3,A2,0.7,wordfreq,general,,,,,,,,,,,,false,
-w_actually,word,actually,adverb,g3,A2,0.698,wordfreq,general,,,,,,,,,,,,false,
-w_less,word,less,adverb,g3,A2,0.698,wordfreq,general,,,,,,,,,,,,false,
-w_country,word,country,noun,g3,A2,0.696,wordfreq,people;town,,,,,,,,,,,,false,
-w_area,word,area,noun,g3,A2,0.692,wordfreq,travel,,,,,,,,,,,,false,
-w_law,word,law,noun,g3,A2,0.692,wordfreq,people;society,,,,,,,,,,,,false,
-w_whole,word,whole,adjective,g3,A2,0.692,wordfreq,general,,,,,,,,,,,,false,
-w_local,word,local,adjective,g3,A2,0.686,wordfreq,general,,,,,,,,,,,,false,
-w_fact,word,fact,noun,g3,A2,0.682,wordfreq,general,,,,,,,,,,,,false,
-w_level,word,level,noun,g3,A2,0.682,wordfreq,general,,,,,,,,,,,,false,
-w_single,word,single,adjective,g3,A2,0.682,wordfreq,general,,,,,,,,,,,,false,
-w_control,word,control,noun,g3,A2,0.68,wordfreq,general,,,,,,,,,,,,false,
-w_south,word,south,noun,g3,A2,0.68,wordfreq,general,,,,,,,,,,,,false,
-w_research,word,research,noun,g3,A2,0.678,wordfreq,school,,,,,,,,,,,,false,
-w_university,word,university,noun,g3,A2,0.678,wordfreq,school,,,,,,,,,,,,false,
-w_air,word,air,noun,g3,A2,0.674,wordfreq,general,,,,,,,,,,,,false,
-w_bit,word,bit,noun,g3,A2,0.674,wordfreq,school,,,,,,,,,,,,false,
-w_hit,word,hit,verb,g3,A2,0.674,wordfreq,general,,,,,,,,,,,,false,
-w_international,word,international,adjective,g3,A2,0.672,wordfreq,general,,,,,,,,,,,,false,
-w_possible,word,possible,adjective,g3,A2,0.672,wordfreq,general,,,,,,,,,,,,false,
-w_cause,word,cause,verb,g3,A2,0.67,wordfreq,general,,,,,,,,,,,,false,
-w_human,word,human,adjective,g3,A2,0.67,wordfreq,general,,,,,,,,,,,,false,
-w_north,word,north,noun,g3,A2,0.668,wordfreq,general,,,,,,,,,,,,false,
-w_police,word,police,noun,g3,A2,0.666,wordfreq,people,,,,,,,,,,,,false,
-w_low,word,low,adjective,g3,A2,0.666,wordfreq,general,,,,,,,,,,,,false,
-w_deal,word,deal,noun,g3,A2,0.664,wordfreq,school,,,,,,,,,,,,false,
-w_report,word,report,noun,g3,A2,0.664,wordfreq,general,,,,,,,,,,,,false,
-w_third,word,third,adjective,g3,A2,0.664,wordfreq,general,,,,,,,,,,,,false,
-w_rather,word,rather,adverb,g3,A2,0.664,wordfreq,general,,,,,,,,,,,,false,
-w_further,word,further,adjective,g3,A2,0.662,wordfreq,general,,,,,,,,,,,,false,
-w_act,word,act,noun,g3,A2,0.66,wordfreq,free,,,,,,,,,,,,false,
-w_major,word,major,adjective,g3,A2,0.66,wordfreq,general,,,,,,,,,,,,false,
-w_market,word,market,noun,g3,A2,0.658,wordfreq,town,,,,,,,,,,,,false,
-w_west,word,west,noun,g3,A2,0.658,wordfreq,general,,,,,,,,,,,,false,
-w_political,word,political,adjective,g3,A2,0.658,wordfreq,general,,,,,,,,,,,,false,
-w_quite,word,quite,adverb,g3,A2,0.658,wordfreq,general,,,,,,,,,,,,false,
-w_education,word,education,noun,g3,A2,0.656,wordfreq,school,,,,,,,,,,,,false,
-w_final,word,final,noun,g3,A2,0.656,wordfreq,general,,,,,,,,,,,,false,
-w_clear,word,clear,adjective,g3,A2,0.65,wordfreq,general,,,,,,,,,,,,false,
-w_across,word,across,adverb,g3,A2,0.65,wordfreq,general,,,,,,,,,,,,false,
-w_cost,word,cost,noun,g3,A2,0.648,wordfreq,general,,,,,,,,,,,,false,
-w_road,word,road,noun,g3,A2,0.648,wordfreq,town,,,,,,,,,,,,false,
-w_instead,word,instead,adverb,g3,A2,0.648,wordfreq,general,,,,,,,,,,,,false,
-w_force,word,force,noun,g3,A2,0.646,wordfreq,general,,,,,,,,,,,,false,
-w_issue,word,issue,noun,g3,A2,0.646,wordfreq,school,,,,,,,,,,,,false,
-w_space,word,space,noun,g3,A2,0.646,wordfreq,general,,,,,,,,,,,,false,
-w_land,word,land,verb,g3,A2,0.644,wordfreq,general,,,,,,,,,,,,false,
-w_account,word,account,noun,g3,A2,0.642,wordfreq,town,,,,,,,,,,,,false,
-w_position,word,position,noun,g3,A2,0.642,wordfreq,general,,,,,,,,,,,,false,
-w_include,word,include,verb,g3,A2,0.642,wordfreq,general,,,,,,,,,,,,false,
-w_record,word,record,verb,g3,A2,0.642,wordfreq,general,,,,,,,,,,,,false,
-w_especially,word,especially,adverb,g3,A2,0.642,wordfreq,general,,,,,,,,,,,,false,
-w_film,word,film,noun,g3,A2,0.64,wordfreq,free,,,,,,,,,,,,false,
-w_lead,word,lead,noun,g3,A2,0.64,wordfreq,general,,,,,,,,,,,,false,
-w_common,word,common,adjective,g3,A2,0.64,wordfreq,general,,,,,,,,,,,,false,
-w_likely,word,likely,adjective,g3,A2,0.64,wordfreq,general,,,,,,,,,,,,false,
-w_center,word,center,noun,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_couple,word,couple,noun,g3,A2,0.638,wordfreq,home;people,,,,,,,,,,,,false,
-w_return,word,return,noun,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_sense,word,sense,noun,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_view,word,view,noun,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_online,word,online,adjective,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_private,word,private,adjective,g3,A2,0.638,wordfreq,general,,,,,,,,,,,,false,
-w_member,word,member,noun,g3,A2,0.636,wordfreq,people,,,,,,,,,,,,false,
-w_interest,word,interest,noun,g3,A2,0.634,wordfreq,people,,,,,,,,,,,,false,
-w_society,word,society,noun,g3,A2,0.634,wordfreq,people;town,,,,,,,,,,,,false,
-w_finally,word,finally,adverb,g3,A2,0.634,wordfreq,general,,,,,,,,,,,,false,
-w_average,word,average,noun,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_east,word,east,noun,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_performance,word,performance,noun,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_certain,word,certain,adjective,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_medical,word,medical,adjective,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_original,word,original,adjective,g3,A2,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_bill,word,bill,noun,g3,A2,0.63,wordfreq,town,,,,,,,,,,,,false,
-w_director,word,director,noun,g3,A2,0.63,wordfreq,people;work,,,,,,,,,,,,false,
-w_sound,word,sound,noun,g3,A2,0.63,wordfreq,general,,,,,,,,,,,,false,
-w_source,word,source,noun,g3,A2,0.63,wordfreq,general,,,,,,,,,,,,false,
-w_value,word,value,noun,g3,A2,0.63,wordfreq,general,,,,,,,,,,,,false,
-w_provide,word,provide,verb,g3,A2,0.63,wordfreq,general,,,,,,,,,,,,false,
-w_exactly,word,exactly,adverb,g3,A2,0.63,wordfreq,general,,,,,,,,,,,,false,
-w_evidence,word,evidence,noun,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_production,word,production,noun,g3,A2,0.628,wordfreq,work,,,,,,,,,,,,false,
-w_rate,word,rate,noun,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_stuff,word,stuff,noun,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_follow,word,follow,verb,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_official,word,official,adjective,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_round,word,round,adverb,g3,A2,0.628,wordfreq,general,,,,,,,,,,,,false,
-w_model,word,model,noun,g3,A2,0.626,wordfreq,general,,,,,,,,,,,,false,
-w_fall,word,fall,verb,g3,A2,0.626,wordfreq,general,,,,,,,,,,,,false,
-w_trust,word,trust,verb,g3,A2,0.626,wordfreq,general,,,,,,,,,,,,false,
-w_range,word,range,noun,g3,A2,0.624,wordfreq,general,,,,,,,,,,,,false,
-w_trade,word,trade,noun,g3,A2,0.624,wordfreq,work,,,,,,,,,,,,false,
-w_forward,word,forward,adverb,g3,A2,0.624,wordfreq,general,,,,,,,,,,,,false,
-w_attention,word,attention,noun,g3,A2,0.622,wordfreq,general,,,,,,,,,,,,false,
-w_quality,word,quality,noun,g3,A2,0.622,wordfreq,general,,,,,,,,,,,,false,
-w_style,word,style,noun,g3,A2,0.622,wordfreq,general,,,,,,,,,,,,false,
-w_send,word,send,verb,g3,A2,0.622,wordfreq,general,,,,,,,,,,,,false,
-w_oil,word,oil,noun,g3,A2,0.62,wordfreq,home;town,,,,,,,,,,,,false,
-w_title,word,title,noun,g3,A2,0.62,wordfreq,free;school,,,,,,,,,,,,false,
-w_complete,word,complete,adjective,g3,A2,0.62,wordfreq,general,,,,,,,,,,,,false,
-w_release,word,release,noun,g3,A2,0.618,wordfreq,general,,,,,,,,,,,,false,
-w_situation,word,situation,noun,g3,A2,0.618,wordfreq,general,,,,,,,,,,,,false,
-w_website,word,website,noun,g3,A2,0.618,wordfreq,free;society,,,,,,,,,,,,false,
-w_perhaps,word,perhaps,adverb,g3,A2,0.618,wordfreq,general,,,,,,,,,,,,false,
-w_choice,word,choice,noun,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_staff,word,staff,noun,g3,A2,0.616,wordfreq,people,,,,,,,,,,,,false,
-w_continue,word,continue,verb,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_increase,word,increase,verb,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_lose,word,lose,verb,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_seem,word,seem,verb,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_simple,word,simple,adjective,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_simply,word,simply,adverb,g3,A2,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_figure,word,figure,noun,g3,A2,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_voice,word,voice,noun,g3,A2,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_crazy,word,crazy,adjective,g3,A2,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_daily,word,daily,adjective,g3,A2,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_modern,word,modern,adjective,g3,A2,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_success,word,success,noun,g3,A2,0.612,wordfreq,general,,,,,,,,,,,,false,
-w_base,word,base,noun,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_mark,word,mark,noun,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_offer,word,offer,noun,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_pass,word,pass,noun,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_truth,word,truth,noun,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_professional,word,professional,adjective,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_deep,word,deep,adverb,g3,A2,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_recent,word,recent,adjective,g3,A2,0.608,wordfreq,general,,,,,,,,,,,,false,
-w_response,word,response,noun,g3,A2,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_rock,word,rock,noun,g3,A2,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_married,word,married,adjective,g3,A2,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_specific,word,specific,adjective,g3,A2,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_century,word,century,noun,g3,A2,0.604,wordfreq,general,,,,,,,,,,,,false,
-w_effect,word,effect,noun,g3,A2,0.604,wordfreq,general,,,,,,,,,,,,false,
-w_track,word,track,noun,g3,A2,0.604,wordfreq,general,,,,,,,,,,,,false,
-w_weight,word,weight,noun,g3,A2,0.604,wordfreq,general,,,,,,,,,,,,false,
-w_create,word,create,verb,g3,A2,0.604,wordfreq,general,,,,,,,,,,,,false,
-w_addition,word,addition,noun,g3,A2,0.602,wordfreq,school,,,,,,,,,,,,false,
-w_association,word,association,noun,g3,A2,0.602,wordfreq,people;town,,,,,,,,,,,,false,
-w_capital,word,capital,noun,g3,A2,0.602,wordfreq,town,,,,,,,,,,,,false,
-w_committee,word,committee,noun,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_gas,word,gas,noun,g3,A2,0.602,wordfreq,town,,,,,,,,,,,,false,
-w_pressure,word,pressure,noun,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_text,word,text,noun,g3,A2,0.602,wordfreq,school,,,,,,,,,,,,false,
-w_allow,word,allow,verb,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_expect,word,expect,verb,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_double,word,double,adjective,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_normal,word,normal,adjective,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_ahead,word,ahead,adverb,g3,A2,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_credit,word,credit,noun,g3,A2,0.6,wordfreq,town,,,,,,,,,,,,false,
-w_cross,word,cross,noun,g3,A2,0.6,wordfreq,school,,,,,,,,,,,,false,
-w_speed,word,speed,noun,g3,A2,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_female,word,female,adjective,g3,A2,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_certainly,word,certainly,adverb,g3,A2,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_nearly,word,nearly,adverb,g3,A2,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_contact,word,contact,noun,g3,A2,0.598,wordfreq,general,,,,,,,,,,,,false,
-w_tour,word,tour,noun,g3,A2,0.598,wordfreq,travel,,,,,,,,,,,,false,
-w_consider,word,consider,verb,g3,A2,0.598,wordfreq,general,,,,,,,,,,,,false,
-w_additional,word,additional,adjective,g3,A2,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_extra,word,extra,adjective,g3,A2,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_quick,word,quick,adjective,g3,A2,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_significant,word,significant,adjective,g3,A2,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_episode,word,episode,noun,g3,A2,0.594,wordfreq,free;school,,,,,,,,,,,,false,
-w_manager,word,manager,noun,g3,A2,0.594,wordfreq,people;work,,,,,,,,,,,,false,
-w_scene,word,scene,noun,g3,A2,0.594,wordfreq,free;school,,,,,,,,,,,,false,
-w_statement,word,statement,noun,g3,A2,0.594,wordfreq,society,,,,,,,,,,,,false,
-w_ability,word,ability,noun,g3,A2,0.592,wordfreq,general,,,,,,,,,,,,false,
-w_knowledge,word,knowledge,noun,g3,A2,0.592,wordfreq,school,,,,,,,,,,,,false,
-w_search,word,search,noun,g3,A2,0.592,wordfreq,general,,,,,,,,,,,,false,
-w_wide,word,wide,adjective,g3,A2,0.592,wordfreq,general,,,,,,,,,,,,false,
-w_author,word,author,noun,g3,A2,0.59,wordfreq,free;school,,,,,,,,,,,,false,
-w_claim,word,claim,verb,g3,A2,0.59,wordfreq,general,,,,,,,,,,,,false,
-w_fit,word,fit,adjective,g3,A2,0.59,wordfreq,general,,,,,,,,,,,,false,
-w_regular,word,regular,adjective,g3,A2,0.59,wordfreq,general,,,,,,,,,,,,false,
-w_reach,word,reach,verb,g3,A2,0.588,wordfreq,general,,,,,,,,,,,,false,
-w_physical,word,physical,adjective,g3,A2,0.588,wordfreq,general,,,,,,,,,,,,false,
-w_wonder,word,wonder,verb,g3,A2,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_worst,word,worst,adjective,g3,A2,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_latest,word,latest,adjective,g3,A2,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_senior,word,senior,adjective,g3,A2,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_direct,word,direct,adjective,g3,A2,0.582,wordfreq,general,,,,,,,,,,,,false,
-w_accept,word,accept,verb,g3,A2,0.57,wordfreq,general,,,,,,,,,,,,false,
-w_appear,word,appear,verb,g3,A2,0.57,wordfreq,general,,,,,,,,,,,,false,
-w_serve,word,serve,verb,g3,A2,0.57,wordfreq,general,,,,,,,,,,,,false,
-w_count,word,count,verb,g3,A2,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_realize,word,realize,verb,g3,A2,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_remain,word,remain,verb,g3,A2,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_click,word,click,verb,g3,A2,0.564,wordfreq,general,,,,,,,,,,,,false,
-w_pull,word,pull,verb,g3,A2,0.564,wordfreq,general,,,,,,,,,,,,false,
-w_apply,word,apply,verb,g3,A2,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_enter,word,enter,verb,g3,A2,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_function,word,function,verb,g3,A2,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_produce,word,produce,verb,g3,A2,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_shut,word,shut,verb,g3,A2,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_develop,word,develop,verb,g3,A2,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_raise,word,raise,verb,g3,A2,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_suggest,word,suggest,verb,g3,A2,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_appreciate,word,appreciate,verb,g3,A2,0.548,wordfreq,general,,,,,,,,,,,,false,
-w_exist,word,exist,verb,g3,A2,0.546,wordfreq,general,,,,,,,,,,,,false,
-w_mix,word,mix,verb,g3,A2,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_suit,word,suit,verb,g3,A2,0.54,wordfreq,general,,,,,,,,,,,,false,
-w_download,word,download,verb,g3,A2,0.536,wordfreq,general,,,,,,,,,,,,false,
-w_pack,word,pack,verb,g3,A2,0.532,wordfreq,general,,,,,,,,,,,,false,
-w_perform,word,perform,verb,g3,A2,0.532,wordfreq,general,,,,,,,,,,,,false,
-w_fail,word,fail,verb,g3,A2,0.522,wordfreq,general,,,,,,,,,,,,false,
-w_seek,word,seek,verb,g3,A2,0.522,wordfreq,general,,,,,,,,,,,,false,
-w_admit,word,admit,verb,g3,A2,0.516,wordfreq,general,,,,,,,,,,,,false,
-w_rent,word,rent,verb,g3,A2,0.516,wordfreq,general,,,,,,,,,,,,false,
-w_replace,word,replace,verb,g3,A2,0.516,wordfreq,general,,,,,,,,,,,,false,
-w_represent,word,represent,verb,g3,A2,0.516,wordfreq,general,,,,,,,,,,,,false,
-w_achieve,word,achieve,verb,g3,A2,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_chat,word,chat,verb,g3,A2,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_prefer,word,prefer,verb,g3,A2,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_manage,word,manage,verb,g3,A2,0.508,wordfreq,general,,,,,,,,,,,,false,
-w_print,word,print,verb,g3,A2,0.508,wordfreq,general,,,,,,,,,,,,false,
-w_quit,word,quit,verb,g3,A2,0.508,wordfreq,general,,,,,,,,,,,,false,
-w_destroy,word,destroy,verb,g3,A2,0.504,wordfreq,general,,,,,,,,,,,,false,
-w_service,word,service,noun,pre2,B1,0.698,wordfreq,town;travel,,,,,,,,,,,,false,
-w_season,word,season,noun,pre2,B1,0.696,wordfreq,general,,,,,,,,,,,,false,
-w_general,word,general,noun,pre2,B1,0.694,wordfreq,society,,,,,,,,,,,,false,
-w_president,word,president,noun,pre2,B1,0.69,wordfreq,people;work,,,,,,,,,,,,false,
-w_able,word,able,adjective,pre2,B1,0.686,wordfreq,general,,,,,,,,,,,,false,
-w_series,word,series,noun,pre2,B1,0.67,wordfreq,general,,,,,,,,,,,,false,
-w_development,word,development,noun,pre2,B1,0.662,wordfreq,school,,,,,,,,,,,,false,
-w_available,word,available,adjective,pre2,B1,0.656,wordfreq,general,,,,,,,,,,,,false,
-w_former,word,former,adjective,pre2,B1,0.656,wordfreq,general,,,,,,,,,,,,false,
-w_sometimes,word,sometimes,adverb,pre2,B1,0.656,wordfreq,general,,,,,,,,,,,,false,
-w_current,word,current,adjective,pre2,B1,0.654,wordfreq,general,,,,,,,,,,,,false,
-w_process,word,process,noun,pre2,B1,0.652,wordfreq,general,,,,,,,,,,,,false,
-w_main,word,main,adjective,pre2,B1,0.648,wordfreq,general,,,,,,,,,,,,false,
-w_department,word,department,noun,pre2,B1,0.646,wordfreq,town;work,,,,,,,,,,,,false,
-w_rest,word,rest,noun,pre2,B1,0.646,wordfreq,free,,,,,,,,,,,,false,
-w_term,word,term,noun,pre2,B1,0.646,wordfreq,general,,,,,,,,,,,,false,
-w_total,word,total,noun,pre2,B1,0.642,wordfreq,general,,,,,,,,,,,,false,
-w_security,word,security,noun,pre2,B1,0.64,wordfreq,town,,,,,,,,,,,,false,
-w_industry,word,industry,noun,pre2,B1,0.638,wordfreq,work,,,,,,,,,,,,false,
-w_policy,word,policy,noun,pre2,B1,0.634,wordfreq,society,,,,,,,,,,,,false,
-w_worth,word,worth,adjective,pre2,B1,0.632,wordfreq,general,,,,,,,,,,,,false,
-w_relationship,word,relationship,noun,pre2,B1,0.63,wordfreq,people,,,,,,,,,,,,false,
-w_tax,word,tax,noun,pre2,B1,0.628,wordfreq,town,,,,,,,,,,,,false,
-w_amount,word,amount,noun,pre2,B1,0.626,wordfreq,general,,,,,,,,,,,,false,
-w_league,word,league,noun,pre2,B1,0.626,wordfreq,free;society,,,,,,,,,,,,false,
-w_management,word,management,noun,pre2,B1,0.626,wordfreq,town;work,,,,,,,,,,,,false,
-w_central,word,central,adjective,pre2,B1,0.624,wordfreq,general,,,,,,,,,,,,false,
-w_various,word,various,adjective,pre2,B1,0.624,wordfreq,general,,,,,,,,,,,,false,
-w_property,word,property,noun,pre2,B1,0.622,wordfreq,people,,,,,,,,,,,,false,
-w_chief,word,chief,adjective,pre2,B1,0.622,wordfreq,general,,,,,,,,,,,,false,
-w_economic,word,economic,adjective,pre2,B1,0.62,wordfreq,general,,,,,,,,,,,,false,
-w_serious,word,serious,adjective,pre2,B1,0.62,wordfreq,general,,,,,,,,,,,,false,
-w_entire,word,entire,adjective,pre2,B1,0.618,wordfreq,general,,,,,,,,,,,,false,
-w_race,word,race,noun,pre2,B1,0.616,wordfreq,free,,,,,,,,,,,,false,
-w_financial,word,financial,adjective,pre2,B1,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_legal,word,legal,adjective,pre2,B1,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_currently,word,currently,adverb,pre2,B1,0.616,wordfreq,general,,,,,,,,,,,,false,
-w_career,word,career,noun,pre2,B1,0.614,wordfreq,home;work,,,,,,,,,,,,false,
-w_loss,word,loss,noun,pre2,B1,0.614,wordfreq,general,,,,,,,,,,,,false,
-w_huge,word,huge,adjective,pre2,B1,0.612,wordfreq,general,,,,,,,,,,,,false,
-w_access,word,access,noun,pre2,B1,0.61,wordfreq,travel,,,,,,,,,,,,false,
-w_risk,word,risk,noun,pre2,B1,0.61,wordfreq,general,,,,,,,,,,,,false,
-w_percent,word,percent,noun,pre2,B1,0.608,wordfreq,general,,,,,,,,,,,,false,
-w_growth,word,growth,noun,pre2,B1,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_pain,word,pain,noun,pre2,B1,0.606,wordfreq,health;travel,,,,,,,,,,,,false,
-w_respect,word,respect,noun,pre2,B1,0.606,wordfreq,people,,,,,,,,,,,,false,
-w_standard,word,standard,noun,pre2,B1,0.606,wordfreq,general,,,,,,,,,,,,false,
-w_charge,word,charge,noun,pre2,B1,0.604,wordfreq,town,,,,,,,,,,,,false,
-w_network,word,network,noun,pre2,B1,0.604,wordfreq,society,,,,,,,,,,,,false,
-w_potential,word,potential,noun,pre2,B1,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_treatment,word,treatment,noun,pre2,B1,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_beat,word,beat,verb,pre2,B1,0.602,wordfreq,general,,,,,,,,,,,,false,
-w_content,word,content,noun,pre2,B1,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_region,word,region,noun,pre2,B1,0.6,wordfreq,home;nature;people,,,,,,,,,,,,false,
-w_sort,word,sort,noun,pre2,B1,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_individual,word,individual,adjective,pre2,B1,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_previous,word,previous,adjective,pre2,B1,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_completely,word,completely,adverb,pre2,B1,0.6,wordfreq,general,,,,,,,,,,,,false,
-w_link,word,link,noun,pre2,B1,0.598,wordfreq,general,,,,,,,,,,,,false,
-w_positive,word,positive,adjective,pre2,B1,0.598,wordfreq,general,,,,,,,,,,,,false,
-w_absolutely,word,absolutely,adverb,pre2,B1,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_immediately,word,immediately,adverb,pre2,B1,0.596,wordfreq,general,,,,,,,,,,,,false,
-w_construction,word,construction,noun,pre2,B1,0.594,wordfreq,general,,,,,,,,,,,,false,
-w_income,word,income,noun,pre2,B1,0.594,wordfreq,home;work,,,,,,,,,,,,false,
-w_justice,word,justice,noun,pre2,B1,0.594,wordfreq,general,,,,,,,,,,,,false,
-w_movement,word,movement,noun,pre2,B1,0.594,wordfreq,general,,,,,,,,,,,,false,
-w_definitely,word,definitely,adverb,pre2,B1,0.592,wordfreq,general,,,,,,,,,,,,false,
-w_particularly,word,particularly,adverb,pre2,B1,0.592,wordfreq,general,,,,,,,,,,,,false,
-w_global,word,global,adjective,pre2,B1,0.59,wordfreq,general,,,,,,,,,,,,false,
-w_generally,word,generally,adverb,pre2,B1,0.59,wordfreq,general,,,,,,,,,,,,false,
-w_insurance,word,insurance,noun,pre2,B1,0.588,wordfreq,town;travel,,,,,,,,,,,,false,
-w_majority,word,majority,noun,pre2,B1,0.588,wordfreq,general,,,,,,,,,,,,false,
-w_annual,word,annual,adjective,pre2,B1,0.588,wordfreq,general,,,,,,,,,,,,false,
-w_administration,word,administration,noun,pre2,B1,0.586,wordfreq,travel,,,,,,,,,,,,false,
-w_approach,word,approach,noun,pre2,B1,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_defense,word,defense,noun,pre2,B1,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_active,word,active,adjective,pre2,B1,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_civil,word,civil,adjective,pre2,B1,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_independent,word,independent,adjective,pre2,B1,0.586,wordfreq,general,,,,,,,,,,,,false,
-w_operation,word,operation,noun,pre2,B1,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_organization,word,organization,noun,pre2,B1,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_awesome,word,awesome,adjective,pre2,B1,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_commercial,word,commercial,adjective,pre2,B1,0.584,wordfreq,general,,,,,,,,,,,,false,
-w_analysis,word,analysis,noun,pre2,B1,0.582,wordfreq,school,,,,,,,,,,,,false,
-w_marriage,word,marriage,noun,pre2,B1,0.582,wordfreq,home;people,,,,,,,,,,,,false,
-w_skin,word,skin,noun,pre2,B1,0.582,wordfreq,health,,,,,,,,,,,,false,
-w_thus,word,thus,adverb,pre2,B1,0.582,wordfreq,general,,,,,,,,,,,,false,
-w_disease,word,disease,noun,pre2,B1,0.58,wordfreq,health;travel,,,,,,,,,,,,false,
-w_professor,word,professor,noun,pre2,B1,0.58,wordfreq,people;school;work,,,,,,,,,,,,false,
-w_directly,word,directly,adverb,pre2,B1,0.58,wordfreq,general,,,,,,,,,,,,false,
-w_reality,word,reality,noun,pre2,B1,0.578,wordfreq,general,,,,,,,,,,,,false,
-w_effective,word,effective,adjective,pre2,B1,0.578,wordfreq,general,,,,,,,,,,,,false,
-w_highly,word,highly,adverb,pre2,B1,0.578,wordfreq,general,,,,,,,,,,,,false,
-w_agreement,word,agreement,noun,pre2,B1,0.576,wordfreq,work,,,,,,,,,,,,false,
-w_comment,word,comment,noun,pre2,B1,0.576,wordfreq,general,,,,,,,,,,,,false,
-w_equipment,word,equipment,noun,pre2,B1,0.576,wordfreq,general,,,,,,,,,,,,false,
-w_theory,word,theory,noun,pre2,B1,0.576,wordfreq,school,,,,,,,,,,,,false,
-w_eventually,word,eventually,adverb,pre2,B1,0.576,wordfreq,general,,,,,,,,,,,,false,
-w_otherwise,word,otherwise,adverb,pre2,B1,0.576,wordfreq,general,,,,,,,,,,,,false,
-w_cell,word,cell,noun,pre2,B1,0.574,wordfreq,school,,,,,,,,,,,,false,
-w_economy,word,economy,noun,pre2,B1,0.574,wordfreq,home;work,,,,,,,,,,,,false,
-w_foot,word,foot,noun,pre2,B1,0.574,wordfreq,health,,,,,,,,,,,,false,
-w_mission,word,mission,noun,pre2,B1,0.574,wordfreq,general,,,,,,,,,,,,false,
-w_politics,word,politics,noun,pre2,B1,0.574,wordfreq,school;society,,,,,,,,,,,,false,
-w_status,word,status,noun,pre2,B1,0.574,wordfreq,work,,,,,,,,,,,,false,
-w_mass,word,mass,adjective,pre2,B1,0.574,wordfreq,general,,,,,,,,,,,,false,
-w_application,word,application,noun,pre2,B1,0.572,wordfreq,school;work,,,,,,,,,,,,false,
-w_location,word,location,noun,pre2,B1,0.572,wordfreq,general,,,,,,,,,,,,false,
-w_complex,word,complex,adjective,pre2,B1,0.572,wordfreq,general,,,,,,,,,,,,false,
-w_channel,word,channel,noun,pre2,B1,0.57,wordfreq,free,,,,,,,,,,,,false,
-w_protection,word,protection,noun,pre2,B1,0.57,wordfreq,general,,,,,,,,,,,,false,
-w_northern,word,northern,adjective,pre2,B1,0.57,wordfreq,general,,,,,,,,,,,,false,
-w_demand,word,demand,noun,pre2,B1,0.568,wordfreq,general,,,,,,,,,,,,false,
-w_engine,word,engine,noun,pre2,B1,0.568,wordfreq,travel;work,,,,,,,,,,,,false,
-w_southern,word,southern,adjective,pre2,B1,0.568,wordfreq,general,,,,,,,,,,,,false,
-w_score,word,score,noun,pre2,B1,0.566,wordfreq,school,,,,,,,,,,,,false,
-w_surface,word,surface,noun,pre2,B1,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_critical,word,critical,adjective,pre2,B1,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_digital,word,digital,adjective,pre2,B1,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_mental,word,mental,adjective,pre2,B1,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_totally,word,totally,adverb,pre2,B1,0.566,wordfreq,general,,,,,,,,,,,,false,
-w_benefit,word,benefit,noun,pre2,B1,0.564,wordfreq,work,,,,,,,,,,,,false,
-w_fund,word,fund,noun,pre2,B1,0.564,wordfreq,society,,,,,,,,,,,,false,
-w_authority,word,authority,noun,pre2,B1,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_basis,word,basis,noun,pre2,B1,0.562,wordfreq,school,,,,,,,,,,,,false,
-w_foundation,word,foundation,noun,pre2,B1,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_gain,word,gain,noun,pre2,B1,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_rise,word,rise,noun,pre2,B1,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_supply,word,supply,noun,pre2,B1,0.562,wordfreq,work,,,,,,,,,,,,false,
-w_weird,word,weird,adjective,pre2,B1,0.562,wordfreq,general,,,,,,,,,,,,false,
-w_artist,word,artist,noun,pre2,B1,0.56,wordfreq,free;people;work,,,,,,,,,,,,false,
-w_edition,word,edition,noun,pre2,B1,0.56,wordfreq,school,,,,,,,,,,,,false,
-w_engineering,word,engineering,noun,pre2,B1,0.56,wordfreq,home;school;work,,,,,,,,,,,,false,
-w_institute,word,institute,noun,pre2,B1,0.56,wordfreq,school,,,,,,,,,,,,false,
-w_option,word,option,noun,pre2,B1,0.56,wordfreq,general,,,,,,,,,,,,false,
-w_obviously,word,obviously,adverb,pre2,B1,0.56,wordfreq,general,,,,,,,,,,,,false,
-w_firm,word,firm,noun,pre2,B1,0.558,wordfreq,free,,,,,,,,,,,,false,
-w_spirit,word,spirit,noun,pre2,B1,0.558,wordfreq,general,,,,,,,,,,,,false,
-w_fifth,word,fifth,noun,pre2,B1,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_van,word,van,noun,pre2,B1,0.556,wordfreq,travel,,,,,,,,,,,,false,
-w_require,word,require,verb,pre2,B1,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_aware,word,aware,adjective,pre2,B1,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_eastern,word,eastern,adjective,pre2,B1,0.556,wordfreq,general,,,,,,,,,,,,false,
-w_concept,word,concept,noun,pre2,B1,0.554,wordfreq,general,,,,,,,,,,,,false,
-w_journal,word,journal,noun,pre2,B1,0.554,wordfreq,free;home,,,,,,,,,,,,false,
-w_leadership,word,leadership,noun,pre2,B1,0.554,wordfreq,general,,,,,,,,,,,,false,
-w_length,word,length,noun,pre2,B1,0.554,wordfreq,general,,,,,,,,,,,,false,
-w_prove,word,prove,verb,pre2,B1,0.554,wordfreq,general,,,,,,,,,,,,false,
-w_rare,word,rare,adjective,pre2,B1,0.554,wordfreq,general,,,,,,,,,,,,false,
-w_ad,word,ad,noun,pre2,B1,0.552,wordfreq,society,,,,,,,,,,,,false,
-w_connection,word,connection,noun,pre2,B1,0.552,wordfreq,general,,,,,,,,,,,,false,
-w_fellow,word,fellow,noun,pre2,B1,0.552,wordfreq,general,,,,,,,,,,,,false,
-w_vehicle,word,vehicle,noun,pre2,B1,0.552,wordfreq,travel,,,,,,,,,,,,false,
-w_volume,word,volume,noun,pre2,B1,0.552,wordfreq,school,,,,,,,,,,,,false,
-w_aid,word,aid,noun,pre2,B1,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_guide,word,guide,noun,pre2,B1,0.55,wordfreq,people;travel,,,,,,,,,,,,false,
-w_investigation,word,investigation,noun,pre2,B1,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_responsibility,word,responsibility,noun,pre2,B1,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_cultural,word,cultural,adjective,pre2,B1,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_slightly,word,slightly,adverb,pre2,B1,0.55,wordfreq,general,,,,,,,,,,,,false,
-w_taste,word,taste,verb,pre2,B1,0.546,wordfreq,general,,,,,,,,,,,,false,
-w_solid,word,solid,adjective,pre2,B1,0.546,wordfreq,general,,,,,,,,,,,,false,
-w_transfer,word,transfer,verb,pre2,B1,0.544,wordfreq,general,,,,,,,,,,,,false,
-w_massive,word,massive,adjective,pre2,B1,0.544,wordfreq,general,,,,,,,,,,,,false,
-w_regional,word,regional,adjective,pre2,B1,0.544,wordfreq,general,,,,,,,,,,,,false,
-w_upper,word,upper,adjective,pre2,B1,0.544,wordfreq,general,,,,,,,,,,,,false,
-w_entirely,word,entirely,adverb,pre2,B1,0.544,wordfreq,general,,,,,,,,,,,,false,
-w_remove,word,remove,verb,pre2,B1,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_alternative,word,alternative,adjective,pre2,B1,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_industrial,word,industrial,adjective,pre2,B1,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_joint,word,joint,adjective,pre2,B1,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_vice,word,vice,adjective,pre2,B1,0.542,wordfreq,general,,,,,,,,,,,,false,
-w_ensure,word,ensure,verb,pre2,B1,0.54,wordfreq,general,,,,,,,,,,,,false,
-w_limit,word,limit,verb,pre2,B1,0.54,wordfreq,general,,,,,,,,,,,,false,
-w_launch,word,launch,verb,pre2,B1,0.538,wordfreq,general,,,,,,,,,,,,false,
-w_update,word,update,verb,pre2,B1,0.538,wordfreq,general,,,,,,,,,,,,false,
-w_honestly,word,honestly,adverb,pre2,B1,0.538,wordfreq,general,,,,,,,,,,,,false,
-w_flow,word,flow,verb,pre2,B1,0.536,wordfreq,general,,,,,,,,,,,,false,
-w_grant,word,grant,verb,pre2,B1,0.534,wordfreq,general,,,,,,,,,,,,false,
-w_relatively,word,relatively,adverb,pre2,B1,0.532,wordfreq,general,,,,,,,,,,,,false,
-w_advance,word,advance,verb,pre2,B1,0.53,wordfreq,general,,,,,,,,,,,,false,
-w_finance,word,finance,verb,pre2,B1,0.53,wordfreq,general,,,,,,,,,,,,false,
-w_maintain,word,maintain,verb,pre2,B1,0.53,wordfreq,general,,,,,,,,,,,,false,
-w_measure,word,measure,verb,pre2,B1,0.53,wordfreq,general,,,,,,,,,,,,false,
-w_lay,word,lay,verb,pre2,B1,0.528,wordfreq,general,,,,,,,,,,,,false,
-w_approximately,word,approximately,adverb,pre2,B1,0.528,wordfreq,general,,,,,,,,,,,,false,
-w_properly,word,properly,adverb,pre2,B1,0.528,wordfreq,general,,,,,,,,,,,,false,
-w_determine,word,determine,verb,pre2,B1,0.526,wordfreq,general,,,,,,,,,,,,false,
-w_whenever,word,whenever,adverb,pre2,B1,0.526,wordfreq,general,,,,,,,,,,,,false,
-w_stream,word,stream,verb,pre2,B1,0.524,wordfreq,general,,,,,,,,,,,,false,
-w_typically,word,typically,adverb,pre2,B1,0.524,wordfreq,general,,,,,,,,,,,,false,
-w_largely,word,largely,adverb,pre2,B1,0.522,wordfreq,general,,,,,,,,,,,,false,
-w_cycle,word,cycle,verb,pre2,B1,0.52,wordfreq,general,,,,,,,,,,,,false,
-w_hang,word,hang,verb,pre2,B1,0.52,wordfreq,general,,,,,,,,,,,,false,
-w_reserve,word,reserve,verb,pre2,B1,0.52,wordfreq,general,,,,,,,,,,,,false,
-w_switch,word,switch,verb,pre2,B1,0.52,wordfreq,general,,,,,,,,,,,,false,
-w_deserve,word,deserve,verb,pre2,B1,0.518,wordfreq,general,,,,,,,,,,,,false,
-w_register,word,register,verb,pre2,B1,0.518,wordfreq,general,,,,,,,,,,,,false,
-w_assume,word,assume,verb,pre2,B1,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_shift,word,shift,verb,pre2,B1,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_tend,word,tend,verb,pre2,B1,0.514,wordfreq,general,,,,,,,,,,,,false,
-w_counter,word,counter,verb,pre2,B1,0.512,wordfreq,general,,,,,,,,,,,,false,
-w_promote,word,promote,verb,pre2,B1,0.512,wordfreq,general,,,,,,,,,,,,false,
-w_suppose,word,suppose,verb,pre2,B1,0.512,wordfreq,general,,,,,,,,,,,,false,
-w_respond,word,respond,verb,pre2,B1,0.506,wordfreq,general,,,,,,,,,,,,false,
-w_recognize,word,recognize,verb,pre2,B1,0.504,wordfreq,general,,,,,,,,,,,,false,
-w_contain,word,contain,verb,pre2,B1,0.5,wordfreq,general,,,,,,,,,,,,false,
-w_lift,word,lift,verb,pre2,B1,0.5,wordfreq,general,,,,,,,,,,,,false,
-w_rid,word,rid,verb,pre2,B1,0.5,wordfreq,general,,,,,,,,,,,,false,
-w_ignore,word,ignore,verb,pre2,B1,0.496,wordfreq,general,,,,,,,,,,,,false,
-w_defend,word,defend,verb,pre2,B1,0.494,wordfreq,general,,,,,,,,,,,,false,
-w_format,word,format,verb,pre2,B1,0.494,wordfreq,general,,,,,,,,,,,,false,
-w_occur,word,occur,verb,pre2,B1,0.494,wordfreq,general,,,,,,,,,,,,false,
-w_suffer,word,suffer,verb,pre2,B1,0.49,wordfreq,general,,,,,,,,,,,,false,
-w_assist,word,assist,verb,pre2,B1,0.484,wordfreq,general,,,,,,,,,,,,false,
-w_participate,word,participate,verb,pre2,B1,0.484,wordfreq,general,,,,,,,,,,,,false,
-w_soil,word,soil,verb,pre2,B1,0.484,wordfreq,general,,,,,,,,,,,,false,
-w_confirm,word,confirm,verb,pre2,B1,0.48,wordfreq,general,,,,,,,,,,,,false,
-w_hire,word,hire,verb,pre2,B1,0.48,wordfreq,general,,,,,,,,,,,,false,
-w_obtain,word,obtain,verb,pre2,B1,0.48,wordfreq,general,,,,,,,,,,,,false,
-w_recall,word,recall,verb,pre2,B1,0.48,wordfreq,general,,,,,,,,,,,,false,
-w_associate,word,associate,verb,pre2,B1,0.478,wordfreq,general,,,,,,,,,,,,false,
-w_compete,word,compete,verb,pre2,B1,0.478,wordfreq,general,,,,,,,,,,,,false,
-w_refuse,word,refuse,verb,pre2,B1,0.478,wordfreq,general,,,,,,,,,,,,false,
-w_connect,word,connect,verb,pre2,B1,0.476,wordfreq,general,,,,,,,,,,,,false,
-w_occasion,word,occasion,verb,pre2,B1,0.476,wordfreq,general,,,,,,,,,,,,false,
-w_monitor,word,monitor,verb,pre2,B1,0.474,wordfreq,general,,,,,,,,,,,,false,
-w_settle,word,settle,verb,pre2,B1,0.474,wordfreq,general,,,,,,,,,,,,false,
-w_engage,word,engage,verb,pre2,B1,0.472,wordfreq,general,,,,,,,,,,,,false,
-w_regard,word,regard,verb,pre2,B1,0.472,wordfreq,general,,,,,,,,,,,,false,
+w_understand,word,understand,verb,g3,A2,0.674,wordfreq,school,2,わかる、{理解|りかい}する,言っていることや意味が、頭の中でわかること,I don't understand this question.,この{質問|しつもん}がわからない。,Do you understand my English?,わたしの{英語|えいご}、わかる？,understand English;understand each other,f_understand,w_explain,,false,Claude下書き（方針v1）
+w_probably,word,probably,adverb,g3,A2,0.674,wordfreq,general,2,たぶん、おそらく,はっきりしないけれど、きっとそうだろうと思う気持ち,It will probably rain tomorrow.,明日はたぶん雨だ。,Aya is probably at home now.,アヤは今たぶん家にいるよ。,,f_probable,w_perhaps,,false,Claude下書き（方針v1）
+w_experience,word,experience,noun,g3,A2,0.654,wordfreq,free,3,{経験|けいけん},自分でじっさいにやってみたり、見たりしたこと,Camping was a great experience.,キャンプはすばらしい{経験|けいけん}だった。,Ken has a lot of experience in swimming.,ケンは水泳の{経験|けいけん}がたくさんある。,a good experience;have experience,f_experience,,,false,Claude下書き（方針v1）
+w_chance,word,chance,noun,g3,A2,0.652,wordfreq,general,2,{機会|きかい}、チャンス,何かをするのに、ちょうどよいとき,This is a good chance to speak English.,これは{英語|えいご}を話すいいチャンスだ。,I had a chance to meet a famous player.,有名な{選手|せんしゅ}に会うチャンスがあった。,have a chance to ~;by chance,f_chance,w_choice,,false,Claude下書き（方針v1）
+w_similar,word,similar,adjective,g3,A2,0.642,wordfreq,general,2,にている,まったく同じではないが、近いようす,My bag is similar to yours.,わたしのかばんは、きみのとにている。,These two words look similar.,この二つの{単語|たんご}は、見た目がにている。,be similar to ~,f_similar,w_common,,false,Claude下書き（方針v1）
+w_perfect,word,perfect,adjective,g3,A2,0.64,wordfreq,general,2,かんぺきな、ぴったりの,まちがいや足りないところが、一つもないようす,Your answer is perfect!,きみの答えはかんぺきだ！,Today is a perfect day for a picnic.,今日はピクニックにぴったりの日だ。,a perfect day,f_perfect,,,false,Claude下書き（方針v1）
+w_natural,word,natural,adjective,g3,A2,0.622,wordfreq,nature,2,{自然|しぜん}の、ふつうの,人が作ったものではなく、はじめからあるようす,We walked in a natural forest.,{自然|しぜん}のままの森を歩いた。,It is natural to be tired after running.,走った後につかれるのは、ふつうのことだ。,natural food,f_nature,w_normal,,false,Claude下書き（方針v1）
+w_popular,word,popular,adjective,g3,A2,0.614,wordfreq,free,1,人気がある,,This game is popular with children.,このゲームは子どもたちに人気がある。,Soccer is very popular in Japan.,日本ではサッカーがとても人気だ。,be popular with ~,f_popular,w_public,,false,Claude下書き（方針v1）
+w_safe,word,safe,adjective,g3,A2,0.614,wordfreq,town,1,安全な、あぶなくない,,It is safe to swim here.,ここは泳いでも安全だ。,Please keep your money in a safe place.,お金は安全な場所にしまってね。,a safe place;stay safe,f_safe,,,false,Claude下書き（方針v1）
+w_earth,word,earth,noun,g3,A2,0.612,wordfreq,nature;science,1,地球,,The earth goes around the sun.,地球は太陽のまわりを回っている。,Let's keep the earth clean.,地球をきれいにしておこう。,on the earth,f_earth,,,false,Claude下書き（方針v1）
+w_recently,word,recently,adverb,g3,A2,0.604,wordfreq,general,2,{最近|さいきん},少し前から今までのあいだ,I started piano lessons recently.,{最近|さいきん}ピアノを習い始めた。,Have you seen Ken recently?,{最近|さいきん}ケンに会った？,,f_recent,,,false,Claude下書き（方針v1）
+w_population,word,population,noun,g3,A2,0.602,wordfreq,society;town,3,人口,ある場所に住んでいる人の数,The population of this town is small.,この町の人口は少ない。,Tokyo has a large population.,東京は人口が多い。,a large population,f_population,,,false,Claude下書き（方針v1）
+w_nature,word,nature,noun,g3,A2,0.596,wordfreq,nature,2,{自然|しぜん},山や海、動物や草木など、人が作ったものではないもの,I love walking in nature.,{自然|しぜん}の中を歩くのが大すきだ。,We can learn a lot from nature.,{自然|しぜん}から多くのことを学べる。,in nature,f_nature,,,false,Claude下書き（方針v1）
+w_explain,word,explain,verb,g3,A2,0.578,wordfreq,school,2,{説明|せつめい}する,人にわかるように、くわしく話すこと,Can you explain this game to me?,このゲームのやり方を{説明|せつめい}してくれる？,My teacher explained the word again.,先生がその{単語|たんご}をもう一度{説明|せつめい}してくれた。,explain A to B,f_explain,w_understand,,false,Claude下書き（方針v1）
+w_avoid,word,avoid,verb,g3,A2,0.574,wordfreq,health,2,さける、よける,いやなことやあぶないものに、近づかないようにすること,Cats avoid water.,ネコは水をさける。,I avoid sweet food before dinner.,夕ごはんの前は、あまいものを食べないようにしている。,avoid ~ing,f_avoid,w_prevent,,false,Claude下書き（方針v1）
+w_receive,word,receive,verb,g3,A2,0.57,wordfreq,home,1,受け取る,,I received a letter from my grandmother.,おばあちゃんから手紙を受け取った。,Did you receive my email?,わたしのメール、とどいた？,receive a letter,f_receive,w_accept,,false,Claude下書き（方針v1）
+w_improve,word,improve,verb,g3,A2,0.558,wordfreq,school,2,よくする、{上達|じょうたつ}する,前よりもよくなること、よくすること,I want to improve my English.,{英語|えいご}をもっと上手にしたい。,My piano playing improved a lot.,わたしのピアノはとても上手になった。,improve one's English,f_improve,w_increase,,false,Claude下書き（方針v1）
+w_prevent,word,prevent,verb,g3,A2,0.558,wordfreq,health,3,ふせぐ,悪いことがおこらないように、前もって止めること,Washing your hands prevents colds.,手をあらうと、かぜをふせげる。,The rain prevented us from playing outside.,雨のせいで、外で遊べなかった。,prevent A from ~ing,f_prevent,w_avoid,,false,Claude下書き（方針v1）
+w_decide,word,decide,verb,g3,A2,0.556,wordfreq,people,2,決める,いくつかの中から、どれにするかを決めること,I decided to join the swimming club.,水泳クラブに入ることに決めた。,We can't decide where to go.,どこに行くか決められない。,decide to ~;decide on ~,f_decide,w_choice,,false,Claude下書き（方針v1）
+w_prepare,word,prepare,verb,g3,A2,0.51,wordfreq,home,1,{準備|じゅんび}する、用意する,,Dad is preparing dinner in the kitchen.,お父さんが台所で夕ごはんの用意をしている。,Let's prepare for the test.,テストの{準備|じゅんび}をしよう。,prepare for ~;prepare dinner,f_prepare,w_provide,,false,Claude下書き（方針v1）
+w_decision,word,decision,noun,pre2,B1,0.618,wordfreq,people,3,決めること、{決心|けっしん},どうするかを決めること、決めたこと,It was a hard decision.,それは決めるのがむずかしかった。,You need to make a decision now.,今すぐ決めないといけないよ。,make a decision,f_decide,,,false,Claude下書き（方針v1）
+w_safety,word,safety,noun,pre2,B1,0.594,wordfreq,health,2,安全,あぶなくないこと,Hold my hand for safety.,安全のために、手をつなごう。,Safety is the most important thing.,安全がいちばん大切だ。,for safety,f_safe,,,false,Claude下書き（方針v1）
+w_protect,word,protect,verb,pre2,B1,0.584,wordfreq,nature,2,守る,あぶないことから、大切なものを守ること,We should protect animals in the forest.,森の動物を守るべきだ。,Wear a hat to protect your head from the sun.,日ざしから頭を守るために、ぼうしをかぶろう。,protect A from B,f_protect,w_prevent,,false,Claude下書き（方針v1）
+w_damage,word,damage,noun,pre2,B1,0.58,wordfreq,nature,2,{被害|ひがい}、きず,こわれたり、きずついたりすること,The strong wind did damage to the trees.,強い風で木に{被害|ひがい}が出た。,There was no damage to the car.,車にきずはなかった。,do damage to ~,f_damage,,,false,Claude下書き（方針v1）
+w_responsible,word,responsible,adjective,pre2,B1,0.576,wordfreq,people,3,{責任|せきにん}がある、係である,自分のやることを、さいごまでやるべきこと,I am responsible for feeding the fish.,魚にえさをやるのは、わたしの係だ。,Who is responsible for cleaning the classroom?,教室のそうじは、だれの係？,be responsible for ~,f_responsible,,,false,Claude下書き（方針v1）
+w_distance,word,distance,noun,pre2,B1,0.57,wordfreq,travel,2,{距離|きょり}、遠く,二つの場所のあいだの長さ,The distance from my house to school is short.,家から学校までの{距離|きょり}は短い。,I saw a big ship in the distance.,遠くに大きな船が見えた。,in the distance,f_distance,,,false,Claude下書き（方針v1）
+w_waste,word,waste,noun,pre2,B1,0.562,wordfreq,nature,2,むだ、ごみ,使わずにすてるもの、むだにすること,Don't make a waste of food.,食べものをむだにしないでね。,Put kitchen waste in this box.,台所のごみはこの箱に入れてね。,a waste of time;food waste,f_waste,,,false,Claude下書き（方針v1）
+w_progress,word,progress,noun,pre2,B1,0.556,wordfreq,school,3,進歩、{上達|じょうたつ},前よりよくなって、先にすすむこと,You made great progress in English!,{英語|えいご}がとても{上達|じょうたつ}したね！,Ken is making progress in swimming.,ケンは水泳がどんどん上手になっている。,make progress,f_progress,w_process,,false,Claude下書き（方針v1）
+w_proud,word,proud,adjective,pre2,B1,0.556,wordfreq,people,2,ほこりに思う、じまんの,自分や家族のしたことを、すばらしいと思う気持ち,I am proud of my sister.,わたしのお姉さんはじまんのお姉さんだ。,Dad was very proud of me.,お父さんは、わたしのことをとてもほこらしく思った。,be proud of ~,f_proud,,,false,Claude下書き（方針v1）
+w_balance,word,balance,noun,pre2,B1,0.552,wordfreq,health,2,バランス、つり合い,どちらにもかたよらず、ちょうどよいようす,I lost my balance and fell.,バランスをくずして、ころんだ。,Riding a bike needs good balance.,自転車に乗るには、うまくバランスをとることが大切だ。,lose one's balance,f_balance,,,false,Claude下書き（方針v1）
+w_unique,word,unique,adjective,pre2,B1,0.55,wordfreq,general,2,ほかにない、めずらしい,ほかにはない、それだけのとくべつなようす,This shell has a unique color.,この貝がらは、めずらしい色をしている。,Everyone is unique.,一人一人が、ほかにいないとくべつな人だ。,,f_unique,,,false,Claude下書き（方針v1）
+w_reduce,word,reduce,verb,pre2,B1,0.546,wordfreq,nature,2,{減|へ}らす,数や{量|りょう}を少なくすること,Let's reduce the paper we use.,使う紙を{減|へ}らそう。,Riding a bike can reduce air pollution.,自転車に乗ると、空気のよごれを{減|へ}らせる。,reduce waste,f_reduce,w_increase,,false,Claude下書き（方針v1）
+w_honest,word,honest,adjective,pre2,B1,0.546,wordfreq,people,2,正直な,うそをつかず、本当のことを言うようす,Please be honest with me.,わたしには正直に話して。,Emma is an honest girl.,エマは正直な女の子だ。,be honest with ~,f_honest,,,false,Claude下書き（方針v1）
+w_suddenly,word,suddenly,adverb,pre2,B1,0.538,wordfreq,general,1,急に、とつぜん,,"Suddenly, it started to rain.",急に雨がふり出した。,The dog suddenly ran to the door.,犬が急にドアまで走っていった。,,f_sudden,,,false,Claude下書き（方針v1）
+w_recommend,word,recommend,verb,pre2,B1,0.522,wordfreq,free,2,すすめる,いいと思うものを、人に教えてあげること,Can you recommend a good book?,いい本をおしえてくれる？,I recommend this cake.,このケーキがおすすめだよ。,,f_recommend,,,false,Claude下書き（方針v1）
+w_affect,word,affect,verb,pre2,B1,0.518,wordfreq,nature,3,{影響|えいきょう}する,あることが、ほかのものをかえてしまうこと,Bad weather affects the trains.,悪い天気は電車に{影響|えいきょう}する。,The cold weather affected the vegetables.,寒さで{野菜|やさい}がうまく{育|そだ}たなかった。,,f_affect,w_effect,,false,Claude下書き（方針v1）
+w_afford,word,afford,verb,pre2,B1,0.514,wordfreq,town,3,（お金や時間の）よゆうがある,お金や時間が足りていて、何かができること,I can't afford this toy now.,今はこのおもちゃを買うお金がない。,My family can afford a trip this summer.,今年の夏は、家族で旅行に行くよゆうがある。,can afford to ~,f_afford,,,false,Claude下書き（方針v1）
+w_attend,word,attend,verb,pre2,B1,0.51,wordfreq,school,2,{出席|しゅっせき}する、{参加|さんか}する,会や学校などに行って、{加|くわ}わること,I attended my cousin's wedding.,いとこの{結婚式|けっこんしき}に{出席|しゅっせき}した。,All students must attend the meeting.,{生徒|せいと}は全員、その会に{出席|しゅっせき}しなければならない。,attend school;attend a meeting,f_attend,,,false,Claude下書き（方針v1）
+w_deliver,word,deliver,verb,pre2,B1,0.51,wordfreq,town,1,{配達|はいたつ}する、とどける,,The man delivers pizza by bike.,その男の人は自転車でピザを{配達|はいたつ}する。,Your box will be delivered tomorrow.,きみの荷物は明日とどくよ。,deliver a letter,f_deliver,w_receive,,false,Claude下書き（方針v1）
+w_rescue,word,rescue,verb,pre2,B1,0.496,wordfreq,town,1,{救助|きゅうじょ}する、助け出す,,The police rescued a little dog.,{警察|けいさつ}が子犬を助け出した。,They rescued a cat from a tall tree.,その人たちは、高い木からネコを助け出した。,,f_rescue,w_protect,,false,Claude下書き（方針v1）
+w_even,word,even,adverb,g3,A2,0.798,wordfreq,general,2,～でさえ、～も,ふつうはそうならないのに、それでも、という気持ち,Even my little brother can swim.,弟でさえ泳げる。,It was cold even in May.,5月なのに寒かった。,even if ~,f_even,w_ever,,false,Claude下書き（方針v1）
+w_part,word,part,noun,g3,A2,0.756,wordfreq,general,2,部分、一部,ぜんたいの中の一つ,This is my favorite part of the story.,ここがお話の中でいちばんすきなところだ。,I want to take part in the game.,その{試合|しあい}に{参加|さんか}したい。,take part in ~;a part of ~,f_part,,,false,Claude下書き（方針v1）
+w_state,word,state,noun,g3,A2,0.756,wordfreq,society,2,州、{状態|じょうたい},アメリカなどで、国の中を分けたひとつの{地域|ちいき},Emma lives in a big state in America.,エマはアメリカの大きな州に住んでいる。,My room is in a bad state.,わたしの部屋はひどいありさまだ。,the state of ~,f_state,,,false,Claude下書き（方針v1）
+w_next,word,next,adverb,g3,A2,0.74,wordfreq,general,1,次に、この次は,,What should I do next?,次は何をしたらいい？,"Next, put the eggs in the bowl.",次に、たまごをボウルに入れてね。,next time,f_next,,,false,Claude下書き（方針v1）
+w_ever,word,ever,adverb,g3,A2,0.732,wordfreq,general,2,今までに、いつか,これまでに一度でも、という気持ち,Have you ever seen a panda?,パンダを見たことがある？,This is the best cake I have ever eaten.,こんなにおいしいケーキは食べたことがない。,have ever ~,f_ever,w_even,,false,Claude下書き（方針v1）
+w_company,word,company,noun,g3,A2,0.72,wordfreq,work,2,会社,人が集まって、ものを作ったり売ったりするところ,My uncle works for a toy company.,おじさんはおもちゃの会社で{働|はたら}いている。,This company makes shoes.,この会社はくつを作っている。,work for a company,f_company,,,false,Claude下書き（方針v1）
+w_thought,word,thought,noun,g3,A2,0.718,wordfreq,people,3,考え,頭の中で思ったこと,That's a good thought!,それはいい考えだね！,I had a happy thought about summer.,夏のことを考えて、楽しい気持ちになった。,,f_think,,,false,Claude下書き（方針v1）
+w_however,word,however,adverb,g3,A2,0.716,wordfreq,general,2,しかし、けれども,前に言ったことと、ちがうことを言うときのことば,"I like dogs. However, I can't have one.",犬がすき。でも、かうことはできない。,"It was rainy. However, we had fun.",雨だった。けれども楽しかった。,,f_however,,,false,Claude下書き（方針v1）
+w_government,word,government,noun,g3,A2,0.714,wordfreq,society,3,{政府|せいふ},国のことを決めて、動かす人たちのあつまり,The government made a new school rule.,{政府|せいふ}が学校の新しいきまりを作った。,The government helps old people.,{政府|せいふ}はお年よりを助けている。,the Japanese government,f_govern,,,false,Claude下書き（方針v1）
+w_public,word,public,noun,g3,A2,0.714,wordfreq,society,2,{一般|いっぱん}の人々、人前,だれでも使ってよいこと、みんなのこと,The park is open to the public.,その公園はだれでも入れる。,She sang in public for the first time.,その子は、はじめて人前で歌った。,in public;open to the public,f_public,w_popular,,false,Claude下書き（方針v1）
+w_system,word,system,noun,g3,A2,0.712,wordfreq,society,3,しくみ、{制度|せいど},いくつかのものが、つながっていっしょに動くしくみ,The school has a new lunch system.,学校のきゅう食のしくみが新しくなった。,Our town has a good bus system.,町のバスのしくみはよくできている。,,f_system,,,false,Claude下書き（方針v1）
+w_enough,word,enough,adverb,g3,A2,0.708,wordfreq,general,2,十分に、じゅうぶん,足りていて、それ{以上|いじょう}いらないようす,I am old enough to go alone.,一人で行ける年だよ。,Are you warm enough?,じゅうぶんあたたかい？,~ enough to ...,f_enough,,,false,Claude下書き（方針v1）
+w_support,word,support,noun,g3,A2,0.706,wordfreq,people,2,{応援|おうえん}、ささえ,こまっている人を助けたり、はげましたりすること,Thank you for your support.,{応援|おうえん}してくれてありがとう。,The team needs our support.,チームにはみんなの{応援|おうえん}が{必要|ひつよう}だ。,thanks to one's support,f_support,,,false,Claude下書き（方針v1）
+w_power,word,power,noun,g3,A2,0.704,wordfreq,science,2,力、電気,ものを動かす力。電気のことも言う,The power went out last night.,{昨日|きのう}の夜、{停電|ていでん}した。,The sun has a lot of power.,太陽には大きな力がある。,power of ~,f_power,w_force,,false,Claude下書き（方針v1）
+w_national,word,national,adjective,g3,A2,0.702,wordfreq,society,2,国の、{国立|こくりつ}の,国ぜんたいの、国が作った,We went to a national park.,{国立公園|こくりつこうえん}に行った。,Sumo is a national sport of Japan.,すもうは日本の国のスポーツだ。,a national park,f_nation,,,false,Claude下書き（方針v1）
+w_far,word,far,adverb,g3,A2,0.7,wordfreq,travel,1,遠くに,,My school is far from my house.,学校は家から遠い。,How far is the station?,駅までどのくらい遠いの？,far from ~;how far,f_far,,,false,Claude下書き（方針v1）
+w_actually,word,actually,adverb,g3,A2,0.698,wordfreq,general,2,じつは、本当は,思っていたこととちがって、本当は,"Actually, I don't like carrots.",じつは、ニンジンがすきじゃないんだ。,"Ken looks quiet, but he actually talks a lot.",ケンはおとなしそうだけど、本当はよくしゃべる。,,f_actual,,,false,Claude下書き（方針v1）
+w_less,word,less,adverb,g3,A2,0.698,wordfreq,general,2,より少なく,ほかのものとくらべて、少ないようす,I watch TV less than before.,前よりテレビを見なくなった。,This bag is less heavy than that one.,このかばんは、あれよりも軽い。,less than ~,f_less,,,false,Claude下書き（方針v1）
+w_country,word,country,noun,g3,A2,0.696,wordfreq,society,1,国、いなか,,Canada is a big country.,カナダは大きな国だ。,My grandparents live in the country.,おじいちゃんとおばあちゃんは、いなかに住んでいる。,in the country,f_country,,,false,Claude下書き（方針v1）
+w_area,word,area,noun,g3,A2,0.692,wordfreq,town,2,{地域|ちいき}、場所,ある{広|ひろ}さをもった場所,There are many parks in this area.,このあたりには公園がたくさんある。,This is a quiet area.,ここはしずかな{地域|ちいき}だ。,in this area,f_area,,,false,Claude下書き（方針v1）
+w_law,word,law,noun,g3,A2,0.692,wordfreq,society,3,{法律|ほうりつ},国のきまり。みんなが守らないといけない,We must follow the law.,{法律|ほうりつ}は守らなければならない。,There is a law about bikes.,自転車についての{法律|ほうりつ}がある。,break the law,f_law,,,false,Claude下書き（方針v1）
+w_whole,word,whole,adjective,g3,A2,0.692,wordfreq,general,2,全部の、まるごとの,かけたところのない、ぜんたい,I ate the whole cake!,ケーキをまるごと食べちゃった！,We played soccer the whole day.,一日中サッカーをした。,the whole day;the whole world,f_whole,,,false,Claude下書き（方針v1）
+w_local,word,local,adjective,g3,A2,0.686,wordfreq,town,2,地元の、その土地の,自分の住んでいるあたりの,I go to the local library.,近所の図書館に行く。,We bought apples from a local farm.,地元の{農場|のうじょう}でリンゴを買った。,a local shop,f_local,,,false,Claude下書き（方針v1）
+w_fact,word,fact,noun,g3,A2,0.682,wordfreq,school,3,事実、本当のこと,じっさいにあった、本当のこと,It is a fact that the earth is round.,地球が丸いことは事実だ。,Tell me some fun facts about cats.,ネコのおもしろい話を教えて。,in fact,f_fact,,,false,Claude下書き（方針v1）
+w_level,word,level,noun,g3,A2,0.682,wordfreq,school,2,レベル、高さ,どのくらいできるか、どのくらい高いかの{度合|どあ}い,This game has ten levels.,このゲームには10のレベルがある。,The water level of the river is high.,川の水の高さが上がっている。,a high level,f_level,,,false,Claude下書き（方針v1）
+w_single,word,single,adjective,g3,A2,0.682,wordfreq,general,2,たった一つの、一人用の,一つだけ、一人だけ,I didn't make a single mistake.,一つもまちがえなかった。,I want a single bed.,一人用のベッドがほしい。,a single room,f_single,,,false,Claude下書き（方針v1）
+w_control,word,control,noun,g3,A2,0.68,wordfreq,people,3,{管理|かんり}、思いどおりに動かすこと,自分の思うとおりに動かしたり、おさえたりすること,The game uses easy controls.,このゲームはそうさがかんたんだ。,Keep the ball under control.,ボールをうまくあやつろう。,under control;lose control,f_control,,,false,Claude下書き（方針v1）
+w_south,word,south,noun,g3,A2,0.68,wordfreq,travel,1,南,,Birds fly south in winter.,鳥は冬になると南へとんでいく。,Okinawa is in the south of Japan.,{沖縄|おきなわ}は日本の南にある。,in the south,f_south,w_north,,false,Claude下書き（方針v1）
+w_research,word,research,noun,g3,A2,0.678,wordfreq,science,3,研究、調べること,知りたいことを、くわしく調べること,My sister does research on bees.,姉はハチの研究をしている。,Let's do some research about the moon.,月について調べよう。,do research on ~,f_research,,,false,Claude下書き（方針v1）
+w_university,word,university,noun,g3,A2,0.678,wordfreq,school,1,大学,,My cousin goes to university.,いとこは大学に通っている。,The university is near the sea.,その大学は海の近くにある。,go to university,f_university,,,false,Claude下書き（方針v1）
+w_air,word,air,noun,g3,A2,0.674,wordfreq,nature,1,空気,,Let's open the window and get some fresh air.,まどを開けて、新しい空気を入れよう。,The air in the mountains is clean.,山の空気はきれいだ。,fresh air,f_air,,,false,Claude下書き（方針v1）
+w_bit,word,bit,noun,g3,A2,0.674,wordfreq,general,2,少し,ほんのちょっとの{量|りょう},I am a bit tired.,少しつかれた。,Can you wait a bit?,ちょっと待ってくれる？,a bit,f_bit,,,false,Claude下書き（方針v1）
+w_hit,word,hit,verb,g3,A2,0.674,wordfreq,free,1,打つ、ぶつかる,,Ken hit the ball with the bat.,ケンはバットでボールを打った。,I hit my head on the door.,ドアに頭をぶつけた。,hit a ball,f_hit,,,false,Claude下書き（方針v1）
+w_international,word,international,adjective,g3,A2,0.672,wordfreq,society,2,{国際的|こくさいてき}な,いくつかの国にかかわる,We go to an international school.,わたしたちはインターナショナルスクールに通っている。,The airport has many international flights.,その空港には外国行きのびんがたくさんある。,an international school,f_nation,,,false,Claude下書き（方針v1）
+w_possible,word,possible,adjective,g3,A2,0.672,wordfreq,general,2,できる、ありうる,そうなるかもしれない、そうできる,Is it possible to go by bus?,バスで行くことはできる？,Please come as soon as possible.,できるだけ早く来てね。,as ~ as possible,f_possible,,,false,Claude下書き（方針v1）
+w_cause,word,cause,verb,g3,A2,0.67,wordfreq,general,2,ひきおこす、{原因|げんいん}となる,あることが、ほかのことをおこすもとになること,The rain caused the game to stop.,雨のせいで{試合|しあい}が止まった。,Too much candy can cause bad teeth.,あめを食べすぎると、むし{歯|ば}になることがある。,cause trouble,f_cause,,,false,Claude下書き（方針v1）
+w_human,word,human,adjective,g3,A2,0.67,wordfreq,science,2,人間の,動物ではなく、人の,A human body has many bones.,人間の体には、ほねがたくさんある。,This doll has a human face.,この人形は人間の顔をしている。,the human body,f_human,,,false,Claude下書き（方針v1）
+w_north,word,north,noun,g3,A2,0.668,wordfreq,travel,1,北,,Hokkaido is in the north of Japan.,北海道は日本の北にある。,The wind is coming from the north.,風が北からふいている。,in the north,f_north,w_south,,false,Claude下書き（方針v1）
+w_police,word,police,noun,g3,A2,0.666,wordfreq,town,1,{警察|けいさつ},,The police helped the lost boy.,{警察|けいさつ}が{迷子|まいご}の男の子を助けた。,Call the police for help.,こまったら{警察|けいさつ}をよんでね。,call the police;a police officer,f_police,,,false,Claude下書き（方針v1）
+w_low,word,low,adjective,g3,A2,0.666,wordfreq,general,1,{低|ひく}い,,The table is too low for me.,このテーブルはわたしには{低|ひく}すぎる。,The sun is low in the sky.,太陽が空の{低|ひく}いところにある。,a low price,f_low,,,false,Claude下書き（方針v1）
+w_deal,word,deal,noun,g3,A2,0.664,wordfreq,general,2,{量|りょう}、とりひき,「たくさん」という意味で使うことが多い,I learned a great deal from this book.,この本からたくさんのことを学んだ。,It's a deal!,それで決まりね！,a great deal of ~,f_deal,,,false,Claude下書き（方針v1）
+w_report,word,report,noun,g3,A2,0.664,wordfreq,school,2,{報告|ほうこく}、レポート,見たことや調べたことを、まとめて知らせるもの,I wrote a report about frogs.,カエルについてのレポートを書いた。,Did you see the weather report?,天気よほうを見た？,write a report;a weather report,f_report,,,false,Claude下書き（方針v1）
+w_third,word,third,adjective,g3,A2,0.664,wordfreq,general,1,三番目の,,My classroom is on the third floor.,わたしの教室は3{階|かい}にある。,This is my third time to visit Kyoto.,京都に来るのはこれで3回目だ。,the third time,f_three,,,false,Claude下書き（方針v1）
+w_rather,word,rather,adverb,g3,A2,0.664,wordfreq,general,3,むしろ、かなり,あることより、もう一つのほうがいい、という気持ち,I would rather stay home today.,今日はむしろ家にいたい。,It is rather cold this morning.,今朝はかなり寒い。,would rather ~;rather than ~,f_rather,,,false,Claude下書き（方針v1）
+w_further,word,further,adjective,g3,A2,0.662,wordfreq,general,2,さらに先の、もっと,今よりもっと先、もっとたくさん,"For further information, ask the teacher.",もっと知りたいことは、先生に聞いてね。,Let's walk a little further.,もう少し先まで歩こう。,,f_far,,,false,Claude下書き（方針v1）
+w_act,word,act,noun,g3,A2,0.66,wordfreq,people,3,行い、こうどう,人がすること,It was a kind act.,それは親切な行いだった。,Helping a friend is a good act.,友だちを助けるのはよい行いだ。,an act of kindness,f_act,,,false,Claude下書き（方針v1）
+w_major,word,major,adjective,g3,A2,0.66,wordfreq,general,2,大きな、主な,ほかよりも大切で、大きい,Tokyo is a major city.,東京は大きな都市だ。,This is a major problem.,これは大きな問題だ。,,f_major,w_main,,false,Claude下書き（方針v1）
+w_market,word,market,noun,g3,A2,0.658,wordfreq,town,1,市場、マーケット,,We buy fish at the market.,市場で魚を買う。,There is a flower market on Sundays.,日曜日には花の市がたつ。,a flower market,f_market,,,false,Claude下書き（方針v1）
+w_west,word,west,noun,g3,A2,0.658,wordfreq,travel,1,西,,The sun goes down in the west.,太陽は西にしずむ。,We drove west to the sea.,車で西の海に向かった。,in the west,f_west,w_east,,false,Claude下書き（方針v1）
+w_political,word,political,adjective,g3,A2,0.658,wordfreq,society,3,{政治|せいじ}の,国のことを決めるしごとにかかわる,We talked about a political problem in class.,{授業|じゅぎょう}で{政治|せいじ}の問題について話し合った。,My father reads political news.,父は{政治|せいじ}のニュースを読む。,,f_politics,,,false,Claude下書き（方針v1）
+w_quite,word,quite,adverb,g3,A2,0.658,wordfreq,general,2,かなり、とても,思っていたより、ずっと,The movie was quite good.,その{映画|えいが}はかなりよかった。,It is quite far from here.,ここからかなり遠い。,,f_quite,,,false,Claude下書き（方針v1）
+w_education,word,education,noun,g3,A2,0.656,wordfreq,school,3,{教育|きょういく},学校などで、知らないことを教えて学ばせること,Education is important for all children.,{教育|きょういく}はすべての子どもにとって大切だ。,Ms. Sato works in music education.,サトウ先生は音楽の{教育|きょういく}をしている。,music education,f_educate,,,false,Claude下書き（方針v1）
+w_final,word,final,noun,g3,A2,0.656,wordfreq,free,2,決勝{戦|せん},さいごの{試合|しあい},Our team got to the final!,わたしたちのチームが決勝に進んだ！,I watched the final on TV.,テレビで決勝{戦|せん}を見た。,the final game,f_final,,,false,Claude下書き（方針v1）
+w_clear,word,clear,adjective,g3,A2,0.65,wordfreq,general,2,はっきりした、すんだ,よく見える、よくわかる,The sky is clear today.,今日は空がすみきっている。,Your answer is very clear.,きみの答えはとてもわかりやすい。,clear water,f_clear,,,false,Claude下書き（方針v1）
+w_across,word,across,adverb,g3,A2,0.65,wordfreq,travel,2,{横切|よこぎ}って、向こうがわに,あるものの、はしからはしへ,We walked across the bridge.,橋をわたった。,The shop is across the street.,その店は道の向こうがわにある。,across the street,f_across,,,false,Claude下書き（方針v1）
+w_cost,word,cost,noun,g3,A2,0.648,wordfreq,town,2,{費用|ひよう}、ねだん,何かをするのに{必要|ひつよう}なお金,The cost of the trip was high.,旅行のお金がたくさんかかった。,What is the cost of this ticket?,このきっぷはいくら？,the cost of ~,f_cost,,,false,Claude下書き（方針v1）
+w_road,word,road,noun,g3,A2,0.648,wordfreq,town,1,道路、道,,Be careful when you cross the road.,道をわたるときは気をつけてね。,This road goes to the station.,この道は駅に{続|つづ}いている。,cross the road,f_road,,,false,Claude下書き（方針v1）
+w_instead,word,instead,adverb,g3,A2,0.648,wordfreq,general,2,そのかわりに,あるものではなく、ほかのものを,I drank tea instead of milk.,牛{乳|にゅう}のかわりにお茶をのんだ。,Let's play inside instead.,かわりに中で遊ぼう。,instead of ~,f_instead,,,false,Claude下書き（方針v1）
+w_force,word,force,noun,g3,A2,0.646,wordfreq,science,3,力,ものをおしたり引いたりする強い力,The force of the wind was very strong.,風の力がとても強かった。,Push the door with force.,力を入れてドアをおして。,by force,f_force,w_power,,false,Claude下書き（方針v1）
+w_issue,word,issue,noun,g3,A2,0.646,wordfreq,society,3,問題、話題,みんなで考えないといけない大切なこと,Water is a big issue in this town.,この町では水が大きな問題だ。,Let's talk about this issue.,この問題について話し合おう。,,f_issue,,,false,Claude下書き（方針v1）
+w_space,word,space,noun,g3,A2,0.646,wordfreq,science,2,{宇宙|うちゅう}、空間,地球の外の空や、あいている場所,I want to go to space someday.,いつか{宇宙|うちゅう}に行きたい。,There is no space for my desk.,わたしのつくえを{置|お}く場所がない。,in space,f_space,,,false,Claude下書き（方針v1）
+w_land,word,land,verb,g3,A2,0.644,wordfreq,travel,2,{着陸|ちゃくりく}する,ひこうきが空から地面におりること,The plane landed at the airport.,ひこうきが空港に{着陸|ちゃくりく}した。,The bird landed on the roof.,鳥が屋根にとまった。,,f_land,,,false,Claude下書き（方針v1）
+w_account,word,account,noun,g3,A2,0.642,wordfreq,free,3,{口座|こうざ}、アカウント,お金をあずけるところや、サービスを使うための名前,I made a new game account.,新しいゲームのアカウントを作った。,My mother opened a bank account for me.,母がわたしの{銀行口座|ぎんこうこうざ}を作ってくれた。,a bank account,f_account,,,false,Claude下書き（方針v1）
+w_position,word,position,noun,g3,A2,0.642,wordfreq,general,2,{位置|いち}、ポジション,ものや人がいる場所,What is your position on the team?,チームでのポジションはどこ？,Put the chair back in its position.,いすを元の場所にもどしてね。,,f_position,,,false,Claude下書き（方針v1）
+w_include,word,include,verb,g3,A2,0.642,wordfreq,general,2,ふくむ,ぜんたいの中に、それも入っていること,The price includes lunch.,ねだんにはお昼ごはんもふくまれている。,Our team includes two girls.,わたしたちのチームには女の子が二人いる。,,f_include,,,false,Claude下書き（方針v1）
+w_record,word,record,verb,g3,A2,0.642,wordfreq,free,2,{記録|きろく}する、{録画|ろくが}する,あとで見たり聞いたりできるように、のこしておくこと,I recorded the show on TV.,テレビ番組を{録画|ろくが}した。,Let's record our song.,わたしたちの歌を{録音|ろくおん}しよう。,,f_record,,,false,Claude下書き（方針v1）
+w_especially,word,especially,adverb,g3,A2,0.642,wordfreq,general,2,とくに,ほかよりも、とりわけ,"I like fruit, especially apples.",くだものがすき。とくにリンゴ。,It is especially hot today.,今日はとくに暑い。,,f_special,,,false,Claude下書き（方針v1）
+w_film,word,film,noun,g3,A2,0.64,wordfreq,free,1,{映画|えいが},,Let's watch a film tonight.,今夜{映画|えいが}を見よう。,This film is about a brave cat.,この{映画|えいが}は{勇気|ゆうき}のあるネコのお話だ。,watch a film,f_film,,,false,Claude下書き（方針v1）
+w_lead,word,lead,noun,g3,A2,0.64,wordfreq,free,2,先頭、リード,いちばん前にいること,Our team is in the lead.,わたしたちのチームがリードしている。,Aya took the lead and won.,アヤが先頭に立って{勝|か}った。,in the lead;take the lead,f_lead,,,false,Claude下書き（方針v1）
+w_common,word,common,adjective,g3,A2,0.64,wordfreq,general,2,よくある、{共通|きょうつう}の,多くの人や場所で、よく見られる,"""Sato"" is a common name in Japan.",「サトウ」は日本でよくある名前だ。,We have a common friend.,わたしたちには{共通|きょうつう}の友だちがいる。,be common in ~;in common,f_common,w_similar,,false,Claude下書き（方針v1）
+w_likely,word,likely,adjective,g3,A2,0.64,wordfreq,general,3,～しそうな、ありそうな,たぶんそうなるだろう、と思うようす,It is likely to snow tonight.,今夜は雪がふりそうだ。,Ken is likely to win.,ケンが{勝|か}ちそうだ。,be likely to ~,f_likely,,,false,Claude下書き（方針v1）
+w_center,word,center,noun,g3,A2,0.638,wordfreq,town,1,中心、センター,,There is a tree in the center of the park.,公園の真ん中に木がある。,Let's meet at the shopping center.,ショッピングセンターで会おう。,in the center of ~,f_center,,,false,Claude下書き（方針v1）
+w_couple,word,couple,noun,g3,A2,0.638,wordfreq,people,2,二人、カップル、二つ三つ,二人のこと。a couple of ~で「二つか三つの」,A couple of birds are in the tree.,木に鳥が二、三羽いる。,The old couple walks every morning.,そのおじいさんとおばあさんは毎朝{散歩|さんぽ}する。,a couple of ~,f_couple,,,false,Claude下書き（方針v1）
+w_return,word,return,noun,g3,A2,0.638,wordfreq,travel,2,帰ること、返すこと,元の場所にもどること,We waited for his return.,わたしたちはその人が帰るのを待った。,I bought a return ticket.,{往復|おうふく}のきっぷを買った。,a return ticket,f_return,,,false,Claude下書き（方針v1）
+w_sense,word,sense,noun,g3,A2,0.638,wordfreq,people,3,感じ、{感覚|かんかく},見る・聞く・さわるなどで感じる力,Dogs have a good sense of smell.,犬は鼻がとてもよくきく。,This story doesn't make sense.,このお話は意味がわからない。,a sense of ~;make sense,f_sense,,,false,Claude下書き（方針v1）
+w_view,word,view,noun,g3,A2,0.638,wordfreq,travel,2,ながめ、意見,見えるけしきや、ものの見方,The view from the mountain is beautiful.,山からのながめはきれいだ。,"In my view, the red one is better.",わたしの考えでは、赤いほうがいい。,a view of ~,f_view,,,false,Claude下書き（方針v1）
+w_online,word,online,adjective,g3,A2,0.638,wordfreq,free,1,オンラインの、ネットの,,I take an online English class.,オンラインの{英語|えいご}の{授業|じゅぎょう}を受けている。,This is a fun online game.,これはおもしろいオンラインゲームだ。,an online game,f_online,,,false,Claude下書き（方針v1）
+w_private,word,private,adjective,g3,A2,0.638,wordfreq,general,2,{個人|こじん}の、自分だけの,ほかの人には見せない、その人だけの,This is my private diary.,これはわたしだけの日記だ。,Emma goes to a private school.,エマは{私立|しりつ}の学校に通っている。,a private school,f_private,w_public,,false,Claude下書き（方針v1）
+w_member,word,member,noun,g3,A2,0.636,wordfreq,people,1,{一員|いちいん}、メンバー,,I am a member of the soccer team.,わたしはサッカーチームの{一員|いちいん}だ。,There are five members in my family.,わたしの家族は5人だ。,a member of ~,f_member,,,false,Claude下書き（方針v1）
+w_interest,word,interest,noun,g3,A2,0.634,wordfreq,free,2,{興味|きょうみ},もっと知りたい、やってみたいと思う気持ち,Ken has an interest in space.,ケンは{宇宙|うちゅう}に{興味|きょうみ}がある。,I lost interest in that game.,そのゲームには{興味|きょうみ}がなくなった。,have an interest in ~,f_interest,,,false,Claude下書き（方針v1）
+w_society,word,society,noun,g3,A2,0.634,wordfreq,society,3,{社会|しゃかい},たくさんの人がいっしょにくらしている世の中,We all live in the same society.,わたしたちはみんな、同じ{社会|しゃかい}でくらしている。,Old people are important in our society.,お年よりは、わたしたちの{社会|しゃかい}で大切な人たちだ。,,f_society,,,false,Claude下書き（方針v1）
+w_finally,word,finally,adverb,g3,A2,0.634,wordfreq,general,2,ついに、やっと,長く待ったあとで,We finally got to the top of the mountain.,ついに山のてっぺんに着いた。,Summer vacation is finally here!,やっと夏休みが来た！,,f_final,,,false,Claude下書き（方針v1）
+w_average,word,average,noun,g3,A2,0.632,wordfreq,school,3,{平均|へいきん},いくつかの数をならして、まん中くらいにした数,"On average, I sleep nine hours a day.",わたしは{平均|へいきん}して一日9時間ねる。,Ken is taller than average.,ケンは{平均|へいきん}より{背|せ}が高い。,on average;above average,f_average,,,false,Claude下書き（方針v1）
+w_east,word,east,noun,g3,A2,0.632,wordfreq,travel,1,東,,The sun comes up in the east.,太陽は東からのぼる。,We went east by train.,電車で東へ行った。,in the east,f_east,w_west,,false,Claude下書き（方針v1）
+w_performance,word,performance,noun,g3,A2,0.632,wordfreq,free,2,{演奏|えんそう}、{演技|えんぎ}、できばえ,人の前でする歌やおどり、また、どれだけうまくできたか,The dance performance was wonderful.,ダンスの発表はすばらしかった。,Your performance on the test was good.,テストのできはよかったよ。,give a performance,f_perform,,,false,Claude下書き（方針v1）
+w_certain,word,certain,adjective,g3,A2,0.632,wordfreq,general,2,たしかな、ある～,まちがいないと思うようす。また、はっきり言わない「ある」,I am certain that Ken will come.,ケンはきっと来ると思う。,I only eat certain kinds of fish.,ある{種類|しゅるい}の魚しか食べない。,be certain that ~,f_certain,,,false,Claude下書き（方針v1）
+w_medical,word,medical,adjective,g3,A2,0.632,wordfreq,health,2,{医療|いりょう}の,{病気|びょうき}やけがを{治|なお}すことにかかわる,A doctor gives medical care.,医者は{治療|ちりょう}をする。,My aunt is a medical student.,おばは{医学|いがく}を学ぶ学生だ。,medical care,f_medical,,,false,Claude下書き（方針v1）
+w_original,word,original,adjective,g3,A2,0.632,wordfreq,general,2,もとの、オリジナルの,ほかのまねではない、はじめの,This is the original story.,これがもとのお話だ。,Aya made an original song.,アヤはオリジナルの歌を作った。,,f_original,,,false,Claude下書き（方針v1）
+w_bill,word,bill,noun,g3,A2,0.63,wordfreq,town,2,{請求書|せいきゅうしょ}、お{札|さつ},店で、はらうお金を書いた紙,"Can we have the bill, please?",お{会計|かいけい}をお{願|ねが}いします。,Dad paid the bill at the restaurant.,お父さんがレストランでお{会計|かいけい}をした。,pay the bill,f_bill,,,false,Claude下書き（方針v1）
+w_director,word,director,noun,g3,A2,0.63,wordfreq,work,2,{監督|かんとく}、{責任者|せきにんしゃ},{映画|えいが}などを作るときに、中心になって決める人,The director of this movie is famous.,この{映画|えいが}の{監督|かんとく}は有名だ。,I want to be a movie director.,{映画監督|えいがかんとく}になりたい。,a movie director,f_direct,,,false,Claude下書き（方針v1）
+w_sound,word,sound,noun,g3,A2,0.63,wordfreq,general,1,音,,I heard a strange sound.,ふしぎな音が聞こえた。,I love the sound of the sea.,海の音が大すきだ。,the sound of ~,f_sound,w_voice,,false,Claude下書き（方針v1）
+w_source,word,source,noun,g3,A2,0.63,wordfreq,science,3,{源|みなもと}、出どころ,ものがどこから来たかという、もと,The sun is a source of light.,太陽は光のもとだ。,Fish is a good source of food.,魚はよい食べものだ。,a source of ~,f_source,,,false,Claude下書き（方針v1）
+w_value,word,value,noun,g3,A2,0.63,wordfreq,general,3,{価値|かち},どれくらい大切か、どれくらいのねだんか,This old coin has a high value.,この古いコインはとても{価値|かち}がある。,Friends have great value.,友だちはとても大切だ。,of value,f_value,,,false,Claude下書き（方針v1）
+w_provide,word,provide,verb,g3,A2,0.63,wordfreq,general,2,あたえる、用意する,{必要|ひつよう}なものをわたしたり、用意したりすること,The school provides lunch.,学校はきゅう食を出してくれる。,Trees provide us with fresh air.,木はわたしたちにきれいな空気をくれる。,provide A with B,f_provide,w_prepare,,false,Claude下書き（方針v1）
+w_exactly,word,exactly,adverb,g3,A2,0.63,wordfreq,general,2,ちょうど、まさに,少しもちがわずに、ぴったり,It is exactly three o'clock.,ちょうど3時だ。,That's exactly right!,まさにそのとおり！,,f_exact,,,false,Claude下書き（方針v1）
+w_evidence,word,evidence,noun,g3,A2,0.628,wordfreq,science,3,{証拠|しょうこ},本当だとわかる、しるし,There is evidence of a cat in the garden.,庭にネコがいたしるしがある。,Do you have any evidence?,{証拠|しょうこ}はあるの？,,f_evidence,,,false,Claude下書き（方針v1）
+w_production,word,production,noun,g3,A2,0.628,wordfreq,work,3,{生産|せいさん}、作ること,ものをたくさん作ること,Rice production is big in this area.,この{地域|ちいき}では米をたくさん作っている。,The school play production starts in May.,学校の{劇|げき}の{準備|じゅんび}は5月から始まる。,,f_produce,,,false,Claude下書き（方針v1）
+w_rate,word,rate,noun,g3,A2,0.628,wordfreq,general,3,{割合|わりあい}、{速|はや}さ,あるものが、どのくらいの{速|はや}さや{割合|わりあい}かということ,My heart rate goes up when I run.,走るとどきどきが速くなる。,The birth rate is low in Japan.,日本では生まれる子どもの{割合|わりあい}が少ない。,at a ~ rate,f_rate,,,false,Claude下書き（方針v1）
+w_stuff,word,stuff,noun,g3,A2,0.628,wordfreq,home,2,もの、こと,はっきり名前を言わない、いろいろなもの,Put your stuff in your bag.,自分のものはかばんに入れてね。,I have a lot of stuff to do today.,今日はやることがたくさんある。,,f_stuff,,,false,Claude下書き（方針v1）
+w_follow,word,follow,verb,g3,A2,0.628,wordfreq,general,2,ついていく、したがう,人のあとについて行ったり、言われたとおりにしたりすること,"Follow me, please.",わたしについてきてね。,Please follow the rules.,きまりを守ってね。,follow the rules,f_follow,,,false,Claude下書き（方針v1）
+w_official,word,official,adjective,g3,A2,0.628,wordfreq,society,3,{公式|こうしき}の,国や会などがきちんとみとめた,This is the official website of the zoo.,これは動物園の{公式|こうしき}サイトだ。,English is an official language in Canada.,{英語|えいご}はカナダの{公用語|こうようご}だ。,an official website,f_office,,,false,Claude下書き（方針v1）
+w_easily,word,easily,adverb,g3,A2,0.582,wordfreq,general,2,かんたんに,むずかしくなく,Ken easily answered the question.,ケンはかんたんにその{質問|しつもん}に答えた。,This box opens easily.,この箱はかんたんに開く。,,f_easy,,,false,Claude下書き（方針v1）
+w_model,word,model,noun,g3,A2,0.626,wordfreq,free,2,{模型|もけい}、お手本,本物ににせて小さく作ったもの。まねをするお手本,I made a model of a ship.,船の{模型|もけい}を作った。,My brother is a good model for me.,兄はわたしのいいお手本だ。,a model plane,f_model,,,false,Claude下書き（方針v1）
+w_fall,word,fall,verb,g3,A2,0.626,wordfreq,nature,1,落ちる、ころぶ,,Leaves fall in autumn.,秋には葉が落ちる。,Be careful not to fall.,ころばないように気をつけてね。,fall down;fall asleep,f_fall,,,false,Claude下書き（方針v1）
+w_trust,word,trust,verb,g3,A2,0.626,wordfreq,people,2,{信用|しんよう}する、しんじる,うそをつかない、ちゃんとしていると思うこと,I trust my best friend.,いちばんの友だちをしんじている。,You can trust Ken.,ケンはしんじていいよ。,,f_trust,,,false,Claude下書き（方針v1）
+w_range,word,range,noun,g3,A2,0.624,wordfreq,general,3,{範囲|はんい}、はば,ある{数|かず}や{量|りょう}が、どこからどこまであるか,This shop has a wide range of toys.,この店にはいろいろなおもちゃがある。,The test range is pages 10 to 20.,テストの{範囲|はんい}は10ページから20ページだ。,a wide range of ~,f_range,,,false,Claude下書き（方針v1）
+w_trade,word,trade,noun,g3,A2,0.624,wordfreq,work,3,{貿易|ぼうえき}、とりかえること,国と国のあいだで、ものを売ったり買ったりすること,Japan does a lot of trade with China.,日本は中国とたくさん{貿易|ぼうえき}をしている。,Let's make a trade. My card for yours.,とりかえっこしよう。わたしのカードときみのカード。,,f_trade,,,false,Claude下書き（方針v1）
+w_forward,word,forward,adverb,g3,A2,0.624,wordfreq,general,2,前へ,前のほうに,Please move forward.,前へ進んでください。,I look forward to the trip.,旅行を楽しみにしている。,look forward to ~,f_forward,,,false,Claude下書き（方針v1）
+w_attention,word,attention,noun,g3,A2,0.622,wordfreq,school,3,注意、{注目|ちゅうもく},よく見たり聞いたりして、気をつけること,Please pay attention to the teacher.,先生の話をよく聞いてね。,"Attention, please!",みなさん、聞いてください！,pay attention to ~,f_attend,,,false,Claude下書き（方針v1）
+w_quality,word,quality,noun,g3,A2,0.622,wordfreq,general,3,{質|しつ}、よさ,もののよしあし,This bag is good quality.,このかばんは品{質|しつ}がいい。,We need quality food.,よい食べものが{必要|ひつよう}だ。,high quality,f_quality,,,false,Claude下書き（方針v1）
+w_style,word,style,noun,g3,A2,0.622,wordfreq,people,2,スタイル、やり方,やり方や、かっこう,I like your hair style.,きみのかみがたがすき。,Ken has his own style of drawing.,ケンには自分らしい絵のかき方がある。,a hair style,f_style,,,false,Claude下書き（方針v1）
+w_send,word,send,verb,g3,A2,0.622,wordfreq,home,1,送る,,I sent a card to my friend.,友だちにカードを送った。,Please send me a photo.,写真を送ってね。,send A to B,f_send,,,false,Claude下書き（方針v1）
+w_oil,word,oil,noun,g3,A2,0.62,wordfreq,home,1,{油|あぶら}、石油,,Put some oil in the pan.,フライパンに{油|あぶら}を入れて。,Cars need oil.,車には{石油|せきゆ}が{必要|ひつよう}だ。,,f_oil,,,false,Claude下書き（方針v1）
+w_title,word,title,noun,g3,A2,0.62,wordfreq,school,2,題名、タイトル,本や歌などの名前,What is the title of the book?,その本の題名は何？,Our team won the title.,わたしたちのチームが{優勝|ゆうしょう}した。,,f_title,,,false,Claude下書き（方針v1）
+w_complete,word,complete,adjective,g3,A2,0.62,wordfreq,general,2,全部そろった、{完成|かんせい}した,足りないところがなく、ぜんぶそろったようす,My card set is complete!,カードが全部そろった！,The new bridge is complete.,新しい橋が{完成|かんせい}した。,,f_complete,,,false,Claude下書き（方針v1）
+w_release,word,release,noun,g3,A2,0.618,wordfreq,free,3,{発売|はつばい}、{公開|こうかい},新しい{映画|えいが}や歌、ゲームが出ること,The release of the new game is next week.,新しいゲームの{発売|はつばい}は来週だ。,The movie's release date is in July.,その{映画|えいが}の{公開日|こうかいび}は7月だ。,a new release,f_release,,,false,Claude下書き（方針v1）
+w_situation,word,situation,noun,g3,A2,0.618,wordfreq,general,3,{状況|じょうきょう}、ありさま,今どうなっているか、ということ,It is a hard situation.,むずかしい{状況|じょうきょう}だ。,What would you do in this situation?,こんなとき、きみならどうする？,,f_situation,,,false,Claude下書き（方針v1）
+w_website,word,website,noun,g3,A2,0.618,wordfreq,free,1,ウェブサイト,,I found the answer on a website.,ウェブサイトで答えを見つけた。,Our school has a website.,わたしたちの学校にはウェブサイトがある。,,f_website,,,false,Claude下書き（方針v1）
+w_perhaps,word,perhaps,adverb,g3,A2,0.618,wordfreq,general,2,もしかしたら、たぶん,はっきりしないけれど、そうかもしれない,Perhaps it will snow tonight.,もしかしたら今夜は雪かもしれない。,Perhaps Aya is at the park.,アヤは公園にいるのかもしれない。,,f_perhaps,w_probably,,false,Claude下書き（方針v1）
+w_choice,word,choice,noun,g3,A2,0.616,wordfreq,general,2,{選択|せんたく}、えらぶこと,いくつかの中からえらぶこと,You made a good choice.,いいものをえらんだね。,I have no choice.,ほかにえらびようがない。,make a choice,f_choose,w_chance,,false,Claude下書き（方針v1）
+w_staff,word,staff,noun,g3,A2,0.616,wordfreq,work,2,{職員|しょくいん}、スタッフ,ある場所で{働|はたら}いている人たち,The hotel staff were kind.,ホテルの人たちは親切だった。,Ask the staff for help.,スタッフの人に聞いてね。,the staff of ~,f_staff,,,false,Claude下書き（方針v1）
+w_continue,word,continue,verb,g3,A2,0.616,wordfreq,general,2,{続|つづ}ける,止めずに、そのままやること,Please continue reading.,そのまま読み{続|つづ}けてね。,The rain continued all day.,雨が一日中ふり{続|つづ}いた。,continue to ~,f_continue,,,false,Claude下書き（方針v1）
+w_increase,word,increase,verb,g3,A2,0.616,wordfreq,general,2,ふえる、ふやす,数や{量|りょう}が多くなること,The number of students increased.,{生徒|せいと}の数がふえた。,Let's increase our reading time.,本を読む時間をふやそう。,,f_increase,w_reduce,,false,Claude下書き（方針v1）
+w_lose,word,lose,verb,g3,A2,0.616,wordfreq,free,1,なくす、負ける,,I lost my pencil.,えんぴつをなくした。,Our team lost the game.,わたしたちのチームは{試合|しあい}に負けた。,lose a game,f_lose,,,false,Claude下書き（方針v1）
+w_seem,word,seem,verb,g3,A2,0.616,wordfreq,general,2,～のように見える,見たかんじでは、そうらしい,You seem happy today.,今日はうれしそうだね。,The test seems easy.,テストはかんたんそうだ。,seem to ~,f_seem,,,false,Claude下書き（方針v1）
+w_simple,word,simple,adjective,g3,A2,0.616,wordfreq,general,1,かんたんな、シンプルな,,The rules are simple.,ルールはかんたんだ。,I like simple clothes.,シンプルな服がすき。,,f_simple,,,false,Claude下書き（方針v1）
+w_simply,word,simply,adverb,g3,A2,0.616,wordfreq,general,2,かんたんに、ただ,わかりやすく、また「ただ～だけ」,Please explain it simply.,わかりやすく{説明|せつめい}してね。,I simply forgot.,ただわすれていただけだよ。,,f_simple,,,false,Claude下書き（方針v1）
+w_figure,word,figure,noun,g3,A2,0.614,wordfreq,general,3,すがた、数字、人の形,人の形や、数字のこと,I saw a figure in the dark.,くらい中に人のすがたが見えた。,Ken collects action figures.,ケンはフィギュアを集めている。,,f_figure,,,false,Claude下書き（方針v1）
+w_voice,word,voice,noun,g3,A2,0.614,wordfreq,people,1,声,,Aya has a beautiful voice.,アヤはきれいな声をしている。,Please speak in a small voice.,小さい声で話してね。,in a loud voice,f_voice,w_sound,,false,Claude下書き（方針v1）
+w_crazy,word,crazy,adjective,g3,A2,0.614,wordfreq,people,2,おかしな、むちゅうな,ふつうではないようす。何かがとてもすきなこと,Ken is crazy about soccer.,ケンはサッカーにむちゅうだ。,That's a crazy idea!,それはとんでもない考えだね！,be crazy about ~,f_crazy,,,false,Claude下書き（方針v1）
+w_daily,word,daily,adjective,g3,A2,0.614,wordfreq,home,2,毎日の,毎日ある,Walking is part of my daily life.,{散歩|さんぽ}は毎日のくらしの一部だ。,I write in my daily diary.,毎日日記を書いている。,daily life,f_day,,,false,Claude下書き（方針v1）
+w_modern,word,modern,adjective,g3,A2,0.614,wordfreq,general,2,{現代|げんだい}の、新しい,今の時代の、新しい,This is a modern building.,これは新しいたて物だ。,Modern phones are very small.,今のけいたい電話はとても小さい。,modern art,f_modern,,,false,Claude下書き（方針v1）
+w_success,word,success,noun,g3,A2,0.612,wordfreq,people,3,{成功|せいこう},やろうとしたことが、うまくいくこと,The party was a big success.,パーティーは大{成功|せいこう}だった。,Practice is the key to success.,{練習|れんしゅう}が{成功|せいこう}のひけつだ。,,f_succeed,,,false,Claude下書き（方針v1）
+w_base,word,base,noun,g3,A2,0.61,wordfreq,free,2,{基地|きち}、ベース,何かを始めるところ。野球のるい,Ken ran to first base.,ケンは一るいに走った。,This is our secret base.,ここはわたしたちのひみつ{基地|きち}だ。,a secret base,f_base,,,false,Claude下書き（方針v1）
+w_mark,word,mark,noun,g3,A2,0.61,wordfreq,school,2,しるし、点数,目じるしや、テストの点,Put a mark on your answer.,答えにしるしをつけてね。,I got good marks on the test.,テストでいい点をとった。,put a mark,f_mark,,,false,Claude下書き（方針v1）
+w_offer,word,offer,noun,g3,A2,0.61,wordfreq,general,2,申し出,「～しようか」と言ってあげること,Thank you for your kind offer.,親切に言ってくれてありがとう。,I got an offer to join the team.,チームに入らないかとさそわれた。,,f_offer,,,false,Claude下書き（方針v1）
+w_pass,word,pass,noun,g3,A2,0.61,wordfreq,travel,2,{定期券|ていきけん}、通行きょか,ある場所を通ったり、乗り物に乗ったりしてよいしるし,I use a bus pass.,バスの{定期券|ていきけん}を使っている。,Show your pass at the gate.,門で通行きょか{証|しょう}を見せてね。,a bus pass,f_pass,,,false,Claude下書き（方針v1）
+w_truth,word,truth,noun,g3,A2,0.61,wordfreq,people,3,真実、本当のこと,うそではない、本当のこと,Please tell me the truth.,本当のことを話して。,"The truth is, I broke the cup.",本当は、わたしがカップをわったんだ。,tell the truth,f_true,,,false,Claude下書き（方針v1）
+w_professional,word,professional,adjective,g3,A2,0.61,wordfreq,work,2,プロの,それをしごとにしている,Ken wants to be a professional soccer player.,ケンはプロのサッカー{選手|せんしゅ}になりたい。,The photos were taken by a professional.,その写真はプロがとった。,,f_profession,,,false,Claude下書き（方針v1）
+w_deep,word,deep,adverb,g3,A2,0.61,wordfreq,nature,2,深く,下のほうまで遠く,The fish swam deep into the sea.,魚は海の{深|ふか}いところへ泳いでいった。,Don't go in too deep.,あまり{深|ふか}いところまで入らないでね。,deep into ~,f_deep,,,false,Claude下書き（方針v1）
+w_recent,word,recent,adjective,g3,A2,0.608,wordfreq,general,2,{最近|さいきん}の,少し前におきた、新しい,This is a recent photo of my dog.,これは{最近|さいきん}とったうちの犬の写真だ。,Did you read the recent news?,{最近|さいきん}のニュースを読んだ？,in recent years,f_recent,,,false,Claude下書き（方針v1）
+w_response,word,response,noun,g3,A2,0.606,wordfreq,people,3,{返事|へんじ}、{反応|はんのう},言われたことや聞かれたことに、こたえること,I got a quick response from Emma.,エマからすぐに{返事|へんじ}が来た。,There was no response to my question.,わたしの{質問|しつもん}に{返事|へんじ}はなかった。,in response to ~,f_respond,,,false,Claude下書き（方針v1）
+w_rock,word,rock,noun,g3,A2,0.606,wordfreq,nature,1,岩、石,,I sat on a big rock by the river.,川のそばの大きな岩にすわった。,Let's play rock music.,ロックの曲をひこう。,a rock band,f_rock,,,false,Claude下書き（方針v1）
+w_married,word,married,adjective,g3,A2,0.606,wordfreq,people,1,{結婚|けっこん}している,,My aunt got married last year.,おばは{去年|きょねん}{結婚|けっこん}した。,They have been married for ten years.,その二人は{結婚|けっこん}して10年になる。,get married,f_marry,,,false,Claude下書き（方針v1）
+w_specific,word,specific,adjective,g3,A2,0.606,wordfreq,general,3,{具体的|ぐたいてき}な、とくに決まった,はっきりと、これと決まっている,Do you have a specific day in mind?,何日がいいとか、決めている日はある？,Please give me a specific example.,{具体的|ぐたいてき}な{例|れい}を言ってね。,,f_specific,,,false,Claude下書き（方針v1）
+w_century,word,century,noun,g3,A2,0.604,wordfreq,school,2,{世紀|せいき},100年のまとまり,This tree is more than a century old.,この木は{植|う}えられてから100年{以上|いじょう}たっている。,We live in the twenty-first century.,わたしたちは21{世紀|せいき}に生きている。,in the ~ century,f_century,,,false,Claude下書き（方針v1）
+w_effect,word,effect,noun,g3,A2,0.604,wordfreq,science,3,{効果|こうか}、{影響|えいきょう},あることによっておきる、けっか,This medicine has a good effect.,この薬はよくきく。,The rain had an effect on the game.,雨は{試合|しあい}に{影響|えいきょう}した。,have an effect on ~,f_effect,w_affect,,false,Claude下書き（方針v1）
+w_track,word,track,noun,g3,A2,0.604,wordfreq,free,2,トラック、通り道,走るためのコースや、通ったあと,We ran around the track.,トラックを走って回った。,I found animal tracks in the snow.,雪の中に動物の足あとを見つけた。,on track,f_track,,,false,Claude下書き（方針v1）
+w_weight,word,weight,noun,g3,A2,0.604,wordfreq,health,2,重さ、体重,どのくらい重いか,What is the weight of this box?,この箱の重さはどのくらい？,The doctor checked my weight.,お医者さんが体重をはかった。,lose weight,f_weigh,,,false,Claude下書き（方針v1）
+w_create,word,create,verb,g3,A2,0.604,wordfreq,free,2,作り出す,今までなかったものを、新しく作ること,Let's create our own game.,自分たちのゲームを作ろう。,Aya created a big picture.,アヤは大きな絵をかいた。,,f_create,,,false,Claude下書き（方針v1）
+w_addition,word,addition,noun,g3,A2,0.602,wordfreq,school,3,たし算、{加|くわ}えること,何かを足すこと,We learned addition in math.,算数でたし算を習った。,"In addition, we need some water.",それに、水も{必要|ひつよう}だ。,in addition,f_add,,,false,Claude下書き（方針v1）
+w_association,word,association,noun,g3,A2,0.602,wordfreq,society,3,{協会|きょうかい}、会,同じことをしたい人が集まった会,Mom is in the parents' association.,母は{保護者|ほごしゃ}の会に入っている。,The soccer association made a new rule.,サッカー{協会|きょうかい}が新しいきまりを作った。,,f_associate,,,false,Claude下書き（方針v1）
+w_capital,word,capital,noun,g3,A2,0.602,wordfreq,society,2,首都,その国の中心となる町,Tokyo is the capital of Japan.,東京は日本の首都だ。,What is the capital of France?,フランスの首都はどこ？,the capital of ~,f_capital,,,false,Claude下書き（方針v1）
+w_committee,word,committee,noun,g3,A2,0.602,wordfreq,school,3,{委員会|いいんかい},あることを話し合って決める人たちの集まり,I am on the library committee.,わたしは図書{委員会|いいんかい}に入っている。,The committee had a meeting after school.,{委員会|いいんかい}は{放課後|ほうかご}に話し合いをした。,,f_committee,,,false,Claude下書き（方針v1）
+w_gas,word,gas,noun,g3,A2,0.602,wordfreq,science,2,ガス、気体,空気のように、形のないもの,We cook with gas at home.,家ではガスで{料理|りょうり}をする。,Air is a kind of gas.,空気は気体の一つだ。,,f_gas,,,false,Claude下書き（方針v1）
+w_pressure,word,pressure,noun,g3,A2,0.602,wordfreq,people,3,{圧力|あつりょく}、プレッシャー,上からおす力。また、そうしなければと思う気持ち,I feel pressure before a big game.,大事な{試合|しあい}の前はプレッシャーを感じる。,The water pressure is strong here.,ここは水のおす力が強い。,under pressure,f_press,,,false,Claude下書き（方針v1）
+w_text,word,text,noun,g3,A2,0.602,wordfreq,school,2,文、文章、メッセージ,書かれたことば,Read the text and answer the questions.,文を読んで、{質問|しつもん}に答えましょう。,I sent a text to Aya.,アヤにメッセージを送った。,send a text,f_text,,,false,Claude下書き（方針v1）
+w_allow,word,allow,verb,g3,A2,0.602,wordfreq,general,2,ゆるす、～させておく,してもよいと言うこと,Dogs are not allowed in this park.,この公園には犬を入れてはいけない。,Mom allowed me to play outside.,お母さんが外で遊んでいいと言ってくれた。,allow A to ~,f_allow,w_accept,,false,Claude下書き（方針v1）
+w_expect,word,expect,verb,g3,A2,0.602,wordfreq,general,2,期待する、予想する,たぶんそうなるだろうと思って、待つこと,I expect a lot of snow tomorrow.,明日は雪がたくさんふると思う。,We didn't expect to win.,{勝|か}つとは思っていなかった。,expect A to ~,f_expect,,,false,Claude下書き（方針v1）
+w_double,word,double,adjective,g3,A2,0.602,wordfreq,general,2,二{倍|ばい}の、二人用の,二つ分の,I want a double hamburger.,ダブルのハンバーガーがほしい。,This is a double room.,ここは二人用の部屋だ。,a double room,f_double,,,false,Claude下書き（方針v1）
+w_normal,word,normal,adjective,g3,A2,0.602,wordfreq,general,2,ふつうの,いつもと同じで、かわったところがない,It was a normal day at school.,学校のいつもどおりの一日だった。,This weather is not normal for April.,4月にしてはふつうではない天気だ。,,f_normal,w_natural,,false,Claude下書き（方針v1）
+w_ahead,word,ahead,adverb,g3,A2,0.602,wordfreq,general,2,前に、先に,前のほうに。これから先に,Go ahead. You go first.,どうぞ。先に行って。,Look straight ahead.,まっすぐ前を見て。,go ahead;ahead of ~,f_ahead,,,false,Claude下書き（方針v1）
+w_credit,word,credit,noun,g3,A2,0.6,wordfreq,town,3,{信用|しんよう}、クレジット,お金をあとではらうしくみ,Dad paid by credit card.,お父さんはクレジットカードではらった。,Aya got credit for the idea.,そのアイデアはアヤのおかげだとみとめられた。,a credit card,f_credit,,,false,Claude下書き（方針v1）
+w_cross,word,cross,noun,g3,A2,0.6,wordfreq,general,2,十字、×じるし,十の形のしるしや、×のしるし,Put a cross next to the wrong answers.,まちがった答えに×をつけてね。,The Red Cross helps many people.,赤十字はたくさんの人を助けている。,,f_cross,,,false,Claude下書き（方針v1）
+w_speed,word,speed,noun,g3,A2,0.6,wordfreq,travel,2,{速|はや}さ、スピード,どのくらい{速|はや}く動くか,The train goes at a high speed.,その電車はとても速く走る。,Slow down your speed here.,ここではスピードを落として。,at high speed,f_speed,,,false,Claude下書き（方針v1）
+w_female,word,female,adjective,g3,A2,0.6,wordfreq,people,2,{女性|じょせい}の、メスの,女の人や、メスの,The female lion has three babies.,メスのライオンには赤ちゃんが3頭いる。,There are five female teachers in my school.,わたしの学校には女の先生が5人いる。,,f_female,,,false,Claude下書き（方針v1）
+w_certainly,word,certainly,adverb,g3,A2,0.6,wordfreq,general,2,たしかに、もちろん,まちがいなく,"""Can you help me?"" ""Certainly!""",「手つだってくれる？」「もちろん！」,Ken will certainly like this present.,ケンはきっとこのプレゼントを気に入るよ。,,f_certain,,,false,Claude下書き（方針v1）
+w_nearly,word,nearly,adverb,g3,A2,0.6,wordfreq,general,2,ほとんど、もう少しで,あとちょっとで,It's nearly five o'clock.,もうすぐ5時だ。,I nearly missed the bus.,もう少しでバスに乗りおくれるところだった。,,f_near,,,false,Claude下書き（方針v1）
+w_contact,word,contact,noun,g3,A2,0.598,wordfreq,people,3,{連絡|れんらく},人と話したり、知らせたりすること,I keep in contact with my old friend.,前の友だちと{連絡|れんらく}をとり合っている。,Here is my contact information.,これがわたしの{連絡先|れんらくさき}だ。,keep in contact with ~,f_contact,,,false,Claude下書き（方針v1）
+w_tour,word,tour,noun,g3,A2,0.598,wordfreq,travel,1,ツアー、見学,,We went on a tour of the castle.,お{城|しろ}の見学ツアーに行った。,The bus tour starts at nine.,バスツアーは9時に出発する。,go on a tour,f_tour,,,false,Claude下書き（方針v1）
+w_consider,word,consider,verb,g3,A2,0.598,wordfreq,general,3,よく考える,決める前に、よく考えること,Please consider my idea.,わたしの考えをよく考えてみて。,We are considering a trip to Kyoto.,京都への旅行を考えている。,,f_consider,,,false,Claude下書き（方針v1）
+w_additional,word,additional,adjective,g3,A2,0.596,wordfreq,general,3,{追加|ついか}の,さらに{加|くわ}わった,Do you need additional time?,もっと時間が{必要|ひつよう}？,There is an additional cost for drinks.,飲みものは{別|べつ}にお金がかかる。,,f_add,w_extra,,false,Claude下書き（方針v1）
+w_extra,word,extra,adjective,g3,A2,0.596,wordfreq,general,2,よけいな、{追加|ついか}の,ふつうより多い,I brought an extra pencil.,えんぴつを一本よけいに持ってきた。,Can I have extra cheese on my pizza?,ピザにチーズを{追加|ついか}してもいい？,extra time,f_extra,w_additional,,false,Claude下書き（方針v1）
+w_quick,word,quick,adjective,g3,A2,0.596,wordfreq,general,1,すばやい、{速|はや}い,,Ken is a quick runner.,ケンは走るのが速い。,Let's have a quick lunch.,さっとお昼を食べよう。,a quick look,f_quick,,,false,Claude下書き（方針v1）
+w_significant,word,significant,adjective,g3,A2,0.596,wordfreq,general,3,大きな、大切な,ほかとくらべて目立つほど大きい、大切な,There was a significant change in the town.,町は大きくかわった。,Today is a significant day for me.,今日はわたしにとって大切な日だ。,,f_signify,,,false,Claude下書き（方針v1）
+w_episode,word,episode,noun,g3,A2,0.594,wordfreq,free,2,（ドラマなどの）一回分,テレビ番組やお話の、一つ分,I watched the new episode last night.,{昨夜|さくや}、新しい回を見た。,This is my favorite episode.,これがいちばんすきな回だ。,,f_episode,,,false,Claude下書き（方針v1）
+w_manager,word,manager,noun,g3,A2,0.594,wordfreq,work,2,{支配人|しはいにん}、マネージャー,店や会社、チームをまとめる人,The manager of the shop is kind.,その店の店長は親切だ。,Aya is the manager of the baseball team.,アヤは野球部のマネージャーだ。,,f_manage,,,false,Claude下書き（方針v1）
+w_scene,word,scene,noun,g3,A2,0.594,wordfreq,free,2,場面,お話や{映画|えいが}の、一つの場面,I love the last scene of the movie.,その{映画|えいが}のさいごの場面が大すきだ。,The first scene is in a forest.,さいしょの場面は森の中だ。,,f_scene,,,false,Claude下書き（方針v1）
+w_statement,word,statement,noun,g3,A2,0.594,wordfreq,society,3,{発表|はっぴょう}、{声明|せいめい},人の前ではっきり言うこと、書いたもの,The school made a statement about the trip.,学校は旅行について{発表|はっぴょう}した。,Read the statement and choose true or false.,文を読んで、正しいかまちがいかをえらんでね。,,f_state,,,false,Claude下書き（方針v1）
+w_ability,word,ability,noun,g3,A2,0.592,wordfreq,people,3,力、{能力|のうりょく},何かができる力,Birds have the ability to fly.,鳥には空をとぶ力がある。,Aya has the ability to draw well.,アヤは絵をかく力がある。,the ability to ~,f_able,,,false,Claude下書き（方針v1）
+w_knowledge,word,knowledge,noun,g3,A2,0.592,wordfreq,school,3,{知識|ちしき},学んだり{経験|けいけん}したりして知っていること,Ken has a lot of knowledge about insects.,ケンは虫のことをよく知っている。,Reading books gives you knowledge.,本を読むと{知識|ちしき}がつく。,,f_know,,,false,Claude下書き（方針v1）
+w_search,word,search,noun,g3,A2,0.592,wordfreq,free,2,さがすこと、{検索|けんさく},見つけるためにさがすこと,I did a search on the internet.,インターネットで{検索|けんさく}した。,The search for the lost cat went on all day.,いなくなったネコさがしは一日中{続|つづ}いた。,in search of ~,f_search,,,false,Claude下書き（方針v1）
+w_wide,word,wide,adjective,g3,A2,0.592,wordfreq,general,2,{広|ひろ}い、はばが{広|ひろ}い,よこの長さが長い,The river is very wide.,その川はとても{広|ひろ}い。,Open your mouth wide.,口を大きく開けて。,,f_wide,,,false,Claude下書き（方針v1）
+w_author,word,author,noun,g3,A2,0.59,wordfreq,school,2,作者、{著者|ちょしゃ},本やお話を書いた人,Who is the author of this book?,この本を書いたのはだれ？,I want to be an author.,{作家|さっか}になりたい。,,f_author,,,false,Claude下書き（方針v1）
+w_claim,word,claim,verb,g3,A2,0.59,wordfreq,general,3,{主張|しゅちょう}する、言いはる,本当だとつよく言うこと,Ken claims that he saw a ghost.,ケンはおばけを見たと言いはっている。,Aya claimed the last cookie was hers.,アヤは、さいごのクッキーは自分のだと言った。,,f_claim,,,false,Claude下書き（方針v1）
+w_fit,word,fit,adjective,g3,A2,0.59,wordfreq,health,2,体の{調子|ちょうし}がよい、ぴったりの,{元気|げんき}で{健康|けんこう}なようす。また、大きさが合う,I run every day to keep fit.,{健康|けんこう}のために毎日走っている。,This shirt is a good fit.,このシャツはぴったりだ。,keep fit,f_fit,,,false,Claude下書き（方針v1）
+w_regular,word,regular,adjective,g3,A2,0.59,wordfreq,general,2,いつもの、きまった,決まっていて、いつも同じの,I have a regular check at the dentist.,歯医者で{定期|ていき}{検診|けんしん}を受けている。,Ken is a regular member of the team.,ケンはチームのレギュラーだ。,on a regular basis,f_regular,,,false,Claude下書き（方針v1）
+w_reach,word,reach,verb,g3,A2,0.588,wordfreq,travel,2,{着|つ}く、手がとどく,ある場所に{着|つ}くこと。手をのばしてとどくこと,We reached the station at noon.,お昼に駅に{着|つ}いた。,I can't reach the top shelf.,いちばん上のたなに手がとどかない。,,f_reach,,,false,Claude下書き（方針v1）
+w_physical,word,physical,adjective,g3,A2,0.588,wordfreq,health,3,体の,心ではなく、体にかかわる,Physical exercise is good for you.,体を動かすのは体にいい。,We have a physical check at school.,学校で体の{検査|けんさ}がある。,physical education,f_physical,,,false,Claude下書き（方針v1）
+w_wonder,word,wonder,verb,g3,A2,0.586,wordfreq,general,2,～かなと思う,わからなくて、知りたいと思うこと,I wonder what time it is.,今何時かな。,I wonder if Ken is home.,ケンは家にいるかな。,I wonder if ~,f_wonder,,,false,Claude下書き（方針v1）
+w_worst,word,worst,adjective,g3,A2,0.586,wordfreq,general,1,いちばん悪い,,This is the worst day ever!,こんなひどい日ははじめてだ！,Math is my worst subject.,算数はいちばんにがてな{教科|きょうか}だ。,,f_bad,,,false,Claude下書き（方針v1）
+w_latest,word,latest,adjective,g3,A2,0.584,wordfreq,general,2,{最新|さいしん}の,いちばん新しい,This is the latest game.,これは{最新|さいしん}のゲームだ。,Did you hear the latest news?,{最新|さいしん}のニュースを聞いた？,,f_late,,,false,Claude下書き（方針v1）
+w_senior,word,senior,adjective,g3,A2,0.584,wordfreq,people,2,年上の、高れいの,年が上の。お年よりのこと,My grandfather goes to a senior center.,おじいちゃんは高れい者のための{施設|しせつ}に通っている。,Senior students help the new students.,上級生が新入生を手つだう。,a senior citizen,f_senior,,,false,Claude下書き（方針v1）
+w_direct,word,direct,adjective,g3,A2,0.582,wordfreq,travel,2,まっすぐの、{直接|ちょくせつ}の,まわり道をせず、まっすぐ,Is there a direct bus to the zoo?,動物園まで{直行|ちょっこう}のバスはある？,This room gets direct sunlight.,この部屋は日がよく当たる。,a direct flight,f_direct,,,false,Claude下書き（方針v1）
+w_accept,word,accept,verb,g3,A2,0.57,wordfreq,people,2,受け入れる,さし出されたものを、いいよと言って受け取ること,Ken accepted my idea.,ケンはわたしの考えを受け入れてくれた。,I can't accept this present.,このプレゼントは受け取れない。,,f_accept,w_receive,,false,Claude下書き（方針v1）
+w_appear,word,appear,verb,g3,A2,0.57,wordfreq,general,2,あらわれる、見えてくる,見えなかったものが、見えるようになること,A star appeared in the sky.,空に星があらわれた。,A cat appeared from behind the tree.,木のうしろからネコが出てきた。,,f_appear,,,false,Claude下書き（方針v1）
+w_serve,word,serve,verb,g3,A2,0.57,wordfreq,food,2,（食べものを）出す、つとめる,食べものや飲みものを人に出すこと,Lunch is served at noon.,お昼ごはんは12時に出る。,This restaurant serves good pizza.,このレストランはおいしいピザを出す。,,f_serve,,,false,Claude下書き（方針v1）
+w_count,word,count,verb,g3,A2,0.566,wordfreq,school,1,数える,,Let's count to ten.,10まで数えよう。,Count the apples in the box.,箱の中のリンゴを数えて。,count to ~;count on ~,f_count,,,false,Claude下書き（方針v1）
+w_realize,word,realize,verb,g3,A2,0.566,wordfreq,general,2,気づく、わかる,はっきり知ること,I realized that I left my bag at school.,かばんを学校にわすれたことに気づいた。,Ken didn't realize it was raining.,ケンは雨がふっていることに気づかなかった。,,f_real,,,false,Claude下書き（方針v1）
+w_remain,word,remain,verb,g3,A2,0.566,wordfreq,general,3,のこる、～のままでいる,そのまま、かわらずにいること,Please remain in your seats.,{席|せき}についたままでいてね。,Only two cookies remain.,クッキーは二つしかのこっていない。,,f_remain,,,false,Claude下書き（方針v1）
+w_click,word,click,verb,g3,A2,0.564,wordfreq,free,1,クリックする,,Click the red button.,赤いボタンをクリックして。,Click here to start the game.,ここをクリックするとゲームが始まるよ。,click on ~,f_click,,,false,Claude下書き（方針v1）
+w_pull,word,pull,verb,g3,A2,0.564,wordfreq,general,1,引く、引っぱる,,Pull the door to open it.,ドアは引いて開けてね。,The dog pulled my coat.,犬がわたしのコートを引っぱった。,pull out,f_pull,,,false,Claude下書き（方針v1）
+w_apply,word,apply,verb,g3,A2,0.562,wordfreq,school,3,{申|もう}しこむ、あてはまる,何かをしたいと、たのんで{申|もう}し出ること,I applied for the art class.,絵の教室に{申|もう}しこんだ。,This rule applies to everyone.,このきまりはみんなにあてはまる。,apply for ~;apply to ~,f_apply,,,false,Claude下書き（方針v1）
+w_enter,word,enter,verb,g3,A2,0.562,wordfreq,school,2,入る、{参加|さんか}する,ある場所の中に入ること。大会などに出ること,Please take off your shoes when you enter.,入るときはくつをぬいでね。,Ken entered the drawing contest.,ケンは絵のコンテストに出た。,enter a room,f_enter,,,false,Claude下書き（方針v1）
+w_compare,word,compare,verb,g3,A2,0.49,wordfreq,school,2,くらべる,どこが同じで、どこがちがうかを見ること,Let's compare our answers.,答えをくらべてみよう。,Compare the two pictures.,二まいの絵をくらべてごらん。,compare A with B,f_compare,,,false,Claude下書き（方針v1）
+w_produce,word,produce,verb,g3,A2,0.556,wordfreq,work,2,作る、{生産|せいさん}する,ものを作り出すこと,Cows produce milk.,牛は{乳|ちち}を出す。,This farm produces apples.,この{農場|のうじょう}ではリンゴを作っている。,,f_produce,,,false,Claude下書き（方針v1）
+w_shut,word,shut,verb,g3,A2,0.556,wordfreq,home,1,しめる、とじる,,Please shut the door.,ドアをしめてね。,Shut your eyes and count to ten.,目をとじて10まで数えて。,shut down,f_shut,,,false,Claude下書き（方針v1）
+w_develop,word,develop,verb,g3,A2,0.55,wordfreq,science,3,{発達|はったつ}する、{開発|かいはつ}する,だんだん大きくなったり、よくなったりすること,Babies develop very fast.,赤ちゃんはとても早く{育|そだ}つ。,They developed a new game.,その人たちは新しいゲームを作った。,,f_develop,,,false,Claude下書き（方針v1）
+w_raise,word,raise,verb,g3,A2,0.55,wordfreq,school,2,上げる、{育|そだ}てる,上のほうに上げること。子どもや動物を{育|そだ}てること,Raise your hand if you know the answer.,答えがわかったら手を上げて。,My grandmother raises chickens.,おばあちゃんはニワトリを{育|そだ}てている。,raise one's hand,f_raise,,,false,Claude下書き（方針v1）
+w_suggest,word,suggest,verb,g3,A2,0.55,wordfreq,people,2,{提案|ていあん}する,「～したらどう？」と言うこと,I suggest we go to the park.,公園に行こうよ。,Aya suggested a new game.,アヤが新しい遊びを{提案|ていあん}した。,,f_suggest,,,false,Claude下書き（方針v1）
+w_appreciate,word,appreciate,verb,g3,A2,0.548,wordfreq,people,3,ありがたく思う,してもらったことを、うれしく思うこと,I appreciate your help.,手つだってくれてありがとう。,We really appreciate it.,本当に{感謝|かんしゃ}しているよ。,,f_appreciate,,,false,Claude下書き（方針v1）
+w_exist,word,exist,verb,g3,A2,0.546,wordfreq,science,3,{存在|そんざい}する、ある,この世に本当にあること,Do you think dragons exist?,りゅうって本当にいると思う？,Dinosaurs existed a long time ago.,{恐竜|きょうりゅう}はずっと昔にいた。,,f_exist,,,false,Claude下書き（方針v1）
+w_mix,word,mix,verb,g3,A2,0.542,wordfreq,food,1,まぜる,,Mix the eggs and milk.,たまごと牛{乳|にゅう}をまぜて。,Red and blue mix to make purple.,赤と青をまぜるとむらさきになる。,mix A with B,f_mix,,,false,Claude下書き（方針v1）
+w_suit,word,suit,verb,g3,A2,0.54,wordfreq,people,2,にあう、つごうがよい,服や色などが、その人にぴったり合うこと,That hat suits you.,そのぼうし、にあってるね。,Does Monday suit you?,月曜日でつごうはいい？,,f_suit,w_fit,,false,Claude下書き（方針v1）
+w_download,word,download,verb,g3,A2,0.536,wordfreq,free,1,ダウンロードする,,I downloaded a new app.,新しいアプリをダウンロードした。,You can download the song for free.,その曲はただでダウンロードできる。,,f_download,,,false,Claude下書き（方針v1）
+w_pack,word,pack,verb,g3,A2,0.532,wordfreq,travel,2,荷物をつめる,旅行などのために、かばんにものを入れること,I packed my bag for the trip.,旅行のために荷物をつめた。,Don't forget to pack your toothbrush.,歯ブラシを入れわすれないでね。,pack a bag,f_pack,,,false,Claude下書き（方針v1）
+w_perform,word,perform,verb,g3,A2,0.532,wordfreq,free,2,{演|えん}じる、{演奏|えんそう}する,人の前で、歌ったりおどったり、{劇|げき}をしたりすること,We performed a play at school.,学校で{劇|げき}をした。,The band performed three songs.,バンドが3曲{演奏|えんそう}した。,,f_perform,,,false,Claude下書き（方針v1）
+w_fail,word,fail,verb,g3,A2,0.522,wordfreq,school,2,{失敗|しっぱい}する、うまくいかない,やろうとしたことが、うまくいかないこと,I failed to catch the ball.,ボールをとりそこねた。,Don't be afraid to fail.,{失敗|しっぱい}をこわがらないで。,fail to ~,f_fail,,,false,Claude下書き（方針v1）
+w_seek,word,seek,verb,g3,A2,0.522,wordfreq,general,3,さがし{求|もと}める,ほしいものを見つけようとすること,The cat seeks a warm place.,ネコはあたたかい場所をさがす。,Let's play hide and seek.,かくれんぼをしよう。,hide and seek,f_seek,,,false,Claude下書き（方針v1）
+w_admit,word,admit,verb,g3,A2,0.516,wordfreq,people,3,みとめる,自分がしたことや、本当のことを、そうだと言うこと,Ken admitted that he ate the cake.,ケンはケーキを食べたことをみとめた。,I admit I was wrong.,わたしがまちがっていたとみとめるよ。,,f_admit,,,false,Claude下書き（方針v1）
+w_rent,word,rent,verb,g3,A2,0.516,wordfreq,town,2,お金をはらって{借|か}りる,お金をはらって、ものや家を使わせてもらうこと,We rented bikes at the park.,公園で自転車を{借|か}りた。,My family rents a small house.,わたしの家族は小さな家を{借|か}りている。,rent a car,f_rent,,,false,Claude下書き（方針v1）
+w_replace,word,replace,verb,g3,A2,0.516,wordfreq,general,2,取りかえる,古いものを、新しいものにかえること,Please replace the old battery.,古い{電池|でんち}を取りかえてね。,We replaced the broken window.,われたまどを取りかえた。,replace A with B,f_replace,,,false,Claude下書き（方針v1）
+w_represent,word,represent,verb,g3,A2,0.516,wordfreq,society,3,代表する、あらわす,みんなのかわりに出ること。また、あるものを意味すること,Ken represented our class at the meeting.,ケンはクラスの代表で会に出た。,This mark represents a hospital.,このしるしは病院をあらわしている。,,f_represent,,,false,Claude下書き（方針v1）
+w_achieve,word,achieve,verb,g3,A2,0.514,wordfreq,people,3,なしとげる,がんばって、やりたかったことを{実現|じつげん}すること,Aya achieved her dream.,アヤは{夢|ゆめ}をかなえた。,You can achieve a lot if you try.,やってみれば、たくさんのことができるよ。,achieve a goal,f_achieve,,,false,Claude下書き（方針v1）
+w_chat,word,chat,verb,g3,A2,0.514,wordfreq,people,1,おしゃべりする,,We chatted after school.,{放課後|ほうかご}におしゃべりした。,I like to chat with my friends.,友だちとおしゃべりするのがすき。,chat with ~,f_chat,,,false,Claude下書き（方針v1）
+w_prefer,word,prefer,verb,g3,A2,0.514,wordfreq,people,2,～のほうがすき,二つをくらべて、こちらのほうがいいと思うこと,I prefer cats to dogs.,犬よりネコのほうがすき。,Do you prefer tea or milk?,お茶と牛{乳|にゅう}、どっちがいい？,prefer A to B,f_prefer,,,false,Claude下書き（方針v1）
+w_manage,word,manage,verb,g3,A2,0.508,wordfreq,work,3,なんとかやりとげる、{管理|かんり}する,むずかしいことを、うまくやりとげること,I managed to finish my homework.,なんとか{宿題|しゅくだい}を終わらせた。,Dad manages a small shop.,お父さんは小さな店をきりもりしている。,manage to ~,f_manage,,,false,Claude下書き（方針v1）
+w_print,word,print,verb,g3,A2,0.508,wordfreq,school,1,{印刷|いんさつ}する,,Can you print this page?,このページを{印刷|いんさつ}してくれる？,I printed some photos.,写真を何まいか{印刷|いんさつ}した。,print out,f_print,,,false,Claude下書き（方針v1）
+w_quit,word,quit,verb,g3,A2,0.508,wordfreq,people,2,やめる,していたことを、そこでやめること,Ken quit the swimming club.,ケンは水泳クラブをやめた。,Don't quit now!,今やめちゃだめ！,quit ~ing,f_quit,,,false,Claude下書き（方針v1）
+w_destroy,word,destroy,verb,g3,A2,0.504,wordfreq,nature,2,こわす、{破壊|はかい}する,もとにもどらないほど、ひどくこわすこと,My little brother destroyed my block tower.,弟がわたしのつみ木のタワーをこわした。,Don't destroy the bird's nest.,鳥の{巣|す}をこわさないでね。,,f_destroy,,,false,Claude下書き（方針v1）
+w_service,word,service,noun,pre2,B1,0.698,wordfreq,town,2,サービス、{接客|せっきゃく},人のためにする{仕事|しごと},The service at this hotel is great.,このホテルのサービスはすばらしい。,There is a bus service to the airport.,空港までバスが出ている。,customer service,f_serve,,,false,Claude下書き（方針v1）
+w_season,word,season,noun,pre2,B1,0.696,wordfreq,nature,1,{季節|きせつ},,Which season do you like the best?,どの{季節|きせつ}がいちばんすき？,Summer is the season for swimming.,夏は泳ぐ{季節|きせつ}だ。,the rainy season,f_season,,,false,Claude下書き（方針v1）
+w_general,word,general,noun,pre2,B1,0.694,wordfreq,general,2,{一般|いっぱん}、全体,in general で「ふつうは、たいてい」の意味,"In general, cats sleep a lot.",ふつう、ネコはよくねる。,"In general, I like sweet food.",だいたい、あまいものがすきだ。,in general,f_general,,,false,Claude下書き（方針v1）
+w_president,word,president,noun,pre2,B1,0.69,wordfreq,society,2,大{統領|とうりょう}、社長、会長,国や会社、会の、いちばん上の人,The president of America lives in the White House.,アメリカの大{統領|とうりょう}はホワイトハウスに住んでいる。,Aya is the president of the music club.,アヤは音楽クラブの会長だ。,,f_preside,,,false,Claude下書き（方針v1）
+w_able,word,able,adjective,pre2,B1,0.686,wordfreq,general,2,～できる,be able to ~で「～することができる」,I was able to swim 25 meters.,25メートル泳ぐことができた。,Will you be able to come tomorrow?,明日は来られる？,be able to ~,f_able,,,false,Claude下書き（方針v1）
+w_series,word,series,noun,pre2,B1,0.67,wordfreq,free,2,シリーズ、{続|つづ}きもの,同じなかまが{続|つづ}いているもの,I have read the whole series.,そのシリーズは全部読んだ。,This is the third book in the series.,これはシリーズの3さつ目の本だ。,a series of ~,f_series,,,false,Claude下書き（方針v1）
+w_development,word,development,noun,pre2,B1,0.662,wordfreq,science,3,{発達|はったつ}、{開発|かいはつ},だんだん大きくなったり、新しく作られたりすること,Sleep is important for a child's development.,ねむることは子どもの{成長|せいちょう}に大切だ。,The development of the new park took two years.,新しい公園ができるまで2年かかった。,,f_develop,,,false,Claude下書き（方針v1）
+w_available,word,available,adjective,pre2,B1,0.656,wordfreq,general,3,使える、手に入る,すぐに使えたり、買えたりするようす,Is this seat available?,この{席|せき}、空いていますか？,The new book is available at the library.,新しい本は図書館で{借|か}りられる。,,f_available,,,false,Claude下書き（方針v1）
+w_former,word,former,adjective,pre2,B1,0.656,wordfreq,general,3,前の、もとの,前にそうだった,Mr. Kato is a former teacher of mine.,カトウさんはわたしの前の先生だ。,This park was a former school.,この公園はもとは学校だった。,,f_former,,,false,Claude下書き（方針v1）
+w_sometimes,word,sometimes,adverb,pre2,B1,0.656,wordfreq,general,1,ときどき,,I sometimes go fishing with my uncle.,ときどきおじさんとつりに行く。,It sometimes snows in March.,3月にときどき雪がふる。,,f_sometimes,,,false,Claude下書き（方針v1）
+w_current,word,current,adjective,pre2,B1,0.654,wordfreq,society,3,今の、{現在|げんざい}の,ちょうど今の,What is the current time in London?,ロンドンは今何時？,This is our current team.,これが今のわたしたちのチームだ。,,f_current,,,false,Claude下書き（方針v1）
+w_process,word,process,noun,pre2,B1,0.652,wordfreq,science,3,{過程|かてい}、やり方,ものごとがすすんでいく、じゅんばん,Making bread is a long process.,パン作りは時間がかかる。,Let's learn the process of making paper.,紙ができるまでを学ぼう。,,f_process,w_progress,,false,Claude下書き（方針v1）
+w_main,word,main,adjective,pre2,B1,0.648,wordfreq,general,2,主な、いちばん大きな,いちばん大事な,The main road is very busy.,{大通|おおどお}りはとてもこんでいる。,What is the main idea of this story?,このお話でいちばん大事なことは何？,the main ~,f_main,w_major,,false,Claude下書き（方針v1）
+w_department,word,department,noun,pre2,B1,0.646,wordfreq,town,2,売り場、部、{課|か},大きな店や会社の中の、一つ一つの場所,The toy department is on the top floor.,おもちゃ売り場はいちばん上の{階|かい}だ。,Mom works in the sales department.,母は会社の{営業部|えいぎょうぶ}で{働|はたら}いている。,a department store,f_department,,,false,Claude下書き（方針v1）
+w_rest,word,rest,noun,pre2,B1,0.646,wordfreq,health,2,休み、休けい,体を休めること。the rest で「のこり」,Let's take a rest.,ひと休みしよう。,I'll eat the rest later.,のこりはあとで食べるね。,take a rest;the rest of ~,f_rest,,,false,Claude下書き（方針v1）
+w_term,word,term,noun,pre2,B1,0.646,wordfreq,school,3,学期、用語,学校の一年を分けた、ひとまとまりの期間,The new term starts in April.,新しい学期は4月に始まる。,Do you know this term?,このことばを知っている？,in terms of ~,f_term,,,false,Claude下書き（方針v1）
+w_total,word,total,noun,pre2,B1,0.642,wordfreq,general,2,{合計|ごうけい},全部を合わせた数,The total is 500 yen.,{合計|ごうけい}で500円だ。,We got a total of ten points.,{合計|ごうけい}で10点とった。,in total;a total of ~,f_total,,,false,Claude下書き（方針v1）
+w_security,word,security,noun,pre2,B1,0.64,wordfreq,town,3,安全、{警備|けいび},あぶないことから守ること,The airport has strong security.,空港は{警備|けいび}がきびしい。,A security guard stood at the door.,ドアのところに{警備員|けいびいん}が立っていた。,a security guard,f_secure,w_safety,,false,Claude下書き（方針v1）
+w_industry,word,industry,noun,pre2,B1,0.638,wordfreq,work,3,{産業|さんぎょう},ものを作ったり売ったりする{仕事|しごと}のなかま,The car industry is big in Japan.,日本では車の{産業|さんぎょう}が大きい。,Fishing is an important industry here.,ここでは{漁業|ぎょぎょう}が大切な{産業|さんぎょう}だ。,,f_industry,,,false,Claude下書き（方針v1）
+w_policy,word,policy,noun,pre2,B1,0.634,wordfreq,society,3,方{針|しん}、{政策|せいさく},どうするかを決めた考え方,Our school has a no-phone policy.,わたしたちの学校はけいたい電話をもちこんではいけない。,The town has a new policy on bikes.,町は自転車について新しい{決|き}まりを作った。,,f_policy,,,false,Claude下書き（方針v1）
+w_worth,word,worth,adjective,pre2,B1,0.632,wordfreq,general,3,～の{価値|かち}がある,それだけのねうちがある,This book is worth reading.,この本は読む{価値|かち}がある。,The trip was worth it.,その旅行は行ったかいがあった。,be worth ~ing,f_worth,,,false,Claude下書き（方針v1）
+w_relationship,word,relationship,noun,pre2,B1,0.63,wordfreq,people,3,{関係|かんけい}、つながり,人と人、ものとものとのつながり,I have a good relationship with my teacher.,わたしは先生となかがいい。,There is a relationship between sleep and health.,ねむりと{健康|けんこう}にはつながりがある。,,f_relate,,,false,Claude下書き（方針v1）
+w_tax,word,tax,noun,pre2,B1,0.628,wordfreq,society,3,{税金|ぜいきん},国や町に、みんなではらうお金,The price includes tax.,ねだんには{税金|ぜいきん}が入っている。,Taxes help build schools and roads.,{税金|ぜいきん}は学校や道路を作るのに使われる。,consumption tax,f_tax,,,false,Claude下書き（方針v1）
+w_amount,word,amount,noun,pre2,B1,0.626,wordfreq,general,3,{量|りょう}、{額|がく},どのくらいあるかという、多さ,Drink a large amount of water on hot days.,暑い日は水をたくさん飲もう。,The amount of homework was small today.,今日は{宿題|しゅくだい}が少なかった。,a large amount of ~,f_amount,,,false,Claude下書き（方針v1）
+w_league,word,league,noun,pre2,B1,0.626,wordfreq,free,2,リーグ、{連盟|れんめい},スポーツのチームが集まった会,Our team is in the junior league.,わたしたちのチームはジュニアリーグに入っている。,Ken plays in a baseball league.,ケンは野球のリーグでプレーしている。,,f_league,,,false,Claude下書き（方針v1）
+w_management,word,management,noun,pre2,B1,0.626,wordfreq,work,3,{経営|けいえい}、{管理|かんり},会社や店などを、うまく動かすこと,The shop is under new management.,その店は{経営者|けいえいしゃ}がかわった。,Time management is important for students.,時間の使い方は学生にとって大切だ。,time management,f_manage,,,false,Claude下書き（方針v1）
+w_central,word,central,adjective,pre2,B1,0.624,wordfreq,town,2,中心の、中央の,まん中の,The library is in central Tokyo.,その図書館は東京の中心にある。,The central park is very big.,{中央公園|ちゅうおうこうえん}はとても{広|ひろ}い。,,f_center,,,false,Claude下書き（方針v1）
+w_various,word,various,adjective,pre2,B1,0.624,wordfreq,general,3,いろいろな、さまざまな,たくさんのちがった,The shop sells various kinds of bread.,その店はいろいろなパンを売っている。,People from various countries came.,いろいろな国の人が来た。,,f_vary,,,false,Claude下書き（方針v1）
+w_property,word,property,noun,pre2,B1,0.622,wordfreq,society,3,{財産|ざいさん}、持ちもの,だれかが持っているもの,This bike is school property.,この自転車は学校のものだ。,Please take care of other people's property.,ほかの人のものは大切にあつかってね。,,f_property,,,false,Claude下書き（方針v1）
+w_chief,word,chief,adjective,pre2,B1,0.622,wordfreq,work,2,{主|おも}な、長の,いちばん上の,The chief cook made this soup.,{料理長|りょうりちょう}がこのスープを作った。,My uncle is a chief engineer.,おじさんは{技術|ぎじゅつ}の{責任者|せきにんしゃ}だ。,,f_chief,,,false,Claude下書き（方針v1）
+w_economic,word,economic,adjective,pre2,B1,0.62,wordfreq,society,3,{経済|けいざい}の,お金やものの動きにかかわる,The country had economic problems.,その国はお金の問題をかかえていた。,Tourists bring economic help to the town.,{観光客|かんこうきゃく}は町の{経済|けいざい}を助けている。,economic growth,f_economy,,,false,Claude下書き（方針v1）
+w_serious,word,serious,adjective,pre2,B1,0.62,wordfreq,general,2,{深刻|しんこく}な、まじめな,じょうだんではなく、大事なようす,Is it a serious problem?,それは大きな問題なの？,Ken looked serious in class.,ケンは{授業|じゅぎょう}中まじめな顔をしていた。,be serious about ~,f_serious,,,false,Claude下書き（方針v1）
+w_entire,word,entire,adjective,pre2,B1,0.618,wordfreq,general,3,全体の、まるごとの,ぜんぶの,The entire class went on the trip.,クラス全員で{遠足|えんそく}に行った。,I spent the entire day at the beach.,一日中{海辺|うみべ}ですごした。,the entire ~,f_entire,w_whole,,false,Claude下書き（方針v1）
+w_race,word,race,noun,pre2,B1,0.616,wordfreq,free,1,{競走|きょうそう}、レース,,Aya won the race.,アヤが{競走|きょうそう}で一番になった。,Let's have a race to the tree.,あの木まで{競走|きょうそう}しよう。,win a race,f_race,,,false,Claude下書き（方針v1）
+w_financial,word,financial,adjective,pre2,B1,0.616,wordfreq,society,3,お金の、{財政|ざいせい}の,お金にかかわる,The zoo had financial problems.,その動物園はお金にこまっていた。,The bank gives financial advice.,{銀行|ぎんこう}はお金の相談にのってくれる。,,f_finance,,,false,Claude下書き（方針v1）
+w_legal,word,legal,adjective,pre2,B1,0.616,wordfreq,society,3,{法律|ほうりつ}の、{合法|ごうほう}の,きまりで、してよいとされている,Is it legal to ride a bike here?,ここで自転車に乗ってもいいの？,A lawyer gives legal advice.,{弁護士|べんごし}は{法律|ほうりつ}の相談にのる。,,f_law,,,false,Claude下書き（方針v1）
+w_currently,word,currently,adverb,pre2,B1,0.616,wordfreq,general,2,今は、{現在|げんざい},ちょうど今,I am currently reading a mystery book.,今、なぞときの本を読んでいる。,The shop is currently closed.,その店は今しまっている。,,f_current,,,false,Claude下書き（方針v1）
+w_career,word,career,noun,pre2,B1,0.614,wordfreq,work,3,{職業|しょくぎょう}、キャリア,一生の中でする{仕事|しごと},Aya wants a career in science.,アヤは理科の{仕事|しごと}につきたいと思っている。,Let's think about our future careers.,{将来|しょうらい}の{仕事|しごと}について考えよう。,,f_career,,,false,Claude下書き（方針v1）
+w_loss,word,loss,noun,pre2,B1,0.614,wordfreq,general,3,うしなうこと、負け,なくしたり、負けたりすること,The team had a loss last week.,チームは先週負けた。,Loss of sleep is bad for you.,ねぶそくは体によくない。,,f_lose,,,false,Claude下書き（方針v1）
+w_huge,word,huge,adjective,pre2,B1,0.612,wordfreq,general,2,ものすごく大きい,とても大きい,The elephant was huge!,そのゾウはものすごく大きかった！,We ate a huge pizza.,ものすごく大きなピザを食べた。,,f_huge,,,false,Claude下書き（方針v1）
+w_access,word,access,noun,pre2,B1,0.61,wordfreq,travel,3,近づく{方法|ほうほう}、アクセス,ある場所へ行く{方法|ほうほう}。使える{状態|じょうたい},The hotel has easy access to the station.,そのホテルは駅から行きやすい。,Students have access to the computer room.,{生徒|せいと}はコンピューター室を使える。,have access to ~,f_access,,,false,Claude下書き（方針v1）
+w_risk,word,risk,noun,pre2,B1,0.61,wordfreq,health,3,{危険|きけん}、リスク,よくないことがおこるかもしれないこと,There is a risk of rain today.,今日は雨になるかもしれない。,Don't take risks on the ice.,氷の上であぶないことをしないで。,take a risk,f_risk,,,false,Claude下書き（方針v1）
+w_percent,word,percent,noun,pre2,B1,0.608,wordfreq,school,2,パーセント,100のうちのいくつか,Ninety percent of the class came.,クラスの90パーセントが来た。,This juice is 100 percent orange.,このジュースはオレンジ100パーセントだ。,,f_percent,,,false,Claude下書き（方針v1）
+w_growth,word,growth,noun,pre2,B1,0.606,wordfreq,nature,3,{成長|せいちょう}、のび,大きくなること,Water is important for plant growth.,水は{植物|しょくぶつ}が育つのに大切だ。,The town saw fast growth.,その町はどんどん大きくなった。,,f_grow,,,false,Claude下書き（方針v1）
+w_pain,word,pain,noun,pre2,B1,0.606,wordfreq,health,2,いたみ,体がいたいこと,I have a pain in my leg.,足がいたい。,The pain went away after I slept.,ねたら、いたみがなくなった。,feel pain,f_pain,,,false,Claude下書き（方針v1）
+w_respect,word,respect,noun,pre2,B1,0.606,wordfreq,people,3,{尊敬|そんけい}、大切にすること,すばらしいと思って、大切にあつかうこと,I have respect for my coach.,わたしはコーチを{尊敬|そんけい}している。,Show respect to older people.,年上の人を大切にしよう。,show respect to ~,f_respect,,,false,Claude下書き（方針v1）
+w_standard,word,standard,noun,pre2,B1,0.606,wordfreq,general,3,{基準|きじゅん}、ふつうのレベル,よいかどうかを決めるときの、目安,This hotel has high standards.,このホテルはレベルが高い。,It is the standard size for a bag.,それはかばんのふつうのサイズだ。,a high standard,f_standard,,,false,Claude下書き（方針v1）
+w_charge,word,charge,noun,pre2,B1,0.604,wordfreq,town,3,{料金|りょうきん}、{担当|たんとう},はらうお金。また、受けもつこと,There is no charge for children.,子どもはただだ。,Who is in charge of the class pet?,クラスのペットの係はだれ？,free of charge;in charge of ~,f_charge,,,false,Claude下書き（方針v1）
+w_network,word,network,noun,pre2,B1,0.604,wordfreq,science,3,ネットワーク、あみの目,あみの目のように、つながったもの,The town has a good train network.,その町は電車の{路線|ろせん}が{整|ととの}っている。,The school computer network is down.,学校のコンピューターのネットワークがつながらない。,,f_network,,,false,Claude下書き（方針v1）
+w_potential,word,potential,noun,pre2,B1,0.602,wordfreq,people,3,{可能性|かのうせい}、のびしろ,これからのびる力,Aya has great potential as a singer.,アヤは歌手としての{才能|さいのう}がある。,This plan has the potential to help many people.,この計画はたくさんの人を助けられるかもしれない。,,f_potential,,,false,Claude下書き（方針v1）
+w_treatment,word,treatment,noun,pre2,B1,0.602,wordfreq,health,3,{治療|ちりょう}、あつかい,{病気|びょうき}やけがを{治|なお}すこと,The doctor gave me treatment for my cold.,医者はかぜの{治療|ちりょう}をしてくれた。,Everyone should get fair treatment.,みんなが同じようにあつかわれるべきだ。,,f_treat,,,false,Claude下書き（方針v1）
+w_beat,word,beat,verb,pre2,B1,0.602,wordfreq,free,2,負かす、たたく,{試合|しあい}で相手に{勝|か}つこと,Our team beat the other team 3 to 1.,わたしたちのチームは3対1で{勝|か}った。,Beat the drum with your hands.,手でたいこをたたいてね。,beat A at B,f_beat,,,false,Claude下書き（方針v1）
+w_content,word,content,noun,pre2,B1,0.6,wordfreq,school,3,中身、{内容|ないよう},中に入っているもの,What are the contents of the box?,箱の中身は何？,The content of the book is easy.,その本の{内容|ないよう}はやさしい。,,f_contain,,,false,Claude下書き（方針v1）
+w_region,word,region,noun,pre2,B1,0.6,wordfreq,society,3,{地方|ちほう}、{地域|ちいき},ある{広|ひろ}いはんいの土地,This region is famous for apples.,この{地方|ちほう}はリンゴで有名だ。,It snows a lot in the north of this region.,この{地方|ちほう}の北のほうは雪がたくさんふる。,,f_region,w_area,,false,Claude下書き（方針v1）
+w_sort,word,sort,noun,pre2,B1,0.6,wordfreq,general,2,{種類|しゅるい},同じなかまのまとまり,What sort of music do you like?,どんな音楽がすき？,This is a new sort of fruit.,これは新しい{種類|しゅるい}のくだものだ。,a sort of ~,f_sort,,,false,Claude下書き（方針v1）
+w_individual,word,individual,adjective,pre2,B1,0.6,wordfreq,people,3,{個人|こじん}の、一人一人の,一人ずつの,Each student has an individual desk.,{生徒|せいと}はそれぞれ自分のつくえを持っている。,Teachers give individual help.,先生は一人一人を手つだってくれる。,,f_individual,,,false,Claude下書き（方針v1）
+w_previous,word,previous,adjective,pre2,B1,0.6,wordfreq,general,3,前の、{以前|いぜん}の,その前の,I liked the previous teacher.,前の先生がすきだった。,The previous day was sunny.,その前の日は晴れていた。,,f_previous,,,false,Claude下書き（方針v1）
+w_completely,word,completely,adverb,pre2,B1,0.6,wordfreq,general,2,すっかり、{完全|かんぜん}に,のこらず全部,I completely forgot my homework.,{宿題|しゅくだい}のことをすっかりわすれていた。,The snow completely covered the road.,雪が道を全部おおった。,,f_complete,,,false,Claude下書き（方針v1）
+w_link,word,link,noun,pre2,B1,0.598,wordfreq,science,3,つながり、リンク,二つのものをつなぐもの,Click the link to see the video.,リンクをクリックして動画を見てね。,There is a link between food and health.,食べものと{健康|けんこう}にはつながりがある。,a link between A and B,f_link,,,false,Claude下書き（方針v1）
+w_positive,word,positive,adjective,pre2,B1,0.598,wordfreq,people,2,前向きな、プラスの,いいほうに考えるようす,Try to be positive.,前向きに考えよう。,My teacher said something positive about my picture.,先生がわたしの絵をほめてくれた。,positive thinking,f_positive,,,false,Claude下書き（方針v1）
+w_absolutely,word,absolutely,adverb,pre2,B1,0.596,wordfreq,general,2,まったく、もちろん,かんぜんに。強く「そうだ」と言うとき,"""Can I come too?"" ""Absolutely!""",「わたしも行っていい？」「もちろん！」,This cake is absolutely delicious.,このケーキは本当においしい。,,f_absolute,,,false,Claude下書き（方針v1）
+w_immediately,word,immediately,adverb,pre2,B1,0.596,wordfreq,general,2,すぐに,時間をおかずに、今すぐ,Please come here immediately.,すぐにここに来て。,Ken answered immediately.,ケンはすぐに答えた。,,f_immediate,,,false,Claude下書き（方針v1）
+w_construction,word,construction,noun,pre2,B1,0.594,wordfreq,town,3,{建設|けんせつ}、工事,たて物や道を作ること,The new library is under construction.,新しい図書館は工事中だ。,There was a lot of construction noise.,工事の音がうるさかった。,under construction,f_construct,,,false,Claude下書き（方針v1）
+w_income,word,income,noun,pre2,B1,0.594,wordfreq,work,3,{収入|しゅうにゅう},{働|はたら}いてもらうお金,The shop's income went up this year.,その店のもうけは今年ふえた。,Farmers' income depends on the weather.,{農家|のうか}の{収入|しゅうにゅう}は天気に左右される。,,f_income,,,false,Claude下書き（方針v1）
+w_justice,word,justice,noun,pre2,B1,0.594,wordfreq,society,3,{正義|せいぎ}、正しさ,正しいことを大切にすること,The hero fights for justice.,ヒーローは{正義|せいぎ}のためにたたかう。,Everyone wants justice.,だれもが正しいあつかいをのぞんでいる。,,f_justice,,,false,Claude下書き（方針v1）
+w_movement,word,movement,noun,pre2,B1,0.594,wordfreq,general,3,動き、{運動|うんどう},動くこと。多くの人がいっしょに何かをしようとすること,I saw a movement in the grass.,草むらで何かが動いた。,There is a movement to save the forest.,森を守ろうという動きがある。,,f_move,,,false,Claude下書き（方針v1）
+w_definitely,word,definitely,adverb,pre2,B1,0.592,wordfreq,general,2,ぜったいに、まちがいなく,うたがいなく,I will definitely come to your party.,パーティーにはぜったい行くよ。,This is definitely the best ramen.,これはまちがいなく{最高|さいこう}のラーメンだ。,,f_definite,,,false,Claude下書き（方針v1）
+w_particularly,word,particularly,adverb,pre2,B1,0.592,wordfreq,general,3,とくに,とりわけ,"I like fruit, particularly apples.",くだもの、とくにリンゴがすき。,It was particularly cold this morning.,今朝はとくに寒かった。,,f_particular,w_especially,,false,Claude下書き（方針v1）
+w_global,word,global,adjective,pre2,B1,0.59,wordfreq,society,3,{世界的|せかいてき}な、地球{全体|ぜんたい}の,世界中にかかわる,Plastic in the sea is a global problem.,海のプラスチックごみは世界中の問題だ。,This game is a global hit.,このゲームは世界中で大人気だ。,global warming,f_globe,,,false,Claude下書き（方針v1）
+w_generally,word,generally,adverb,pre2,B1,0.59,wordfreq,general,2,ふつうは、たいてい,ほとんどの場合,I generally go to bed at nine.,ふだんは9時にねる。,Cats are generally quiet.,ネコはたいていしずかだ。,,f_general,,,false,Claude下書き（方針v1）
+w_insurance,word,insurance,noun,pre2,B1,0.588,wordfreq,society,3,{保険|ほけん},もしものときにお金がもらえるしくみ,Dad bought travel insurance.,お父さんは旅行の{保険|ほけん}に入った。,Health insurance helps when you are sick.,{健康保険|けんこうほけん}は{病気|びょうき}のときに助けになる。,,f_insure,,,false,Claude下書き（方針v1）
+w_majority,word,majority,noun,pre2,B1,0.588,wordfreq,society,3,{大部分|だいぶぶん}、{過半数|かはんすう},半分より多い数,The majority of students like summer.,ほとんどの{生徒|せいと}は夏がすきだ。,The majority voted for Aya.,半分より多い人がアヤに{投票|とうひょう}した。,the majority of ~,f_major,,,false,Claude下書き（方針v1）
+w_annual,word,annual,adjective,pre2,B1,0.588,wordfreq,general,3,毎年の、年に一回の,一年に一回ある,The school has an annual sports day.,学校では毎年{運動会|うんどうかい}がある。,The annual festival is in August.,毎年のお祭りは8月だ。,,f_annual,w_daily,,false,Claude下書き（方針v1）
+w_administration,word,administration,noun,pre2,B1,0.586,wordfreq,society,3,{管理|かんり}、{行政|ぎょうせい},国や学校などの{仕事|しごと}をすすめること,The school administration made a new rule.,学校が新しいきまりを作った。,Ask the administration office for help.,{事務室|じむしつ}にたずねてね。,,f_administer,,,false,Claude下書き（方針v1）
+w_approach,word,approach,noun,pre2,B1,0.586,wordfreq,general,3,やり方、近づくこと,ものごとへの取り組み方,Let's try a new approach.,新しいやり方をためしてみよう。,I like your approach to the problem.,きみの問題の考え方がいいね。,approach to ~,f_approach,,,false,Claude下書き（方針v1）
+w_defense,word,defense,noun,pre2,B1,0.586,wordfreq,free,3,守り、{防御|ぼうぎょ},せめられないように守ること,Ken plays defense on the soccer team.,ケンはサッカーチームで守りをしている。,Good defense is the key to winning.,よい守りが{勝|か}つためのかぎだ。,,f_defend,,,false,Claude下書き（方針v1）
+w_active,word,active,adjective,pre2,B1,0.586,wordfreq,people,2,活発な、{積極的|せっきょくてき}な,元気に動いたり、何でもやったりするようす,My dog is very active.,うちの犬はとても元気に動きまわる。,Aya is active in class.,アヤは{授業|じゅぎょう}で{積極的|せっきょくてき}だ。,take an active part in ~,f_act,,,false,Claude下書き（方針v1）
+w_civil,word,civil,adjective,pre2,B1,0.586,wordfreq,society,3,{市民|しみん}の、国内の,ふつうの人々の。国の中の,Everyone has civil rights.,だれでも{市民|しみん}としての{権利|けんり}をもっている。,Mr. Kato is a civil engineer.,カトウさんは道や橋を作る{技師|ぎし}だ。,civil rights,f_civil,,,false,Claude下書き（方針v1）
+w_independent,word,independent,adjective,pre2,B1,0.586,wordfreq,people,3,ひとりだちした、{独立|どくりつ}した,ほかにたよらないようす,My sister is independent now. She lives alone.,姉は今ひとりだちして、一人でくらしている。,The cat is very independent.,そのネコは何でも自分でする。,be independent of ~,f_depend,,,false,Claude下書き（方針v1）
+w_operation,word,operation,noun,pre2,B1,0.584,wordfreq,health,3,手{術|じゅつ}、{運転|うんてん},体を切って{病気|びょうき}を{治|なお}すこと。きかいを動かすこと,My grandfather had an operation on his eye.,おじいちゃんは目の手{術|じゅつ}を受けた。,The new train will start operation next year.,新しい電車は来年{運転|うんてん}を始める。,,f_operate,,,false,Claude下書き（方針v1）
+w_organization,word,organization,noun,pre2,B1,0.584,wordfreq,society,3,{団体|だんたい}、{組織|そしき},同じことをするために集まった人たち,This organization helps children.,この{団体|だんたい}は子どもたちを助けている。,I joined an organization that cleans the beach.,{海辺|うみべ}をそうじする{団体|だんたい}に入った。,,f_organize,,,false,Claude下書き（方針v1）
+w_awesome,word,awesome,adjective,pre2,B1,0.584,wordfreq,general,1,すごい、さいこうの,,That was an awesome game!,すごい{試合|しあい}だった！,Your drawing is awesome.,きみの絵、すごいね。,,f_awesome,w_amazing,,false,Claude下書き（方針v1）
+w_commercial,word,commercial,adjective,pre2,B1,0.584,wordfreq,society,2,コマーシャル、商売の,テレビなどのせんでん。商売にかかわる,I saw a funny commercial on TV.,テレビでおもしろいコマーシャルを見た。,This is a commercial area.,ここは店が多い{地域|ちいき}だ。,a TV commercial,f_commerce,,,false,Claude下書き（方針v1）
+w_analysis,word,analysis,noun,pre2,B1,0.582,wordfreq,science,3,分{析|せき}、くわしく調べること,ものごとを細かく分けて調べること,We did an analysis of the water.,水をくわしく調べた。,The analysis showed the river is clean.,調べたら、川はきれいだとわかった。,,f_analyze,,,false,Claude下書き（方針v1）
+w_marriage,word,marriage,noun,pre2,B1,0.582,wordfreq,people,3,{結婚|けっこん},二人がふうふになること,My grandparents had a long happy marriage.,おじいちゃんとおばあちゃんは長く幸せにくらした。,Their marriage was in June.,二人の{結婚式|けっこんしき}は6月だった。,,f_marry,,,false,Claude下書き（方針v1）
+w_skin,word,skin,noun,pre2,B1,0.582,wordfreq,health,1,はだ、皮,,My skin gets red in the sun.,日にあたると、はだが赤くなる。,Banana skin is yellow.,バナナの皮は黄色い。,,f_skin,,,false,Claude下書き（方針v1）
+w_thus,word,thus,adverb,pre2,B1,0.582,wordfreq,general,3,だから、このように,前のことのけっか,"It rained. Thus, the game was stopped.",雨がふった。だから{試合|しあい}は中止になった。,"Thus, we learned to share.",このようにして、わたしたちは分け合うことを学んだ。,,f_thus,,,false,Claude下書き（方針v1）
+w_disease,word,disease,noun,pre2,B1,0.58,wordfreq,health,3,{病気|びょうき},体のぐあいが悪くなること,Washing hands helps stop disease.,手をあらうと{病気|びょうき}をふせげる。,This disease is not serious.,この{病気|びょうき}は重くない。,,f_disease,,,false,Claude下書き（方針v1）
+w_professor,word,professor,noun,pre2,B1,0.58,wordfreq,school,2,{教授|きょうじゅ},大学の先生,My uncle is a professor at a university.,おじさんは大学の{教授|きょうじゅ}だ。,The professor gave a talk about stars.,{教授|きょうじゅ}が星について話をした。,,f_profession,,,false,Claude下書き（方針v1）
+w_directly,word,directly,adverb,pre2,B1,0.58,wordfreq,general,2,{直接|ちょくせつ}、まっすぐに,あいだに何も入れずに,Go directly home after school.,学校が終わったら、まっすぐ家に帰ってね。,You can ask the teacher directly.,先生に{直接|ちょくせつ}聞いていいよ。,,f_direct,,,false,Claude下書き（方針v1）
+w_reality,word,reality,noun,pre2,B1,0.578,wordfreq,general,3,{現実|げんじつ},本当にあること。{夢|ゆめ}や考えではないこと,My dream became a reality.,わたしの{夢|ゆめ}が本当になった。,"In reality, the test was easy.",じっさいには、テストはかんたんだった。,in reality,f_real,,,false,Claude下書き（方針v1）
+w_effective,word,effective,adjective,pre2,B1,0.578,wordfreq,general,3,{効果|こうか}のある,よいけっかが出る,This is an effective way to learn English.,これは{英語|えいご}を学ぶのにいい方{法|ほう}だ。,The medicine was very effective.,その薬はよくきいた。,,f_effect,,,false,Claude下書き（方針v1）
+w_highly,word,highly,adverb,pre2,B1,0.578,wordfreq,general,3,とても、高く,とても、大いに,This book is highly popular.,この本はとても人気がある。,My teacher spoke highly of my essay.,先生はわたしの作文をとてもほめてくれた。,speak highly of ~,f_high,,,false,Claude下書き（方針v1）
+w_agreement,word,agreement,noun,pre2,B1,0.576,wordfreq,people,3,{賛成|さんせい}、取り決め,意見が同じになること。{約束|やくそく}したこと,We are in agreement.,わたしたちは同じ意見だ。,The two towns made an agreement.,二つの町は取り決めをした。,in agreement,f_agree,,,false,Claude下書き（方針v1）
+w_comment,word,comment,noun,pre2,B1,0.576,wordfreq,school,2,意見、コメント,あることについて言ったり書いたりした考え,Do you have any comments?,何か意見はある？,My teacher wrote a nice comment on my picture.,先生がわたしの絵にすてきなコメントを書いてくれた。,make a comment,f_comment,,,false,Claude下書き（方針v1）
+w_equipment,word,equipment,noun,pre2,B1,0.576,wordfreq,free,3,道具、{設備|せつび},何かをするのに使う道具,We need camping equipment.,キャンプの道具が{必要|ひつよう}だ。,The school has new sports equipment.,学校に新しいスポーツの道具が入った。,,f_equip,,,false,Claude下書き（方針v1）
+w_theory,word,theory,noun,pre2,B1,0.576,wordfreq,science,3,{理論|りろん}、考え,ものごとを{説明|せつめい}するための考え,I have a theory about the missing cookies.,クッキーがなくなったわけについて、わたしには考えがある。,Scientists test their theories.,{科学者|かがくしゃ}は自分の考えをためす。,,f_theory,,,false,Claude下書き（方針v1）
+w_eventually,word,eventually,adverb,pre2,B1,0.576,wordfreq,general,3,{最後|さいご}には、やがて,長い時間のあとで、とうとう,"Eventually, the rain stopped.",とうとう雨がやんだ。,Ken eventually found his key.,ケンはさいごには、かぎを見つけた。,,f_event,w_finally,,false,Claude下書き（方針v1）
+w_otherwise,word,otherwise,adverb,pre2,B1,0.576,wordfreq,general,3,そうしないと、ほかの点では,そうでなければ,"Hurry up, otherwise we'll be late.",急いで。そうしないとおくれるよ。,"The soup was cold, but otherwise good.",スープは{冷|さ}めていたけど、ほかはよかった。,,f_otherwise,,,false,Claude下書き（方針v1）
+w_cell,word,cell,noun,pre2,B1,0.574,wordfreq,science,3,{細胞|さいぼう},生き物の体を作っている、とても小さなつぶ,Our bodies are made of cells.,わたしたちの体は{細胞|さいぼう}でできている。,We learned about cells in science class.,理科の{授業|じゅぎょう}で{細胞|さいぼう}について学んだ。,,f_cell,,,false,Claude下書き（方針v1）
+w_economy,word,economy,noun,pre2,B1,0.574,wordfreq,society,3,{経済|けいざい},お金やものが、売り買いされて動くしくみ,Tourists help the local economy.,{観光客|かんこうきゃく}は地元の{経済|けいざい}を助けている。,The economy of Japan is large.,日本の{経済|けいざい}は大きい。,,f_economy,,,false,Claude下書き（方針v1）
+w_foot,word,foot,noun,pre2,B1,0.574,wordfreq,health,1,足,,My foot hurts.,足がいたい。,We went to school on foot.,歩いて学校に行った。,on foot,f_foot,,,false,Claude下書き（方針v1）
+w_mission,word,mission,noun,pre2,B1,0.574,wordfreq,free,3,{任務|にんむ}、使命,やりとげるようにまかされた{仕事|しごと},Our mission is to find the hidden treasure.,わたしたちの{任務|にんむ}は、かくされた{宝|たから}を見つけることだ。,The space mission was a success.,{宇宙|うちゅう}での{任務|にんむ}はうまくいった。,,f_mission,,,false,Claude下書き（方針v1）
+w_politics,word,politics,noun,pre2,B1,0.574,wordfreq,society,3,{政治|せいじ},国や町のことを決めて、動かすこと,My father is interested in politics.,父は{政治|せいじ}に{興味|きょうみ}がある。,We learned about politics in social studies.,社会科で{政治|せいじ}について学んだ。,,f_politics,,,false,Claude下書き（方針v1）
+w_status,word,status,noun,pre2,B1,0.574,wordfreq,society,3,{地位|ちい}、{状態|じょうたい},今どうなっているか。その人の立場,Check the status of your order.,{注文|ちゅうもん}が今どうなっているか見てね。,The tree has the status of a town symbol.,その木は町のシンボルになっている。,,f_status,,,false,Claude下書き（方針v1）
+w_tiny,word,tiny,adjective,pre2,B1,0.524,wordfreq,general,1,とても小さい,,A tiny bird sat on my hand.,とても小さな鳥がわたしの手にとまった。,I found a tiny shell on the beach.,{浜|はま}で小さな貝がらを見つけた。,,f_tiny,,,false,Claude下書き（方針v1）
+w_application,word,application,noun,pre2,B1,0.572,wordfreq,school,3,{申|もう}しこみ、アプリ,{申|もう}しこむこと。スマートフォンなどで使うソフト,Fill in this application form.,この{申|もう}しこみ用紙に書いてね。,This application helps you learn words.,このアプリは{単語|たんご}を{覚|おぼ}えるのに役立つ。,an application form,f_apply,,,false,Claude下書き（方針v1）
+w_location,word,location,noun,pre2,B1,0.572,wordfreq,travel,2,場所、{位置|いち},ものがある所,This is a good location for a picnic.,ここはピクニックにいい場所だ。,The map shows our location.,地図にわたしたちのいる場所が出ている。,,f_locate,w_position,,false,Claude下書き（方針v1）
+w_complex,word,complex,adjective,pre2,B1,0.572,wordfreq,science,3,ふくざつな,いろいろなものが、からみ合っている,This game is very complex.,このゲームはとてもふくざつだ。,The human body is complex.,人の体はふくざつだ。,,f_complex,w_simple,,false,Claude下書き（方針v1）
+w_channel,word,channel,noun,pre2,B1,0.57,wordfreq,free,2,チャンネル,テレビやネットの番組を見るところ,"Change the channel, please.",チャンネルをかえて。,I like this cooking channel.,このお{料理|りょうり}チャンネルがすき。,,f_channel,,,false,Claude下書き（方針v1）
+w_protection,word,protection,noun,pre2,B1,0.57,wordfreq,nature,3,{保護|ほご}、守ること,あぶないことから守ること,Wear a hat for protection from the sun.,日ざしから守るために、ぼうしをかぶろう。,The protection of wild animals is important.,野生動物を守ることは大切だ。,,f_protect,,,false,Claude下書き（方針v1）
+w_northern,word,northern,adjective,pre2,B1,0.57,wordfreq,travel,2,北の,北のほうの,Hokkaido is in northern Japan.,北海道は日本の北のほうにある。,It is cold in northern areas.,北のほうの{地域|ちいき}は寒い。,,f_north,w_southern,,false,Claude下書き（方針v1）
+w_demand,word,demand,noun,pre2,B1,0.568,wordfreq,work,3,{需要|じゅよう}、{要求|ようきゅう},ほしいと思う人がいること。強く{求|もと}めること,There is a big demand for this toy.,このおもちゃをほしい人はたくさんいる。,The shop can't meet the demand.,その店は{注文|ちゅうもん}においつけない。,in demand,f_demand,,,false,Claude下書き（方針v1）
+w_engine,word,engine,noun,pre2,B1,0.568,wordfreq,science,2,エンジン,車などを動かす{機械|きかい},The car engine started.,車のエンジンがかかった。,This train has a strong engine.,この電車は強いエンジンを持っている。,,f_engine,,,false,Claude下書き（方針v1）
+w_southern,word,southern,adjective,pre2,B1,0.568,wordfreq,travel,2,南の,南のほうの,Okinawa is in southern Japan.,{沖縄|おきなわ}は日本の南のほうにある。,It is warm in southern towns.,南のほうの町はあたたかい。,,f_south,w_northern,,false,Claude下書き（方針v1）
+w_score,word,score,noun,pre2,B1,0.566,wordfreq,school,1,点数、スコア,,What was your score on the test?,テストの点数はどうだった？,The final score was 2 to 1.,{最終|さいしゅう}スコアは2対1だった。,get a high score,f_score,,,false,Claude下書き（方針v1）
+w_surface,word,surface,noun,pre2,B1,0.566,wordfreq,science,3,表面,もののいちばん外がわ,The surface of the lake was like a mirror.,湖の{表面|ひょうめん}は{鏡|かがみ}のようだった。,The moon's surface is gray.,月の{表面|ひょうめん}は{灰色|はいいろ}だ。,on the surface,f_surface,,,false,Claude下書き（方針v1）
+w_critical,word,critical,adjective,pre2,B1,0.566,wordfreq,general,3,とても大切な、きびしい,とても大事な。また、悪いところをさがすようす,Water is critical for life.,水は生きるためにとても大切だ。,Don't be so critical of yourself.,自分にそんなにきびしくしないで。,be critical of ~,f_critic,,,false,Claude下書き（方針v1）
+w_digital,word,digital,adjective,pre2,B1,0.566,wordfreq,science,2,デジタルの,コンピューターなどで、数字で{記録|きろく}する,I have a digital camera.,デジタルカメラを持っている。,Our school uses digital textbooks.,わたしたちの学校はデジタル{教科書|きょうかしょ}を使っている。,,f_digital,,,false,Claude下書き（方針v1）
+w_mental,word,mental,adjective,pre2,B1,0.566,wordfreq,health,3,心の、{精神|せいしん}の,体ではなく、心や頭にかかわる,Sleep is good for your mental health.,ねむることは心の{健康|けんこう}にいい。,Chess is a mental sport.,チェスは頭を使うスポーツだ。,mental health,f_mental,w_physical,,false,Claude下書き（方針v1）
+w_totally,word,totally,adverb,pre2,B1,0.566,wordfreq,general,2,まったく、すっかり,全部、かんぜんに,I totally agree with you.,きみの言うことに{大賛成|だいさんせい}だ。,The room was totally dark.,部屋はまっくらだった。,,f_total,w_completely,,false,Claude下書き（方針v1）
+w_benefit,word,benefit,noun,pre2,B1,0.564,wordfreq,health,3,{利点|りてん}、ためになること,{役|やく}に立つ、よいこと,Exercise has many benefits.,{運動|うんどう}にはよいことがたくさんある。,Reading is of great benefit to children.,読書は子どもにとってとてもためになる。,the benefits of ~,f_benefit,,,false,Claude下書き（方針v1）
+w_fund,word,fund,noun,pre2,B1,0.564,wordfreq,society,3,{資金|しきん}、{基金|ききん},あることのために集めたお金,We raised funds for the zoo.,動物園のためにお金を集めた。,The school has a fund for new books.,学校には新しい本を買うためのお金がある。,raise funds,f_fund,,,false,Claude下書き（方針v1）
+w_authority,word,authority,noun,pre2,B1,0.562,wordfreq,society,3,{権限|けんげん}、{当局|とうきょく},ものごとを決める力。また、その力をもつ人,The teacher has the authority to stop the game.,先生にはゲームを止める{権限|けんげん}がある。,The local authority built a new park.,町が新しい公園を作った。,,f_authority,,,false,Claude下書き（方針v1）
+w_basis,word,basis,noun,pre2,B1,0.562,wordfreq,general,3,{基礎|きそ}、もと,ものごとのもとになるもの,I practice piano on a daily basis.,毎日ピアノを{練習|れんしゅう}している。,This story is the basis of the movie.,このお話がその{映画|えいが}のもとになっている。,on a daily basis,f_base,,,false,Claude下書き（方針v1）
+w_foundation,word,foundation,noun,pre2,B1,0.562,wordfreq,general,3,{基礎|きそ}、{土台|どだい},たて物などをささえる、いちばん下の部分,Reading is the foundation of learning.,読むことは学ぶことの{土台|どだい}だ。,The house has a strong foundation.,その家の{土台|どだい}はしっかりしている。,,f_found,,,false,Claude下書き（方針v1）
+w_gain,word,gain,noun,pre2,B1,0.562,wordfreq,general,3,ふえること、えること,手に入れたもの、ふえたもの,There was a gain in the number of visitors.,来る人の数がふえた。,"No pain, no gain.",苦しみなくして、えるものなし。,,f_gain,,,false,Claude下書き（方針v1）
+w_rise,word,rise,noun,pre2,B1,0.562,wordfreq,nature,3,上がること、ふえること,高くなったり、多くなったりすること,There was a rise in temperature today.,今日は気温が上がった。,The rise of the sun is beautiful.,日の出はきれいだ。,a rise in ~,f_rise,w_raise,,false,Claude下書き（方針v1）
+w_supply,word,supply,noun,pre2,B1,0.562,wordfreq,work,3,{供給|きょうきゅう}、{用品|ようひん},ものをとどけること。用意してあるもの,We need school supplies.,学用品が{必要|ひつよう}だ。,The town has a good water supply.,その町は水がたっぷりある。,school supplies,f_supply,w_demand,,false,Claude下書き（方針v1）
+w_weird,word,weird,adjective,pre2,B1,0.562,wordfreq,general,2,へんな、ふしぎな,ふつうとちがって、おかしなようす,That's a weird sound.,へんな音だね。,I had a weird dream last night.,{昨夜|さくや}、ふしぎな{夢|ゆめ}を見た。,,f_weird,,,false,Claude下書き（方針v1）
+w_artist,word,artist,noun,pre2,B1,0.56,wordfreq,people,1,{芸術家|げいじゅつか}、画家,,Aya wants to be an artist.,アヤは画家になりたい。,This artist paints flowers.,この画家は花の絵をかく。,,f_art,,,false,Claude下書き（方針v1）
+w_edition,word,edition,noun,pre2,B1,0.56,wordfreq,school,3,（本の）{版|はん},同じ本を、いちど作ったまとまり,This is a new edition of the dictionary.,これはその{辞書|じしょ}の新しい{版|はん}だ。,I have a special edition of the comic.,そのまんがのとくべつ{版|はん}を持っている。,a special edition,f_edit,,,false,Claude下書き（方針v1）
+w_engineering,word,engineering,noun,pre2,B1,0.56,wordfreq,science,3,工学、{技術|ぎじゅつ},{機械|きかい}やたて物などを作るための学問,My cousin studies engineering.,いとこは工学を学んでいる。,Building a bridge needs good engineering.,橋を作るにはすぐれた{技術|ぎじゅつ}がいる。,,f_engineer,,,false,Claude下書き（方針v1）
+w_institute,word,institute,noun,pre2,B1,0.56,wordfreq,school,3,{研究所|けんきゅうじょ}、{協会|きょうかい},ある分野を研究したり教えたりするところ,My aunt works at a science institute.,おばは{科学|かがく}{研究所|けんきゅうじょ}で{働|はたら}いている。,The institute studies the sea.,その{研究所|けんきゅうじょ}は海を研究している。,,f_institute,,,false,Claude下書き（方針v1）
+w_option,word,option,noun,pre2,B1,0.56,wordfreq,general,3,{選択肢|せんたくし},えらべるもの,You have three options.,えらべるのは三つだ。,Walking is a good option on a sunny day.,晴れた日は歩くのもいいね。,,f_option,w_choice,,false,Claude下書き（方針v1）
+w_obviously,word,obviously,adverb,pre2,B1,0.56,wordfreq,general,3,明らかに、どう見ても,だれが見てもはっきりと,The dog was obviously hungry.,その犬はどう見てもおなかがすいていた。,"Obviously, I want to win.",もちろん{勝|か}ちたいよ。,,f_obvious,,,false,Claude下書き（方針v1）
+w_firm,word,firm,noun,pre2,B1,0.558,wordfreq,work,3,会社,ものを売ったり作ったりする会社,My aunt works for a small firm.,おばは小さな会社で{働|はたら}いている。,The firm makes computer games.,その会社はコンピューターゲームを作っている。,,f_firm,w_company,,false,Claude下書き（方針v1）
+w_spirit,word,spirit,noun,pre2,B1,0.558,wordfreq,people,3,心、{精神|せいしん}、{元気|げんき},心のもち方。また、たましい,The team has great spirit.,チームはとても気持ちがもり上がっている。,Keep up the good spirit!,その{元気|げんき}な気持ちを{忘|わす}れないで！,team spirit,f_spirit,,,false,Claude下書き（方針v1）
+w_climate,word,climate,noun,pre2,B1,0.542,wordfreq,nature,3,気こう,ある場所の、ふだんの天気のようす,Okinawa has a warm climate.,{沖縄|おきなわ}はあたたかい気こうだ。,Climate change is a big problem.,気こうの{変化|へんか}は大きな問題だ。,climate change,f_climate,,,false,Claude下書き（方針v1）
+w_van,word,van,noun,pre2,B1,0.556,wordfreq,travel,1,ワゴン車、バン,,We went camping in a van.,ワゴン車でキャンプに行った。,A white van stopped at our house.,白いワゴン車が家の前に止まった。,,f_van,,,false,Claude下書き（方針v1）
+w_require,word,require,verb,pre2,B1,0.556,wordfreq,general,3,{必要|ひつよう}とする,なくてはならないものとして{求|もと}めること,This game requires two players.,このゲームは二人でやる。,Plants require water and light.,{植物|しょくぶつ}には水と光が{必要|ひつよう}だ。,,f_require,,,false,Claude下書き（方針v1）
+w_aware,word,aware,adjective,pre2,B1,0.556,wordfreq,general,3,気づいている、知っている,あることを、わかっているようす,Are you aware of the new rule?,新しいきまりを知ってる？,I wasn't aware that it was raining.,雨がふっていることに気づかなかった。,be aware of ~,f_aware,,,false,Claude下書き（方針v1）
+w_eastern,word,eastern,adjective,pre2,B1,0.556,wordfreq,travel,2,東の,東のほうの,The sun comes up in the eastern sky.,太陽は東の空からのぼる。,We visited eastern Canada.,カナダの東のほうに行った。,,f_east,,,false,Claude下書き（方針v1）
+w_concept,word,concept,noun,pre2,B1,0.554,wordfreq,science,3,考え方、{概念|がいねん},ものごとの、もとになる考え,The concept of zero is interesting.,ゼロという考え方はおもしろい。,It's a new concept for a toy.,それは新しい考えのおもちゃだ。,,f_concept,,,false,Claude下書き（方針v1）
+w_journal,word,journal,noun,pre2,B1,0.554,wordfreq,school,3,日記、{雑誌|ざっし},毎日のできごとを書くもの。せんもんの{雑誌|ざっし},I write in my journal every night.,{毎晩|まいばん}、日記を書いている。,My father reads a science journal.,父は{科学|かがく}の{雑誌|ざっし}を読む。,keep a journal,f_journal,,,false,Claude下書き（方針v1）
+w_leadership,word,leadership,noun,pre2,B1,0.554,wordfreq,people,3,リーダーシップ、{指導力|しどうりょく},みんなを引っぱっていく力,Aya showed great leadership as captain.,アヤはキャプテンとしてみんなをよくまとめた。,Leadership is important in a team.,チームではまとめる力が大切だ。,,f_lead,,,false,Claude下書き（方針v1）
+w_length,word,length,noun,pre2,B1,0.554,wordfreq,general,2,長さ,はしからはしまでの長さ,What is the length of this river?,この川の長さはどのくらい？,Check the length of the table.,テーブルの長さをたしかめて。,,f_long,,,false,Claude下書き（方針v1）
+w_prove,word,prove,verb,pre2,B1,0.554,wordfreq,science,3,{証明|しょうめい}する,本当だとしめすこと,Can you prove it?,それを{証明|しょうめい}できる？,The test proved that I studied hard.,テストで、よく勉強したことがわかった。,,f_prove,,,false,Claude下書き（方針v1）
+w_rare,word,rare,adjective,pre2,B1,0.554,wordfreq,nature,2,めずらしい,あまり見られない,This is a rare bird.,これはめずらしい鳥だ。,It is rare to see snow here.,ここで雪を見るのはめずらしい。,,f_rare,,,false,Claude下書き（方針v1）
+w_ad,word,ad,noun,pre2,B1,0.552,wordfreq,society,2,{広告|こうこく},{商品|しょうひん}などを知らせるもの,I saw an ad for a new game.,新しいゲームの{広告|こうこく}を見た。,There are many ads on this website.,このウェブサイトには{広告|こうこく}がたくさんある。,,f_advertise,,,false,Claude下書き（方針v1）
+w_connection,word,connection,noun,pre2,B1,0.552,wordfreq,science,3,つながり、{接続|せつぞく},ものとものが、つながっていること,The internet connection is slow.,インターネットのつながりがおそい。,There is a connection between sleep and health.,ねむりと{健康|けんこう}にはつながりがある。,a connection between A and B,f_connect,,,false,Claude下書き（方針v1）
+w_fellow,word,fellow,noun,pre2,B1,0.552,wordfreq,people,3,なかま、男の人,いっしょに何かをする人,Ken is a fellow member of my club.,ケンはわたしのクラブのなかまだ。,Mr. Kato is a nice fellow.,カトウさんはいい人だ。,a fellow student,f_fellow,,,false,Claude下書き（方針v1）
+w_vehicle,word,vehicle,noun,pre2,B1,0.552,wordfreq,travel,3,乗り物,人やものを乗せて運ぶもの,Cars and buses are vehicles.,車やバスは乗り物だ。,No vehicles are allowed in the park.,公園に乗り物は入れない。,,f_vehicle,,,false,Claude下書き（方針v1）
+w_volume,word,volume,noun,pre2,B1,0.552,wordfreq,free,3,音の大きさ、{量|りょう},音の大きさ。また、どのくらいの{量|りょう}か,"Turn down the volume, please.",音を小さくしてね。,What is the volume of this bottle?,このびんにはどのくらい入る？,turn up the volume,f_volume,,,false,Claude下書き（方針v1）
+w_aid,word,aid,noun,pre2,B1,0.55,wordfreq,health,3,{援助|えんじょ}、手当て,こまっている人を助けること,I learned first aid at school.,学校で{応急手当|おうきゅうてあて}を習った。,The town sent aid after the storm.,あらしのあと、町は{支援|しえん}を送った。,first aid,f_aid,w_support,,false,Claude下書き（方針v1）
+w_guide,word,guide,noun,pre2,B1,0.55,wordfreq,travel,2,{案内人|あんないにん}、ガイド,道や場所を教えてくれる人,Our guide showed us the old temple.,ガイドさんが古いお寺を{案内|あんない}してくれた。,I bought a guide book for the trip.,旅行のガイドブックを買った。,a tour guide,f_guide,,,false,Claude下書き（方針v1）
+w_investigation,word,investigation,noun,pre2,B1,0.55,wordfreq,science,3,{調査|ちょうさ},本当のことを知るために、くわしく調べること,We did an investigation of the river.,川をくわしく調べた。,The investigation found the cause of the fire.,{調査|ちょうさ}で火事の{原因|げんいん}がわかった。,,f_investigate,w_research,,false,Claude下書き（方針v1）
+w_responsibility,word,responsibility,noun,pre2,B1,0.55,wordfreq,people,3,{責任|せきにん},自分がしなければならないこと,Feeding the dog is my responsibility.,犬にえさをやるのはわたしの役目だ。,Ken took responsibility for his mistake.,ケンは自分のまちがいの{責任|せきにん}をとった。,take responsibility for ~,f_responsible,,,false,Claude下書き（方針v1）
+w_cultural,word,cultural,adjective,pre2,B1,0.55,wordfreq,society,3,{文化|ぶんか}の,その国や人々の、くらし方や考え方にかかわる,We had a cultural festival at school.,学校で{文化祭|ぶんかさい}があった。,Kyoto has many cultural places.,京都には{文化的|ぶんかてき}な場所がたくさんある。,a cultural festival,f_culture,,,false,Claude下書き（方針v1）
+w_slightly,word,slightly,adverb,pre2,B1,0.55,wordfreq,general,3,少し、わずかに,ほんのちょっと,I am slightly taller than Ken.,わたしはケンより少し{背|せ}が高い。,The water is slightly warm.,水は少しあたたかい。,,f_slight,,,false,Claude下書き（方針v1）
+w_taste,word,taste,verb,pre2,B1,0.546,wordfreq,food,2,味がする、味見する,食べたときに感じること,This soup tastes good.,このスープはおいしい。,Can I taste your cake?,きみのケーキ、味見していい？,taste like ~,f_taste,,,false,Claude下書き（方針v1）
+w_solid,word,solid,adjective,pre2,B1,0.546,wordfreq,science,3,かたい、{固体|こたい}の,しっかりしていて、形がかわらない,Ice is solid water.,氷は{固体|こたい}になった水だ。,This table is made of solid wood.,このテーブルは中までしっかりした木でできている。,,f_solid,,,false,Claude下書き（方針v1）
+w_transfer,word,transfer,verb,pre2,B1,0.544,wordfreq,travel,3,乗りかえる、うつす,ほかの場所にうつること,We transferred to another train.,ほかの電車に乗りかえた。,Ken transferred to a new school.,ケンは新しい学校に転校した。,transfer to ~,f_transfer,,,false,Claude下書き（方針v1）
+w_massive,word,massive,adjective,pre2,B1,0.544,wordfreq,general,3,とても大きい、{大量|たいりょう}の,ふつうよりずっと大きい,A massive tree stood in the park.,公園にはとても大きな木が立っていた。,We saw a massive ship.,とても大きな船を見た。,,f_massive,w_huge,,false,Claude下書き（方針v1）
+w_regional,word,regional,adjective,pre2,B1,0.544,wordfreq,society,3,{地方|ちほう}の,ある{地方|ちほう}の,We tried some regional food.,その{地方|ちほう}の食べものを食べてみた。,Our team won the regional contest.,わたしたちのチームは{地区大会|ちくたいかい}で{優勝|ゆうしょう}した。,,f_region,,,false,Claude下書き（方針v1）
+w_upper,word,upper,adjective,pre2,B1,0.544,wordfreq,general,3,上の、上のほうの,ほかより上にある,My room is on the upper floor.,わたしの部屋は上の{階|かい}にある。,Upper grade students help the young ones.,上級生が下の学年の子を手つだう。,,f_up,,,false,Claude下書き（方針v1）
+w_entirely,word,entirely,adverb,pre2,B1,0.544,wordfreq,general,3,すっかり、まったく,かんぜんに,The idea was entirely new to me.,その考えはわたしにはまったく新しかった。,I entirely agree with you.,まったくきみの言うとおりだ。,,f_entire,w_completely,,false,Claude下書き（方針v1）
+w_remove,word,remove,verb,pre2,B1,0.542,wordfreq,home,3,取りのぞく、ぬぐ,あるところから、ものを取ってどけること,Please remove your shoes here.,ここでくつをぬいでね。,Remove the seeds from the fruit.,くだもののたねを取りのぞいて。,,f_remove,,,false,Claude下書き（方針v1）
+w_alternative,word,alternative,adjective,pre2,B1,0.542,wordfreq,general,3,{代|か}わりの,ほかにえらべる,Do you have an alternative plan?,ほかの計画はある？,We took an alternative road.,わたしたちはべつの道を通った。,,f_alternative,,,false,Claude下書き（方針v1）
+w_industrial,word,industrial,adjective,pre2,B1,0.542,wordfreq,work,3,{工業|こうぎょう}の,ものを作る工場などにかかわる,This is an industrial area.,ここは工場が多い{地域|ちいき}だ。,Industrial towns have many factories.,工業の町には工場がたくさんある。,,f_industry,,,false,Claude下書き（方針v1）
+w_environmental,word,environmental,adjective,pre2,B1,0.54,wordfreq,nature,3,{環境|かんきょう}の,まわりの{自然|しぜん}にかかわる,We talked about environmental problems.,{環境|かんきょう}問題について話し合った。,Aya joined an environmental club.,アヤは{環境|かんきょう}を守るクラブに入った。,,f_environment,,,false,Claude下書き（方針v1）
+w_amazing,word,amazing,adjective,pre2,B1,0.62,wordfreq,general,1,すごい、おどろくほどすばらしい,,The view from the top is amazing.,てっぺんからのながめはすごい。,You did an amazing job!,すばらしいできだね！,,f_amaze,w_awesome,,false,Claude下書き（方針v1）
+w_ensure,word,ensure,verb,pre2,B1,0.54,wordfreq,general,3,たしかにする,まちがいなくそうなるように、気をつけること,Please ensure the door is locked.,ドアにかぎがかかっているか、たしかめてね。,Sleep well to ensure good health.,{健康|けんこう}でいるために、よくねよう。,,f_sure,,,false,Claude下書き（方針v1）
+w_limit,word,limit,verb,pre2,B1,0.54,wordfreq,general,3,{制限|せいげん}する,これ{以上|いじょう}はだめ、と決めること,Mom limits my game time.,お母さんはゲームの時間を決めている。,Let's limit our snacks to one a day.,おやつは一日一つまでにしよう。,limit A to B,f_limit,,,false,Claude下書き（方針v1）
+w_launch,word,launch,verb,pre2,B1,0.538,wordfreq,science,3,打ち上げる、始める,ロケットを空にとばすこと。また、新しいことを始めること,We launched our class newspaper.,クラス新聞を始めた。,The company launched a new game.,その会社は新しいゲームを出した。,,f_launch,,,false,Claude下書き（方針v1）
+w_update,word,update,verb,pre2,B1,0.538,wordfreq,science,2,{更新|こうしん}する、新しくする,新しいじょうほうにかえること,Please update the app.,アプリを{更新|こうしん}してね。,Our teacher updates the class website every week.,先生は毎週クラスのウェブサイトを{更新|こうしん}する。,,f_update,,,false,Claude下書き（方針v1）
+w_honestly,word,honestly,adverb,pre2,B1,0.538,wordfreq,people,2,正直に、本当に,うそをつかずに,Please answer honestly.,正直に答えてね。,"Honestly, I don't like this song.",正直に言うと、この曲はすきじゃない。,,f_honest,,,false,Claude下書き（方針v1）
+w_flow,word,flow,verb,pre2,B1,0.536,wordfreq,nature,3,流れる,水などがすらすらと動くこと,The river flows into the sea.,その川は海に流れこむ。,Water flows down the hill.,水がおかを流れ下っている。,flow into ~,f_flow,,,false,Claude下書き（方針v1）
+w_forgive,word,forgive,verb,pre2,B1,0.45,wordfreq,people,2,ゆるす,あやまってきた人を、もういいよとうけ入れること,Please forgive me.,ゆるしてね。,I will forgive you this time.,今回はゆるしてあげる。,forgive A for B,f_forgive,,,false,Claude下書き（方針v1）
+w_relatively,word,relatively,adverb,pre2,B1,0.532,wordfreq,general,3,わりと、{比較的|ひかくてき},ほかとくらべると,The test was relatively easy.,テストはわりとかんたんだった。,This shop is relatively cheap.,この店は{比較的|ひかくてき}安い。,,f_relate,,,false,Claude下書き（方針v1）
+w_advance,word,advance,verb,pre2,B1,0.53,wordfreq,science,3,進歩する、進む,前へ進むこと。よくなること,Science advances every year.,{科学|かがく}は毎年進歩している。,Our team advanced to the final.,わたしたちのチームは決勝に進んだ。,in advance,f_advance,w_progress,,false,Claude下書き（方針v1）
+w_volunteer,word,volunteer,verb,pre2,B1,0.456,wordfreq,society,2,ボランティアをする、すすんで引き受ける,お金をもらわずに、人のために{働|はたら}くこと,I volunteered to clean the park.,公園のそうじのボランティアをした。,Ken volunteered to carry the box.,ケンは自分から箱を運ぶと言ってくれた。,,f_volunteer,,,false,Claude下書き（方針v1）
+w_maintain,word,maintain,verb,pre2,B1,0.53,wordfreq,general,3,たもつ、{維持|いじ}する,よい{状態|じょうたい}のまま、つづけること,Exercise helps you maintain good health.,{運動|うんどう}は{健康|けんこう}をたもつのに役立つ。,It is hard to maintain an old house.,古い家を手入れしつづけるのは{大変|たいへん}だ。,,f_maintain,,,false,Claude下書き（方針v1）
+w_measure,word,measure,verb,pre2,B1,0.53,wordfreq,science,3,はかる,長さや重さなどを調べること,Let's measure the tree.,木の高さをはかろう。,The nurse measured my weight.,{看護師|かんごし}さんが体重をはかった。,,f_measure,,,false,Claude下書き（方針v1）
+w_lay,word,lay,verb,pre2,B1,0.528,wordfreq,home,2,{置|お}く、横たえる、（たまごを）うむ,そっと下に{置|お}くこと,Lay the baby on the bed.,赤ちゃんをベッドにねかせて。,Our chickens lay eggs every day.,うちのニワトリは毎日たまごをうむ。,lay an egg,f_lay,,,false,Claude下書き（方針v1）
+w_approximately,word,approximately,adverb,pre2,B1,0.528,wordfreq,general,3,およそ、{約|やく},だいたい,The trip takes approximately two hours.,旅はおよそ2時間かかる。,Approximately thirty students came.,およそ30人の{生徒|せいと}が来た。,,f_approximate,w_nearly,,false,Claude下書き（方針v1）
+w_properly,word,properly,adverb,pre2,B1,0.528,wordfreq,general,3,きちんと、正しく,正しいやり方で,Brush your teeth properly.,歯をきちんとみがいてね。,Please sit properly in your chair.,いすにきちんとすわって。,,f_proper,,,false,Claude下書き（方針v1）
+w_determine,word,determine,verb,pre2,B1,0.526,wordfreq,general,3,決める、つきとめる,はっきりと決めること,We will determine the winner by vote.,{投票|とうひょう}で{勝|か}ちを決める。,Let's determine the cause of the problem.,問題の{原因|げんいん}をつきとめよう。,,f_determine,w_decide,,false,Claude下書き（方針v1）
+w_whenever,word,whenever,adverb,pre2,B1,0.526,wordfreq,general,2,～するときはいつでも,どんなときでも,Come and see me whenever you like.,いつでもあそびに来てね。,"Whenever I see Ken, he is smiling.",ケンに会うといつもにこにこしている。,,f_when,,,false,Claude下書き（方針v1）
+w_stream,word,stream,noun,pre2,B1,0.524,wordfreq,nature,2,小川,小さな川,We caught small fish in the stream.,小川で小さな魚をとった。,A stream runs behind my school.,学校のうらに小川が流れている。,,f_stream,,,false,Claude下書き（方針v1）
+w_typically,word,typically,adverb,pre2,B1,0.524,wordfreq,general,3,ふつうは、いつもは,たいていの場合,I typically get up at seven.,ふつうは7時に起きる。,"Typically, it rains a lot in June.",6月はふつう雨が多い。,,f_type,w_generally,,false,Claude下書き（方針v1）
+w_largely,word,largely,adverb,pre2,B1,0.522,wordfreq,general,3,主に、大部分は,大部分,The story is largely true.,その話はほとんど本当だ。,Our class is largely boys.,うちのクラスはほとんど男の子だ。,,f_large,,,false,Claude下書き（方針v1）
+w_cycle,word,cycle,noun,pre2,B1,0.52,wordfreq,science,3,{周期|しゅうき}、くり返し,同じことがぐるぐるくり返されること,We learned about the life cycle of a frog.,カエルが育っていく{一生|いっしょう}について学んだ。,Water moves in a cycle.,水はぐるぐると{循環|じゅんかん}している。,life cycle,f_cycle,,,false,Claude下書き（方針v1）
+w_hang,word,hang,verb,pre2,B1,0.52,wordfreq,home,2,かける、つるす,上からぶらさげること,Hang your coat here.,コートはここにかけてね。,Hang the picture on the wall.,絵をかべにかけて。,hang up;hang out,f_hang,,,false,Claude下書き（方針v1）
+w_reserve,word,reserve,verb,pre2,B1,0.52,wordfreq,travel,3,{予約|よやく}する,前もって{席|せき}や部屋をとっておくこと,Dad reserved a table at the restaurant.,お父さんはレストランの{席|せき}を{予約|よやく}した。,We reserved a room at the hotel.,ホテルの部屋を{予約|よやく}した。,,f_reserve,,,false,Claude下書き（方針v1）
+w_switch,word,switch,verb,pre2,B1,0.52,wordfreq,home,2,切りかえる、（スイッチを）入れる,ちがうものに、かえること,"Switch on the light, please.",電気をつけて。,Let's switch seats.,{席|せき}を交{代|たい}しよう。,switch on;switch off,f_switch,,,false,Claude下書き（方針v1）
+w_deserve,word,deserve,verb,pre2,B1,0.518,wordfreq,people,3,～にあたいする,それにふさわしいことをした,You deserve a rest.,きみはひと休みしていいよ。,Aya deserves our thanks.,アヤにはお礼を言わなくちゃ。,,f_deserve,,,false,Claude下書き（方針v1）
+w_register,word,register,verb,pre2,B1,0.518,wordfreq,school,3,{登録|とうろく}する,名前を書いて、{正式|せいしき}に入ること,I registered for the summer camp.,夏のキャンプに{申|もう}しこんだ。,You need to register to use the library.,図書館を使うには{登録|とうろく}が{必要|ひつよう}だ。,register for ~,f_register,,,false,Claude下書き（方針v1）
+w_assume,word,assume,verb,pre2,B1,0.514,wordfreq,general,3,思いこむ、思う,たしかめずに、そうだと考えること,I assumed you were at home.,きみは家にいると思っていた。,Don't assume it's easy.,かんたんだと決めつけないで。,,f_assume,,,false,Claude下書き（方針v1）
+w_shift,word,shift,verb,pre2,B1,0.514,wordfreq,general,3,うつす、かえる,ちがう場所やほうこうにうごかすこと,Shift the table to the left.,テーブルを左にずらして。,The wind shifted to the north.,風の向きが北にかわった。,,f_shift,,,false,Claude下書き（方針v1）
+w_tend,word,tend,verb,pre2,B1,0.514,wordfreq,general,3,～しがちである,よくそうなる,I tend to sleep late on Sundays.,日曜日はねぼうしがちだ。,Cats tend to like warm places.,ネコはあたたかい場所をこのむ。,tend to ~,f_tend,,,false,Claude下書き（方針v1）
+w_announce,word,announce,verb,pre2,B1,0.452,wordfreq,school,2,{発表|はっぴょう}する、知らせる,みんなに知らせること,The teacher announced the test results.,先生がテストのけっかを{発表|はっぴょう}した。,The station announced that the train was late.,駅で電車がおくれていると知らせがあった。,,f_announce,,,false,Claude下書き（方針v1）
+w_promote,word,promote,verb,pre2,B1,0.512,wordfreq,society,3,すすめる、{宣伝|せんでん}する,ものごとが進むように手助けすること,The town promotes recycling.,町はリサイクルをすすめている。,They made a video to promote the festival.,お祭りを知らせる動画を作った。,,f_promote,,,false,Claude下書き（方針v1）
+w_suppose,word,suppose,verb,pre2,B1,0.512,wordfreq,general,3,思う、～だとしたら,たぶんそうだろうと考えること,I suppose you're right.,きみの言うとおりだと思う。,We are supposed to clean the room.,わたしたちは部屋をそうじすることになっている。,be supposed to ~,f_suppose,,,false,Claude下書き（方針v1）
+w_respond,word,respond,verb,pre2,B1,0.506,wordfreq,people,3,こたえる、{反応|はんのう}する,言われたことに、返事をしたり動いたりすること,Aya didn't respond to my message.,アヤはわたしのメッセージに{返事|へんじ}をくれなかった。,The dog responds to its name.,その犬は名前をよぶと{反応|はんのう}する。,respond to ~,f_respond,,,false,Claude下書き（方針v1）
+w_recognize,word,recognize,verb,pre2,B1,0.504,wordfreq,people,3,見てわかる、みとめる,前に見たことがあると、気づくこと,I didn't recognize you with glasses.,めがねをかけていたから、きみだとわからなかった。,Do you recognize this song?,この曲、知ってる？,,f_recognize,w_realize,,false,Claude下書き（方針v1）
+w_contain,word,contain,verb,pre2,B1,0.5,wordfreq,food,3,ふくむ,中に入っていること,This box contains toys.,この箱にはおもちゃが入っている。,This juice contains no sugar.,このジュースには{砂糖|さとう}が入っていない。,,f_contain,w_include,,false,Claude下書き（方針v1）
+w_lift,word,lift,verb,pre2,B1,0.5,wordfreq,general,2,持ち上げる,下から上へ持ち上げること,Can you lift this box?,この箱を持ち上げられる？,Lift your arms over your head.,うでを頭の上にあげて。,,f_lift,w_raise,,false,Claude下書き（方針v1）
+w_rid,word,rid,verb,pre2,B1,0.5,wordfreq,home,3,取りのぞく,get rid of ~で「～をすてる、なくす」,Let's get rid of old toys.,古いおもちゃをかたづけよう。,I want to get rid of this cold.,このかぜを早く{治|なお}したい。,get rid of ~,f_rid,,,false,Claude下書き（方針v1）
+w_ignore,word,ignore,verb,pre2,B1,0.496,wordfreq,people,3,{無視|むし}する,わざと気づかないふりをすること,Don't ignore your friends.,友だちを{無視|むし}しないで。,The cat ignored my call.,ネコはわたしがよんでも知らんぷりだった。,,f_ignore,,,false,Claude下書き（方針v1）
+w_defend,word,defend,verb,pre2,B1,0.494,wordfreq,free,3,守る,せめてくる相手から守ること,Ken defended the goal.,ケンはゴールを守った。,Aya defended her friend.,アヤは友だちをかばった。,defend A from B,f_defend,w_protect,,false,Claude下書き（方針v1）
+w_format,word,format,noun,pre2,B1,0.494,wordfreq,science,3,形式、フォーマット,ものの決まった形,Write your report in this format.,この形でレポートを書いてね。,The book is also in a digital format.,その本はデジタルの形でも読める。,,f_format,,,false,Claude下書き（方針v1）
+w_occur,word,occur,verb,pre2,B1,0.494,wordfreq,general,3,おこる、思いうかぶ,ことが、おきること,The change occurred slowly.,その{変化|へんか}はゆっくりおきた。,A good idea occurred to me.,いい考えが思いうかんだ。,occur to ~,f_occur,,,false,Claude下書き（方針v1）
+w_suffer,word,suffer,verb,pre2,B1,0.49,wordfreq,health,3,苦しむ、なやむ,いたみやつらいことを、うけること,Many people suffer from colds in winter.,冬はかぜで苦しむ人が多い。,The plants suffered from the hot weather.,暑さで{植物|しょくぶつ}が弱った。,suffer from ~,f_suffer,,,false,Claude下書き（方針v1）
+w_assist,word,assist,verb,pre2,B1,0.484,wordfreq,people,3,手{伝|つだ}う,人がするのを助けること,Ken assisted the teacher in class.,ケンは{授業|じゅぎょう}で先生の手{伝|つだ}いをした。,Can I assist you?,手{伝|つだ}いましょうか？,,f_assist,,,false,Claude下書き（方針v1）
+w_participate,word,participate,verb,pre2,B1,0.484,wordfreq,school,3,{参加|さんか}する,いっしょに{加|くわ}わること,Everyone participated in the game.,みんながゲームに{参加|さんか}した。,I want to participate in the speech contest.,スピーチコンテストに{参加|さんか}したい。,participate in ~,f_participate,w_attend,,false,Claude下書き（方針v1）
+w_stretch,word,stretch,verb,pre2,B1,0.47,wordfreq,health,2,のばす、のびをする,体や手足をのばすこと,Stretch your arms before you swim.,泳ぐ前にうでをのばそう。,The cat stretched in the sun.,ネコが日なたでのびをした。,,f_stretch,,,false,Claude下書き（方針v1）
+w_confirm,word,confirm,verb,pre2,B1,0.48,wordfreq,general,3,たしかめる、{確認|かくにん}する,本当かどうか、はっきりさせること,Please confirm the time of the meeting.,会の時間をたしかめてね。,The teacher confirmed the answer.,先生が答えを{確認|かくにん}した。,,f_confirm,,,false,Claude下書き（方針v1）
+w_hire,word,hire,verb,pre2,B1,0.48,wordfreq,work,3,やとう、{借|か}りる,お金をはらって{働|はたら}いてもらうこと,The shop hired a new staff member.,その店は新しい人をやとった。,We hired a boat at the lake.,湖でボートを{借|か}りた。,,f_hire,w_rent,,false,Claude下書き（方針v1）
+w_obtain,word,obtain,verb,pre2,B1,0.48,wordfreq,general,3,手に入れる,さがしたり{努力|どりょく}したりして、手に入れること,You can obtain a ticket online.,チケットはネットで手に入る。,Ken obtained a library card.,ケンは図書館カードを作ってもらった。,,f_obtain,,,false,Claude下書き（方針v1）
+w_recall,word,recall,verb,pre2,B1,0.48,wordfreq,people,3,思い出す,前のことを、思い出すこと,I can't recall her name.,その子の名前を思い出せない。,Do you recall our first trip?,わたしたちのはじめての旅行を{覚|おぼ}えてる？,,f_recall,,,false,Claude下書き（方針v1）
+w_associate,word,associate,verb,pre2,B1,0.478,wordfreq,people,3,むすびつける、{連想|れんそう}する,あるものを見て、ほかのものを思い出すこと,I associate summer with watermelon.,夏といえばスイカを思いうかべる。,People associate this town with hot springs.,この町といえば{温泉|おんせん}だとみんな思う。,associate A with B,f_associate,,,false,Claude下書き（方針v1）
+w_compete,word,compete,verb,pre2,B1,0.478,wordfreq,free,3,{競争|きょうそう}する、きそう,{勝|か}とうとして、きそいあうこと,Ten teams competed in the contest.,10チームがコンテストできそった。,I will compete in the swimming contest.,水泳の{大会|たいかい}に出る。,compete with ~;compete in ~,f_compete,,,false,Claude下書き（方針v1）
+w_refuse,word,refuse,verb,pre2,B1,0.478,wordfreq,people,3,ことわる,いやだと言って、受け入れないこと,The baby refused to eat carrots.,赤ちゃんはニンジンを食べようとしなかった。,I couldn't refuse Aya's request.,アヤのたのみはことわれなかった。,refuse to ~,f_refuse,,,false,Claude下書き（方針v1）
+w_connect,word,connect,verb,pre2,B1,0.476,wordfreq,science,2,つなぐ,二つのものをつなぐこと,Connect the computer to the TV.,パソコンをテレビにつないで。,This bridge connects the two islands.,この橋は二つの島をつないでいる。,connect A to B,f_connect,,,false,Claude下書き（方針v1）
+w_occasion,word,occasion,noun,pre2,B1,0.476,wordfreq,people,3,{場合|ばあい}、とくべつなとき,何かがおこる、そのとき,I wear this dress on special occasions.,とくべつなときにこのドレスを着る。,A birthday is a happy occasion.,たん生日はうれしい日だ。,on special occasions,f_occasion,,,false,Claude下書き（方針v1）
+w_monitor,word,monitor,verb,pre2,B1,0.474,wordfreq,science,3,見守る、{観察|かんさつ}する,ようすを、ずっと見ていること,We monitor the weather every day.,毎日天気を{観察|かんさつ}している。,The nurse monitors the baby.,{看護師|かんごし}さんが赤ちゃんを見守っている。,,f_monitor,,,false,Claude下書き（方針v1）
+w_settle,word,settle,verb,pre2,B1,0.474,wordfreq,people,3,{解決|かいけつ}する、おちつく,問題をかたづけること。ある場所に住みつくこと,Let's settle this problem together.,いっしょにこの問題を{解決|かいけつ}しよう。,The birds settled in the tree.,鳥たちは木にとまって落ちついた。,settle down,f_settle,,,false,Claude下書き（方針v1）
+w_engage,word,engage,verb,pre2,B1,0.472,wordfreq,people,3,かかわる、{参加|さんか}させる,何かに入りこんで、いっしょにすること,The students engaged in a lively talk.,{生徒|せいと}たちは楽しく話し合った。,Games can engage children in learning.,ゲームは子どもを勉強にむちゅうにさせることができる。,engage in ~,f_engage,,,false,Claude下書き（方針v1）
+w_regard,word,regard,verb,pre2,B1,0.472,wordfreq,people,3,～とみなす、考える,あるものを、ある見方で見ること,I regard Ken as my best friend.,ケンのことをいちばんの友だちだと思っている。,Please give my regards to your family.,ご家族によろしくね。,regard A as B,f_regard,,,false,Claude下書き（方針v1）
