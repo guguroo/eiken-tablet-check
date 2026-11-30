@@ -1,9 +1,10 @@
 // 動作チェック用 Service Worker：必要なファイルを先にキャッシュし、以後はキャッシュ優先で返す
-const CACHE = 'fire-check-v1';
+const CACHE = 'fire-check-v2';
 const FILES = [
   './',
   './index.html',
   './check.js',
+  './vendor/qrcode.js',
   './test.mp3',
   './manifest.webmanifest',
   './icon-192.png',

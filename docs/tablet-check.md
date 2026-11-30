@@ -7,7 +7,8 @@ Fire タブレット（Silk）で英単語ゲームの PWA が動くかを確か
 | ファイル | 役割 |
 | --- | --- |
 | index.html | 画面と手順 |
-| check.js | チェック処理（Service Worker、Cache API、IndexedDB、storage.persist、音声4種、読み上げ、インストールの案内、レポート） |
+| check.js | チェック処理（Service Worker、Cache API、IndexedDB、storage.persist、音声4種、読み上げ、インストールの案内、レポートと送信） |
+| vendor/qrcode.js | QRコード生成ライブラリ（[qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4、MIT ライセンス）。オフラインでも動くよう同梱 |
 | sw.js | 全ファイルを先にキャッシュし、以後はキャッシュから返す Service Worker |
 | manifest.webmanifest, icon-*.png | インストール用の設定とアイコン |
 | test.mp3 | 0.8 秒のテスト音（660Hz → 880Hz） |
@@ -30,7 +31,15 @@ Service Worker は HTTPS でしか動かないので、HTTPS の静的ホステ�
 3. 機内モードにしてブラウザーを閉じ、開き直す → 表示されればオフライン OK
 4. 再起動後に「起動回数」が増えていれば、学習記録が残る
 
-最後に「レポートをコピー」を押し、出てきた JSON を送ってください。
+最後に「レポート」欄のボタンで JSON を端末の外へ出します。どれか1つ使えれば十分です。外部のサーバーへは自動で送りません。
+
+| ボタン | 動き | 向いている場面 |
+| --- | --- | --- |
+| レポートをコピー | クリップボードへコピー | 同じ端末でメールなどに貼る |
+| 共有 | Android の共有メニューを開く（JSON ファイルを添付、非対応なら文字だけ）。共有に対応しないブラウザーではボタンが出ない | Gmail・LINE・Drive などへ送る |
+| メールで送る | 宛先なしでメールアプリを開き、本文に JSON を入れる | メールアプリが設定済みのとき |
+| QRコードで表示 | JSON を QR コードで表示。約900バイトごとに分け、複数枚なら「次 →」で切り替え | 通信できないとき。スマホや PC のカメラで1枚目から順に読み、文字をつなげる |
+| ファイルに保存 | `tablet-check-日付-時刻.json` をダウンロード | USB ケーブルで PC へ移す |
 
 ## 判定
 
