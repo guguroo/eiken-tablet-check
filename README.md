@@ -1,45 +1,26 @@
-# タブレット動作チェック
+# eiken-tablet-check
 
-Fire タブレット（Silk）で英単語ゲームの PWA が動くかを確かめるページです。外部ライブラリは使っていません。
+英単語ゲームアプリ「英検ボキャビル」（仮称）の資料置き場です。中身は、タブレットで PWA が動くかを確かめる検証ページ、設計書、語彙データの3つです。
 
-## ファイル
+- 検証ページ：https://guguroo.github.io/eiken-tablet-check/
+- 引き継ぎメモ：[docs/handoff.md](docs/handoff.md)
 
-| ファイル | 役割 |
+## 構成
+
+| パス | 中身 |
 | --- | --- |
-| index.html | 画面と手順 |
-| check.js | チェック処理（Service Worker、Cache API、IndexedDB、storage.persist、音声4種、読み上げ、インストールの案内、レポート） |
-| sw.js | 全ファイルを先にキャッシュし、以後はキャッシュから返す Service Worker |
-| manifest.webmanifest, icon-*.png | インストール用の設定とアイコン |
-| test.mp3 | 0.8 秒のテスト音（660Hz → 880Hz） |
+| `index.html` `check.js` `sw.js` `manifest.webmanifest` `icon-*.png` `test.mp3` | 検証ページ（GitHub Pages でリポジトリのルートから配信） |
+| [docs/handoff.md](docs/handoff.md) | 決まったこと・次にやること・未決事項 |
+| [docs/design.md](docs/design.md) | 設計書（学習設計、ゲームモード、アルゴリズム、画面、技術構成、ロードマップ） |
+| [docs/tablet-check.md](docs/tablet-check.md) | 検証ページの置き方・手順・判定基準 |
+| [vocab/](vocab/README.md) | 語彙マスタ（MVP 500語）、候補一覧、品質チェックツール |
 
-## 置き場所
+設計書の原本は非公開の場所にあります。ここにある設計書は、学習者の学年やスコアなどの個人情報を一般化した写しです。
 
-Service Worker は HTTPS でしか動かないので、HTTPS の静的ホスティングに置きます。サーバー側の処理は要りません。
+## データの出典
 
-- Cloudflare Pages：`npx wrangler pages deploy tablet-check --project-name tablet-check`、またはダッシュボードの Direct Upload でフォルダーをアップロード
-- GitHub Pages：リポジトリの公開フォルダーに置く
+語彙データには、CEFR-J Vocabulary Profile（東京外国語大学 投野研究室）、wordfreq、KANJIDIC 由来のデータが含まれます。出典と利用条件は [vocab/README.md](vocab/README.md) を参照してください。
 
-家庭内 LAN の `http://192.168.x.x` では Service Worker が動かないので、そのままでは使えません。
+## 検証ページを更新するとき
 
-## 手順（タブレット側）
-
-画面上部の手順に従います。要点は次の4つです。
-
-1. Wi-Fi ありで開き、1回再読み込みする
-2. 音声 A〜D を押して、聞こえたかを答える
-3. 機内モードにしてブラウザーを閉じ、開き直す → 表示されればオフライン OK
-4. 再起動後に「起動回数」が増えていれば、学習記録が残る
-
-最後に「レポートをコピー」を押し、出てきた JSON を送ってください。
-
-## 判定
-
-| 結果 | 使い方 |
-| --- | --- |
-| オフライン起動・音声（A か C）・起動回数の増加がすべて OK | Fire で本番の PWA を使う |
-| オフライン起動だけ NG、C（保存した音声）が OK | 音声・画像を IndexedDB に保存し、「起動時だけネットが必要」として Fire で使うか決める |
-| 音声が全部 NG、または起動回数が増えない | Android 14 のタブレットに切り替える |
-
-## 作り直すとき
-
-ファイルを変えたら、sw.js の `CACHE` の名前（`fire-check-v1`）を変えてから置き直します。変えないと、タブレットに古いファイルが残ります。
+`sw.js` の `CACHE` の名前（`fire-check-v1`）を変えてから push します。変えないと、タブレットに古いファイルが残ります。
