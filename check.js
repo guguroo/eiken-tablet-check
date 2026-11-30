@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  const CACHE = 'fire-check-v1';
+  const CACHE = 'fire-check-v2';
   const DB_NAME = 'fire-check';
   const results = {};   // id -> {label, status: 'ok'|'ng'|'wait', detail, group}
   let deferredInstall = null;
@@ -358,6 +358,123 @@
     }
   }
 
+  // ---------- レポートを端末の外へ送る（サーバーには送らない） ----------
+  // 送信先はすべて利用者が自分で選ぶ。外部サービスへの自動送信はしない。
+  function compactReport() {
+    return JSON.stringify(JSON.parse(buildReport()));
+  }
+
+  function showReport() {
+    const text = buildReport();
+    document.getElementById('report').value = text;
+    return text;
+  }
+
+  function say(msg) {
+    document.getElementById('sendMsg').textContent = msg;
+  }
+
+  function reportFileName() {
+    const d = new Date();
+    const p = function (n) { return String(n).padStart(2, '0'); };
+    return 'tablet-check-' + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + '-' + p(d.getHours()) + p(d.getMinutes()) + '.json';
+  }
+
+  async function shareReport() {
+    const text = showReport();
+    const title = 'タブレット動作チェックのレポート';
+    try {
+      let data = { title: title, text: text };
+      try {
+        const file = new File([text], reportFileName(), { type: 'application/json' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) data = { title: title, text: text, files: [file] };
+      } catch (e) { /* File 非対応なら文字だけで共有 */ }
+      await navigator.share(data);
+      say('共有の画面を開きました');
+    } catch (e) {
+      if (e && e.name === 'AbortError') { say('共有をやめました'); return; }
+      say('共有できませんでした（' + (e && (e.message || e.name) || e) + '）。メールかQRコードを使ってください');
+    }
+  }
+
+  function mailReport() {
+    showReport();
+    const body = 'タブレット動作チェックのレポートです。\n\n' + compactReport();
+    const href = 'mailto:?subject=' + encodeURIComponent('タブレット動作チェックのレポート') + '&body=' + encodeURIComponent(body);
+    say(href.length > 8000
+      ? 'メールを開きます。本文が長いため途中で切れることがあります。切れていたらQRコードかファイル保存を使ってください'
+      : 'メールアプリを開きます。宛先を入れて送ってください');
+    location.href = href;
+  }
+
+  function saveReport() {
+    const text = showReport();
+    try {
+      const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = reportFileName();
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+      say(a.download + ' を保存しました（「ダウンロード」フォルダーを見てください）');
+    } catch (e) {
+      say('保存できませんでした（' + (e.message || e) + '）');
+    }
+  }
+
+  // QRコード：読み取りやすいよう1枚あたり約900バイトに分ける。
+  // 複数枚のときは 1枚目から順に読み、文字をそのままつなげると元の JSON になる。
+  const QR_CHUNK_BYTES = 900;
+  let qrChunks = [];
+  let qrIndex = 0;
+
+  function utf8Len(ch) {
+    const c = ch.codePointAt(0);
+    return c < 0x80 ? 1 : c < 0x800 ? 2 : c < 0x10000 ? 3 : 4;
+  }
+
+  function splitByBytes(text, max) {
+    const out = [];
+    let cur = '', n = 0;
+    for (const ch of text) {
+      const len = utf8Len(ch);
+      if (n + len > max && cur) { out.push(cur); cur = ''; n = 0; }
+      cur += ch; n += len;
+    }
+    if (cur) out.push(cur);
+    return out;
+  }
+
+  function drawQr() {
+    const qr = qrcode(0, 'L');
+    qr.addData(qrChunks[qrIndex], 'Byte');
+    qr.make();
+    document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 16, scalable: true });
+    const many = qrChunks.length > 1;
+    document.getElementById('qrNav').hidden = !many;
+    document.getElementById('qrPrev').disabled = qrIndex === 0;
+    document.getElementById('qrNext').disabled = qrIndex === qrChunks.length - 1;
+    document.getElementById('qrLabel').textContent = many
+      ? (qrIndex + 1) + ' / ' + qrChunks.length + ' 枚目。スマホやPCのカメラで1枚目から順に読み、読んだ文字をそのままつなげて貼り付けてください'
+      : 'スマホやPCのカメラで読み取ってください';
+  }
+
+  function showQr() {
+    showReport();
+    if (typeof qrcode !== 'function') { say('QRコードの部品が読み込めませんでした'); return; }
+    qrcode.stringToBytes = qrcode.stringToBytesFuncs['UTF-8'];
+    qrChunks = splitByBytes(compactReport(), QR_CHUNK_BYTES);
+    qrIndex = 0;
+    document.getElementById('qrBox').hidden = false;
+    try { drawQr(); say(''); }
+    catch (e) { say('QRコードを作れませんでした（' + (e.message || e) + '）'); }
+    document.getElementById('qrBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function stepQr(d) {
+    qrIndex = Math.max(0, Math.min(qrChunks.length - 1, qrIndex + d));
+    drawQr();
+  }
+
   function alertish(msg) {
     const b = document.getElementById('btnReport');
     const old = b.textContent;
@@ -395,6 +512,15 @@
     document.getElementById('btnPersist').onclick = requestPersist;
     document.getElementById('btnInstall').onclick = install;
     document.getElementById('btnReport').onclick = copyReport;
+    if (navigator.share) {
+      const bs = document.getElementById('btnShare');
+      bs.hidden = false; bs.onclick = shareReport;
+    }
+    document.getElementById('btnMail').onclick = mailReport;
+    document.getElementById('btnQr').onclick = showQr;
+    document.getElementById('btnSave').onclick = saveReport;
+    document.getElementById('qrPrev').onclick = function () { stepQr(-1); };
+    document.getElementById('qrNext').onclick = function () { stepQr(1); };
     document.getElementById('btnReset').onclick = function () {
       if (confirm('記録とキャッシュを消して最初からやり直しますか？')) resetAll();
     };

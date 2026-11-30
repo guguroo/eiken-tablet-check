@@ -28,6 +28,9 @@
   .ask button { min-height: 48px; font-size: 16px; }
   textarea { width: 100%; height: 260px; font-family: monospace; font-size: 13px; }
   #net { font-weight: 700; }
+  #qr { background: #fff; padding: 8px; text-align: center; }
+  #qr svg { width: 100%; max-width: 520px; height: auto; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -42,7 +45,7 @@
       <li>「記録を消さないよう頼む」を押す</li>
       <li>機内モードにしてブラウザーを閉じ、もう一度ブラウザーでこのページを開く（表示されれば「オフライン起動」が OK になる）</li>
       <li>タブレットを再起動してからもう一度開き、「起動回数」が増えているか見る</li>
-      <li>機内モードを解除し、「レポートをコピー」を押して内容を送る</li>
+      <li>機内モードを解除し、「レポート」の欄のボタンで内容を送る（共有・メール・QRコード・ファイル保存のどれか1つでよい）</li>
     </ol>
   </section>
 
@@ -73,11 +76,27 @@
 
   <section>
     <h2>レポート</h2>
-    <button id="btnReport" class="primary">レポートをコピー</button>
-    <button id="btnReset">記録を消してやり直す</button>
+    <div>
+      <button id="btnReport" class="primary">レポートをコピー</button>
+      <button id="btnShare" class="primary" hidden>共有（メール・LINEなど）</button>
+      <button id="btnMail">メールで送る</button>
+      <button id="btnQr">QRコードで表示</button>
+      <button id="btnSave">ファイルに保存</button>
+    </div>
+    <p id="sendMsg" class="detail" aria-live="polite"></p>
+    <div id="qrBox" hidden>
+      <p id="qrLabel" class="detail"></p>
+      <div id="qr"></div>
+      <div id="qrNav" hidden>
+        <button id="qrPrev">← 前</button>
+        <button id="qrNext">次 →</button>
+      </div>
+    </div>
     <textarea id="report" readonly></textarea>
+    <button id="btnReset">記録を消してやり直す</button>
   </section>
 </main>
+<script src="vendor/qrcode.js"></script>
 <script src="check.js"></script>
 </body>
 </html>
