@@ -103,10 +103,19 @@ export async function egg(stage, w) {
       <div class="meaning reveal">いみ：<b>${ruby(w.jaMeaning)}</b></div>
       ${w.jaConcept ? `<div class="concept reveal">💡 ${ruby(w.jaConcept)}</div>` : ''}
     </div></div>`;
+  q.querySelector('.q-title').textContent = `${w.headword} の ことだまに であった！`;
+  q.insertAdjacentHTML('beforeend', '<button class="btn primary got">おぼえた！</button>');
   wireSpeak(q);
   audio.play(w.id, w.headword).then(() => sleep(1200)).then(() => audio.play(w.id + '_ex1', ex.en));
-  await sleep(600);
-  q.querySelector('.q-title').textContent = `${w.headword} のいみは どっち？`;
+  await new Promise((res) => q.querySelector('.got').addEventListener('click', res, { once: true }));
+  audio.stop();
+  // 意味と訳をかくしてから聞く（見くらべではなく、思い出して答えるように）
+  q.querySelector('.got').remove();
+  q.querySelector('.meet').outerHTML = `<div class="meet recall">
+    <div class="meet-pic">${picture(w, false)}</div>
+    <div class="meet-text"><div class="headword">${esc(w.headword)} ${speakBtn(w.id, w.headword)}</div></div></div>`;
+  wireSpeak(q);
+  q.querySelector('.q-title').textContent = `${w.headword} の いみは どっちだった？`;
   const [d] = await distractors(w, 2, 0);
   const opts = shuffle([{ id: w.id, html: ruby(w.jaMeaning.split('、')[0]) }, { id: d.id, html: ruby(d.jaMeaning.split('、')[0]) }]);
   const r = await choose(q, opts, w.id, { cls: 'two' });
